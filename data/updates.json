@@ -1,6 +1,93 @@
 {
-  "generatedAt": "2026-12-09T20:54:19.220Z",
+  "generatedAt": "2026-12-10T14:28:43.301Z",
   "items": [
+    {
+      "id": "GenissonEmilio/ShadowOfTheColossusPC:release:v1.2.30",
+      "repo": "GenissonEmilio/ShadowOfTheColossusPC",
+      "game": "sotc-ps2",
+      "gameTitle": "Shadow of the Colossus (PS2)",
+      "port": "ShadowOfTheColossusPC",
+      "date": "2026-12-10T14:07:19Z",
+      "type": "release",
+      "tag": "v1.2.30",
+      "level": "normal",
+      "title": "ShadowOfTheColossusPC v1.2.30",
+      "highlights": [
+        "v1.2.30 — Texturas, vídeo e áudio / Textures, Video and Audio"
+      ],
+      "tags": [
+        "arreglos"
+      ],
+      "features": [],
+      "url": "https://github.com/GenissonEmilio/ShadowOfTheColossusPC/releases/tag/v1.2.30"
+    },
+    {
+      "id": "hachi23/unicorn_overlord_pc:release:v1.7.0",
+      "repo": "hachi23/unicorn_overlord_pc",
+      "game": "unicorn-overlord",
+      "gameTitle": "Unicorn Overlord",
+      "port": "Unicorn Overlord PC (vwport)",
+      "date": "2026-12-10T12:16:45Z",
+      "type": "release",
+      "tag": "v1.7.0",
+      "level": "normal",
+      "title": "Unicorn Overlord PC (vwport) v1.7.0",
+      "highlights": [
+        "New Gameplay Options (ports of `melisand.re`, #128):",
+        "New `scripts/mod_tools.py` (`--mod-tools`) CLI with lossless PS4 `.ftx` ↔ DX10 `.dds` texture conversion (`ftx-to-dds`, `dds-to-ftx`), `n…"
+      ],
+      "tags": [
+        "funciones"
+      ],
+      "features": [
+        "Mods"
+      ],
+      "url": "https://github.com/hachi23/unicorn_overlord_pc/releases/tag/v1.7.0"
+    },
+    {
+      "id": "droogie/bbhost:release:v0.2.36",
+      "repo": "droogie/bbhost",
+      "game": "bloodborne",
+      "gameTitle": "Bloodborne",
+      "port": "bbhost",
+      "date": "2026-12-10T04:27:34Z",
+      "type": "release",
+      "tag": "v0.2.36",
+      "level": "normal",
+      "title": "bbhost v0.2.36",
+      "highlights": [
+        "Smoother frame pacing. The frame limiter now schedules each frame against a fixed deadline, so it no longer drifts. With V-Sync, frames a…"
+      ],
+      "tags": [
+        "rendimiento",
+        "arreglos"
+      ],
+      "features": [],
+      "url": "https://github.com/droogie/bbhost/releases/tag/v0.2.36"
+    },
+    {
+      "id": "Wooloomooloo2/bloodborne_mac_port:release:mac-v0.7.0-beta4",
+      "repo": "Wooloomooloo2/bloodborne_mac_port",
+      "game": "bloodborne",
+      "gameTitle": "Bloodborne",
+      "port": "Bloodborne para Mac (Rosetta 2)",
+      "date": "2026-12-09T22:30:44Z",
+      "type": "release",
+      "tag": "mac-v0.7.0-beta4",
+      "level": "big",
+      "title": "Bloodborne para Mac (Rosetta 2) mac-v0.7.0-beta4",
+      "highlights": [
+        "Only players in your session reach the game. The co-op port used to pass datagrams from anyone who knew it to the game. It now passes on …",
+        "Connection handshakes only from room members. A handshake packet is accepted only from a player in your room, from that player's own addr…"
+      ],
+      "tags": [
+        "funciones"
+      ],
+      "features": [
+        "Online"
+      ],
+      "url": "https://github.com/Wooloomooloo2/bloodborne_mac_port/releases/tag/mac-v0.7.0-beta4"
+    },
     {
       "id": "Dyotson/ForzaHorizon1-ReImagined:release:v0.4.5-test.1",
       "repo": "Dyotson/ForzaHorizon1-ReImagined",
@@ -6518,97 +6605,6 @@
         "HDR"
       ],
       "url": "https://github.com/Mava-b/folklore-decomp/releases/tag/v0.64"
-    },
-    {
-      "id": "vascon-es/lego-dimensions-pc:release:v4.0",
-      "repo": "vascon-es/lego-dimensions-pc",
-      "game": "lego-dimensions",
-      "gameTitle": "LEGO Dimensions",
-      "port": "lego-dimensions-pc",
-      "date": "2026-11-12T20:39:31Z",
-      "type": "release",
-      "tag": "v4.0",
-      "level": "big",
-      "title": "lego-dimensions-pc v4.0",
-      "highlights": [
-        "Alpha: online multiplayer Everyone plays their own game; the other players in the same area show up in your world as their characters, ru…",
-        "Turn it on in the launcher: Settings > Game > Online multiplayer (alpha). It is off by default, and off changes nothing in the game."
-      ],
-      "tags": [
-        "funciones",
-        "arreglos"
-      ],
-      "features": [
-        "Online",
-        "Mods"
-      ],
-      "url": "https://github.com/vascon-es/lego-dimensions-pc/releases/tag/v4.0"
-    },
-    {
-      "id": "Dyotson/ForzaHorizon1-ReImagined:release:v0.3.5",
-      "repo": "Dyotson/ForzaHorizon1-ReImagined",
-      "game": "forza-horizon",
-      "gameTitle": "Forza Horizon",
-      "port": "Forza Horizon 1: ReImagined",
-      "date": "2026-11-12T19:55:47Z",
-      "type": "release",
-      "tag": "v0.3.5",
-      "level": "normal",
-      "title": "Forza Horizon 1: ReImagined v0.3.5",
-      "highlights": [
-        "Docs updates (#845, #847), among them one more idea we measured that didn't pay in the performance docs."
-      ],
-      "tags": [
-        "rendimiento",
-        "arreglos"
-      ],
-      "features": [],
-      "url": "https://github.com/FH1-ReImagined/ForzaHorizon1-ReImagined/releases/tag/v0.3.5"
-    },
-    {
-      "id": "AbdelmoumenDeghbouche/wipeout_pc:release:windows-v0.2.74",
-      "repo": "AbdelmoumenDeghbouche/wipeout_pc",
-      "game": "wipeout-omega",
-      "gameTitle": "WipEout Omega Collection",
-      "port": "wipeout_pc",
-      "date": "2026-11-12T19:12:00Z",
-      "type": "release",
-      "tag": "windows-v0.2.74",
-      "level": "big",
-      "title": "wipeout_pc windows-v0.2.74",
-      "highlights": [
-        "Upscaling: the race drawn at a lower resolution and scaled up by FSR 3.1 or DLSS (Quality, Balanced, Performance), for more FPS. The HUD …",
-        "Anti-aliasing with a 1440p or 4K output (#211). With Output resolution above 1920x1080, FSR 3.1, DLAA and DLSS never started: the race ha…",
-        "Smoother race start (#213, by Pixxel123). The game gets its graphics memory in bigger blocks, so the long frame when the ships appear on …"
-      ],
-      "tags": [
-        "fps",
-        "funciones",
-        "arreglos"
-      ],
-      "features": [
-        "FSR 3",
-        "DLSS"
-      ],
-      "url": "https://github.com/AbdelmoumenDeghbouche/wipeout_pc/releases/tag/windows-v0.2.74"
-    },
-    {
-      "id": "GenissonEmilio/ShadowOfTheColossusPC:release:linux-v0.3.5",
-      "repo": "GenissonEmilio/ShadowOfTheColossusPC",
-      "game": "sotc-ps2",
-      "gameTitle": "Shadow of the Colossus (PS2)",
-      "port": "ShadowOfTheColossusPC",
-      "date": "2026-11-12T18:28:19Z",
-      "type": "release",
-      "tag": "linux-v0.3.5",
-      "level": "normal",
-      "title": "ShadowOfTheColossusPC linux-v0.3.5",
-      "highlights": [
-        "Linux 0.3.5 — VSync, som da espada e efeito de Dormin"
-      ],
-      "tags": [],
-      "features": [],
-      "url": "https://github.com/GenissonEmilio/ShadowOfTheColossusPC/releases/tag/linux-v0.3.5"
     }
   ]
 }
