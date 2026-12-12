@@ -1,6 +1,113 @@
 {
-  "generatedAt": "2026-12-11T09:16:20.998Z",
+  "generatedAt": "2026-12-12T05:53:55.213Z",
   "items": [
+    {
+      "id": "ayozetr/bloodborne_linux:release:0.70-linux.12",
+      "repo": "ayozetr/bloodborne_linux",
+      "game": "bloodborne",
+      "gameTitle": "Bloodborne",
+      "port": "bloodborne_linux",
+      "date": "2026-12-12T02:44:54Z",
+      "type": "release",
+      "tag": "0.70-linux.12",
+      "level": "big",
+      "title": "bloodborne_linux 0.70-linux.12",
+      "highlights": [
+        "Local co-op runs a whole game per player: on a mid-range GPU at 1440p, two players get about 30 to 40 FPS each."
+      ],
+      "tags": [
+        "milestone",
+        "fps",
+        "arreglos"
+      ],
+      "features": [],
+      "url": "https://github.com/ayozetr/bloodborne_linux/releases/tag/0.70-linux.12"
+    },
+    {
+      "id": "soyjxck/dod3-recomp:release:v0.8.4-alpha",
+      "repo": "soyjxck/dod3-recomp",
+      "game": "drakengard-3",
+      "gameTitle": "Drakengard 3",
+      "port": "dod3-recomp",
+      "date": "2026-12-12T02:09:57Z",
+      "type": "release",
+      "tag": "v0.8.4-alpha",
+      "level": "big",
+      "title": "dod3-recomp v0.8.4-alpha",
+      "highlights": [
+        "Linux (Steam Deck): 4 to 11% more frames a second than 0.8.3 in three scenes (a fight indoors, a forest, the courtyard), measured both wa…",
+        "macOS: about 2% more frames a second than 0.8.3 in the courtyard fight; frames are handed to the display at a steady pace, and an idle SP…"
+      ],
+      "tags": [
+        "fps",
+        "arreglos"
+      ],
+      "features": [],
+      "url": "https://github.com/soyjxck/dod3-recomp/releases/tag/v0.8.4-alpha"
+    },
+    {
+      "id": "Toyz/piney_apples:release:v0.1.13",
+      "repo": "Toyz/piney_apples",
+      "game": "dothack-infection",
+      "gameTitle": ".hack//Infection (y la saga)",
+      "port": "piney_apples",
+      "date": "2026-12-11T20:38:08Z",
+      "type": "release",
+      "tag": "v0.1.13",
+      "level": "normal",
+      "title": "piney_apples v0.1.13",
+      "highlights": [
+        "piney apples v0.1.13"
+      ],
+      "tags": [
+        "arreglos"
+      ],
+      "features": [],
+      "url": "https://github.com/Toyz/piney_apples/releases/tag/v0.1.13"
+    },
+    {
+      "id": "PaulCombal/mw2-recompiled:release:v0.9.8",
+      "repo": "PaulCombal/mw2-recompiled",
+      "game": "mw2-x360",
+      "gameTitle": "Call of Duty: Modern Warfare 2",
+      "port": "MW2 Recompiled",
+      "date": "2026-12-11T19:49:52Z",
+      "type": "release",
+      "tag": "v0.9.8",
+      "level": "normal",
+      "title": "MW2 Recompiled v0.9.8",
+      "highlights": [
+        "NEW: Launcher install quick setup wizard"
+      ],
+      "tags": [
+        "funciones"
+      ],
+      "features": [
+        "Launcher"
+      ],
+      "url": "https://github.com/PaulCombal/mw2-recompiled/releases/tag/v0.9.8"
+    },
+    {
+      "id": "GenissonEmilio/ShadowOfTheColossusPC:release:v1.2.32",
+      "repo": "GenissonEmilio/ShadowOfTheColossusPC",
+      "game": "sotc-ps2",
+      "gameTitle": "Shadow of the Colossus (PS2)",
+      "port": "ShadowOfTheColossusPC",
+      "date": "2026-12-11T12:15:12Z",
+      "type": "release",
+      "tag": "v1.2.32",
+      "level": "normal",
+      "title": "ShadowOfTheColossusPC v1.2.32",
+      "highlights": [
+        "V-Sync on Windows. OpenGL recovers frame pacing when it detects long or repeated stalls with V-Sync enabled. A retest on the reported Int…"
+      ],
+      "tags": [
+        "rendimiento",
+        "arreglos"
+      ],
+      "features": [],
+      "url": "https://github.com/GenissonEmilio/ShadowOfTheColossusPC/releases/tag/v1.2.32"
+    },
     {
       "id": "Toyz/piney_apples:release:v0.1.12",
       "repo": "Toyz/piney_apples",
@@ -6474,122 +6581,6 @@
         "Online"
       ],
       "url": "https://github.com/KaikoClanworth1/wwe-svr2011-pc/releases/tag/v2.2.4"
-    },
-    {
-      "id": "Ryu7w7/OCTR-NitroFueled-PC:release:v0.8.7",
-      "repo": "Ryu7w7/OCTR-NitroFueled-PC",
-      "game": "ctr-nitro-fueled",
-      "gameTitle": "Crash Team Racing Nitro-Fueled",
-      "port": "OCTR (online)",
-      "date": "2026-11-13T20:33:34Z",
-      "type": "release",
-      "tag": "v0.8.7",
-      "level": "normal",
-      "title": "OCTR (online) v0.8.7",
-      "highlights": [
-        "ONLINE CTR v0.8.7 - Hotfix: Linux crash at the main menu, 60 FPS limit"
-      ],
-      "tags": [
-        "funciones",
-        "arreglos"
-      ],
-      "features": [
-        "60+ FPS",
-        "Linux / Steam Deck"
-      ],
-      "url": "https://github.com/Ryu7w7/OCTR-NitroFueled-PC/releases/tag/v0.8.7"
-    },
-    {
-      "id": "Ryu7w7/OCTR-NitroFueled-PC:release:v0.8.6",
-      "repo": "Ryu7w7/OCTR-NitroFueled-PC",
-      "game": "ctr-nitro-fueled",
-      "gameTitle": "Crash Team Racing Nitro-Fueled",
-      "port": "OCTR (online)",
-      "date": "2026-11-13T17:10:21Z",
-      "type": "release",
-      "tag": "v0.8.6",
-      "level": "big",
-      "title": "OCTR (online) v0.8.6",
-      "highlights": [
-        "Smoother online races (60 Hz): with v0.8.6, your game sends its race updates to the other players 60 times a second instead of the game's…",
-        "Room chat during races: the chat of a room stays from the moment you join until you leave it, races and kart customization included. Duri…",
-        "Missiles and bombs where they really are: on your screen, other players' missiles and bombs used to lag behind by the network delay, so a…"
-      ],
-      "tags": [
-        "rendimiento",
-        "funciones",
-        "arreglos"
-      ],
-      "features": [],
-      "url": "https://github.com/Ryu7w7/OCTR-NitroFueled-PC/releases/tag/v0.8.6"
-    },
-    {
-      "id": "Wooloomooloo2/bloodborne_mac_port:release:mac-v0.7.0-test1",
-      "repo": "Wooloomooloo2/bloodborne_mac_port",
-      "game": "bloodborne",
-      "gameTitle": "Bloodborne",
-      "port": "Bloodborne para Mac (Rosetta 2)",
-      "date": "2026-11-13T15:17:27Z",
-      "type": "release",
-      "tag": "mac-v0.7.0-test1",
-      "level": "big",
-      "title": "Bloodborne para Mac (Rosetta 2) mac-v0.7.0-test1",
-      "highlights": [
-        "0.7.0 test 1: online play (co-op)"
-      ],
-      "tags": [
-        "funciones",
-        "arreglos"
-      ],
-      "features": [
-        "Online",
-        "Co-op"
-      ],
-      "url": "https://github.com/Wooloomooloo2/bloodborne_mac_port/releases/tag/mac-v0.7.0-test1"
-    },
-    {
-      "id": "aikatore/recvx-enhanced-port:release:v0.7.8",
-      "repo": "aikatore/recvx-enhanced-port",
-      "game": "re-code-veronica",
-      "gameTitle": "Resident Evil – Code: Veronica X",
-      "port": "recvx-enhanced-port",
-      "date": "2026-11-13T14:13:42Z",
-      "type": "release",
-      "tag": "v0.7.8",
-      "level": "normal",
-      "title": "recvx-enhanced-port v0.7.8",
-      "highlights": [
-        "recvx-enhanced-port 0.7.8"
-      ],
-      "tags": [
-        "arreglos"
-      ],
-      "features": [],
-      "url": "https://github.com/aikatore/recvx-enhanced-port/releases/tag/v0.7.8"
-    },
-    {
-      "id": "Dyotson/ForzaHorizon1-ReImagined:release:v0.3.6",
-      "repo": "Dyotson/ForzaHorizon1-ReImagined",
-      "game": "forza-horizon",
-      "gameTitle": "Forza Horizon",
-      "port": "Forza Horizon 1: ReImagined",
-      "date": "2026-11-13T03:07:37Z",
-      "type": "release",
-      "tag": "v0.3.6",
-      "level": "normal",
-      "title": "Forza Horizon 1: ReImagined v0.3.6",
-      "highlights": [
-        "v0.3.6: missing car parts no longer hang loading, faster start, Linux sign-in fix"
-      ],
-      "tags": [
-        "rendimiento",
-        "funciones",
-        "arreglos"
-      ],
-      "features": [
-        "Linux / Steam Deck"
-      ],
-      "url": "https://github.com/FH1-ReImagined/ForzaHorizon1-ReImagined/releases/tag/v0.3.6"
     }
   ]
 }
