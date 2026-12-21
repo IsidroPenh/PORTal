@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-21T05:38:41.696Z",
+  "generatedAt": "2026-12-21T15:15:08.956Z",
   "items": [
     {
       "repo": "timboat/demons-souls-recomp",
       "url": "https://github.com/timboat/demons-souls-recomp",
       "description": "Native Windows port of Demon's Souls (PS3, BLUS-30443) via ps3recomp static recompilation. Bring your own disc image; no game files included.",
-      "stars": 314,
-      "forks": 13,
+      "stars": 325,
+      "forks": 14,
       "language": "Python",
       "createdAt": "2026-10-31T15:25:42Z",
-      "pushedAt": "2026-12-17T20:34:06Z",
+      "pushedAt": "2026-12-21T07:35:28Z",
       "forkOf": null,
       "platform": "ps3",
       "kind": "port",
@@ -131,11 +131,11 @@
       "repo": "lapothecary/bloodborne-pc-vulkan",
       "url": "https://github.com/lapothecary/bloodborne-pc-vulkan",
       "description": "Heavily optimized Bloodborne (v1.09) for Windows & Linux: runs on 2 GB+ VRAM, ~1.3s respawns, near-zero stutter & unlocked FPS. Custom C++20 Vulkan 1.3 renderer with 152 native shaders, Seamless Co-op, Offline Chalice Glyphs, DLAA/DLSS/FSR/XeSS, HDR10, PCSS/SSGI, Enhanced XPBD cloth, live PC menus & God Menu. Bring your own dump.",
-      "stars": 60,
+      "stars": 63,
       "forks": 1,
       "language": "C++",
       "createdAt": "2026-11-02T19:26:10Z",
-      "pushedAt": "2026-12-20T20:47:34Z",
+      "pushedAt": "2026-12-21T14:55:54Z",
       "forkOf": null,
       "platform": "ps4",
       "kind": "port",
@@ -531,7 +531,7 @@
       "forks": 0,
       "language": "C++",
       "createdAt": "2026-12-05T14:55:05Z",
-      "pushedAt": "2026-12-20T16:54:52Z",
+      "pushedAt": "2026-12-21T11:56:02Z",
       "forkOf": null,
       "platform": "x360",
       "kind": "port",
@@ -906,11 +906,11 @@
       "repo": "rigaz29/Ascension-R",
       "url": "https://github.com/rigaz29/Ascension-R",
       "description": "God of War: Ascension PC port: an unofficial, native Windows port of the PS3 game by static recompilation, no emulator. No game files included: you build it from your own copy.",
-      "stars": 260,
+      "stars": 261,
       "forks": 10,
       "language": "C++",
       "createdAt": "2026-10-26T16:03:59Z",
-      "pushedAt": "2026-12-21T01:33:19Z",
+      "pushedAt": "2026-12-21T07:54:26Z",
       "forkOf": null,
       "platform": "ps3",
       "kind": "port",
@@ -1025,7 +1025,7 @@
       "forks": 0,
       "language": "C++",
       "createdAt": "2026-11-07T07:12:08Z",
-      "pushedAt": "2026-12-20T23:20:08Z",
+      "pushedAt": "2026-12-21T07:57:39Z",
       "forkOf": null,
       "platform": "ps2",
       "kind": "port",
@@ -1053,7 +1053,7 @@
       ],
       "statusHint": "playable",
       "firstSeen": "2026-11-12T00:46:12.021Z",
-      "_readmeHash": "22064",
+      "_readmeHash": "22191",
       "copies": 0
     },
     {
@@ -1187,11 +1187,11 @@
       "repo": "TheBozos/TMB_Recomp",
       "url": "https://github.com/TheBozos/TMB_Recomp",
       "description": "Twisted Metal: Black (USA, SCUS-97101) as a native PC port: static recompilation with PS2Recomp (no game data)",
-      "stars": 58,
+      "stars": 59,
       "forks": 0,
       "language": "C++",
       "createdAt": "2026-10-22T21:31:18Z",
-      "pushedAt": "2026-12-20T02:32:51Z",
+      "pushedAt": "2026-12-21T12:30:23Z",
       "forkOf": null,
       "platform": "ps2",
       "kind": "port",
@@ -1223,7 +1223,7 @@
       "repo": "shaneomac1337/Top-Spin-4-Recomp",
       "url": "https://github.com/shaneomac1337/Top-Spin-4-Recomp",
       "description": "Unofficial PC port of Top Spin 4 (Xbox 360), statically recompiled to native x86-64 with a Vulkan renderer. Bring your own disc.",
-      "stars": 57,
+      "stars": 58,
       "forks": 3,
       "language": "C++",
       "createdAt": "2026-11-01T23:14:21Z",
@@ -1567,6 +1567,45 @@
       "copies": 0
     },
     {
+      "repo": "ioritree/kyoei_toshi_pc",
+      "url": "https://github.com/ioritree/kyoei_toshi_pc",
+      "description": "Native Windows port of the PS4 version of City Shrouded in Shadow (巨影都市), built on hachi23/unicorn_overlord_pc. No game files included.",
+      "stars": 16,
+      "forks": 1,
+      "language": "C++",
+      "createdAt": "2026-10-22T07:02:14Z",
+      "pushedAt": "2026-12-21T04:15:53Z",
+      "forkOf": null,
+      "platform": "ps4",
+      "kind": "port",
+      "score": 15,
+      "reasons": [
+        "+2 \\bps[234]\\b|playstation ",
+        "+2 \\bnative(ly)?\\b|\\bnativo",
+        "+3 pc[- ]port|port (nativo ",
+        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
+        "+1 (readme) bbport|bloodborne_pc|gow",
+        "+2 bring your own|your own ",
+        "+1 (readme) \\bvulkan\\b",
+        "+1 (readme) recomp|static recompil|d",
+        "+1 (readme) \\beboot\\.(bin|elf)\\b|par"
+      ],
+      "cusa": [
+        "CUSA03562"
+      ],
+      "game": "ico",
+      "platforms": [
+        "windows"
+      ],
+      "fps": [
+        "60 FPS"
+      ],
+      "statusHint": "early",
+      "firstSeen": "2026-12-21T05:37:39.410Z",
+      "_readmeHash": "9263",
+      "copies": 0
+    },
+    {
       "repo": "Anyelou/ShiningForceNeo-Recomp",
       "url": "https://github.com/Anyelou/ShiningForceNeo-Recomp",
       "description": "Native PC port of Shining Force Neo (PS2) built with PS2Recomp: up to 3x resolution, 16:9 and 21:9 ultrawide, 60 fps. No game files included: bring your own disc.",
@@ -1636,45 +1675,6 @@
       "statusHint": "early",
       "firstSeen": "2026-10-26T03:33:47.563Z",
       "_readmeHash": "9503",
-      "copies": 0
-    },
-    {
-      "repo": "ioritree/kyoei_toshi_pc",
-      "url": "https://github.com/ioritree/kyoei_toshi_pc",
-      "description": "Native Windows port of the PS4 version of City Shrouded in Shadow (巨影都市), built on hachi23/unicorn_overlord_pc. No game files included.",
-      "stars": 15,
-      "forks": 1,
-      "language": "C++",
-      "createdAt": "2026-10-22T07:02:14Z",
-      "pushedAt": "2026-12-21T04:15:53Z",
-      "forkOf": null,
-      "platform": "ps4",
-      "kind": "port",
-      "score": 15,
-      "reasons": [
-        "+2 \\bps[234]\\b|playstation ",
-        "+2 \\bnative(ly)?\\b|\\bnativo",
-        "+3 pc[- ]port|port (nativo ",
-        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
-        "+1 (readme) bbport|bloodborne_pc|gow",
-        "+2 bring your own|your own ",
-        "+1 (readme) \\bvulkan\\b",
-        "+1 (readme) recomp|static recompil|d",
-        "+1 (readme) \\beboot\\.(bin|elf)\\b|par"
-      ],
-      "cusa": [
-        "CUSA03562"
-      ],
-      "game": "ico",
-      "platforms": [
-        "windows"
-      ],
-      "fps": [
-        "60 FPS"
-      ],
-      "statusHint": "early",
-      "firstSeen": "2026-12-21T05:37:39.410Z",
-      "_readmeHash": "9263",
       "copies": 0
     },
     {
@@ -1839,7 +1839,7 @@
       "forks": 3,
       "language": "C++",
       "createdAt": "2026-10-20T04:51:07Z",
-      "pushedAt": "2026-12-18T15:09:22Z",
+      "pushedAt": "2026-12-21T13:56:02Z",
       "forkOf": null,
       "platform": "x360",
       "kind": "port",
@@ -1868,6 +1868,45 @@
       "statusHint": "unknown",
       "firstSeen": "2026-10-26T03:34:31.501Z",
       "_readmeHash": "16122",
+      "copies": 0
+    },
+    {
+      "repo": "tsapZ/SwapForceRecomp",
+      "url": "https://github.com/tsapZ/SwapForceRecomp",
+      "description": "Unofficial native Windows port of Skylanders: Swap Force (Xbox 360). Works with your real Portal of Power and figures, or without them. Recompiled with ReXGlue.",
+      "stars": 9,
+      "forks": 1,
+      "language": "C++",
+      "createdAt": "2026-10-16T16:23:18Z",
+      "pushedAt": "2026-12-21T13:56:09Z",
+      "forkOf": null,
+      "platform": "x360",
+      "kind": "port",
+      "score": 15,
+      "reasons": [
+        "+2 \\bps[234]\\b|playstation ",
+        "+2 \\bnative(ly)?\\b|\\bnativo",
+        "+3 pc[- ]port|port (nativo ",
+        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
+        "+2 bbport|bloodborne_pc|gow",
+        "+1 (readme) bring your own|your own ",
+        "+1 (readme) \\bvulkan\\b",
+        "+1 recomp|static recompil|d",
+        "+1 (readme) \\beboot\\.(bin|elf)\\b|par"
+      ],
+      "cusa": [],
+      "game": null,
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "fps": [
+        "60 FPS",
+        "135 FPS"
+      ],
+      "statusHint": "unknown",
+      "firstSeen": "2026-10-26T03:33:55.590Z",
+      "_readmeHash": "16907",
       "copies": 0
     },
     {
@@ -1902,45 +1941,6 @@
       "statusHint": "early",
       "firstSeen": "2026-11-17T20:58:51.611Z",
       "_readmeHash": "4741",
-      "copies": 0
-    },
-    {
-      "repo": "tsapZ/SwapForceRecomp",
-      "url": "https://github.com/tsapZ/SwapForceRecomp",
-      "description": "Unofficial native Windows port of Skylanders: Swap Force (Xbox 360). Works with your real Portal of Power and figures, or without them. Recompiled with ReXGlue.",
-      "stars": 9,
-      "forks": 1,
-      "language": "C++",
-      "createdAt": "2026-10-16T16:23:18Z",
-      "pushedAt": "2026-12-18T15:09:39Z",
-      "forkOf": null,
-      "platform": "x360",
-      "kind": "port",
-      "score": 15,
-      "reasons": [
-        "+2 \\bps[234]\\b|playstation ",
-        "+2 \\bnative(ly)?\\b|\\bnativo",
-        "+3 pc[- ]port|port (nativo ",
-        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
-        "+2 bbport|bloodborne_pc|gow",
-        "+1 (readme) bring your own|your own ",
-        "+1 (readme) \\bvulkan\\b",
-        "+1 recomp|static recompil|d",
-        "+1 (readme) \\beboot\\.(bin|elf)\\b|par"
-      ],
-      "cusa": [],
-      "game": null,
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "fps": [
-        "60 FPS",
-        "135 FPS"
-      ],
-      "statusHint": "unknown",
-      "firstSeen": "2026-10-26T03:33:55.590Z",
-      "_readmeHash": "16907",
       "copies": 0
     },
     {
@@ -2098,44 +2098,6 @@
       "copies": 0
     },
     {
-      "repo": "finalpantasy/hot-shots-golf-ps3-recomp",
-      "url": "https://github.com/finalpantasy/hot-shots-golf-ps3-recomp",
-      "description": "Hot Shots Golf: World Invitational (Everybody's Golf 6 / Minna no Golf 6) PC port for Windows. Native PS3 static recompilation, no emulator. 4K, ultrawide, up to 240 FPS, HD textures, Ultimate Edition with English text and capsule machine unlocks. Bring your own game files.",
-      "stars": 7,
-      "forks": 0,
-      "language": "Python",
-      "createdAt": "2026-11-18T01:01:31Z",
-      "pushedAt": "2026-12-03T21:16:36Z",
-      "forkOf": null,
-      "platform": "ps3",
-      "kind": "port",
-      "score": 15,
-      "reasons": [
-        "+2 \\bps[234]\\b|playstation ",
-        "+2 \\bnative(ly)?\\b|\\bnativo",
-        "+3 pc[- ]port|port (nativo ",
-        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
-        "+2 bbport|bloodborne_pc|gow",
-        "+2 bring your own|your own ",
-        "+1 recomp|static recompil|d",
-        "+1 (readme) \\beboot\\.(bin|elf)\\b|par"
-      ],
-      "cusa": [],
-      "game": null,
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "fps": [
-        "240 FPS",
-        "30 FPS"
-      ],
-      "statusHint": "playable",
-      "firstSeen": "2026-11-18T07:28:54.895Z",
-      "_readmeHash": "15983",
-      "copies": 0
-    },
-    {
       "repo": "tsapZ/ImaginatorsRecomp",
       "url": "https://github.com/tsapZ/ImaginatorsRecomp",
       "description": "Unofficial native Windows port of Skylanders: Imaginators (Xbox 360). Works with your real Portal of Power and figures, or without them. Recompiled with ReXGlue.",
@@ -2143,7 +2105,7 @@
       "forks": 1,
       "language": "C++",
       "createdAt": "2026-10-21T00:40:57Z",
-      "pushedAt": "2026-12-18T15:10:25Z",
+      "pushedAt": "2026-12-21T13:56:20Z",
       "forkOf": null,
       "platform": "x360",
       "kind": "port",
@@ -2182,7 +2144,7 @@
       "forks": 2,
       "language": "C++",
       "createdAt": "2026-10-20T11:06:28Z",
-      "pushedAt": "2026-12-18T15:09:29Z",
+      "pushedAt": "2026-12-21T13:56:06Z",
       "forkOf": null,
       "platform": "x360",
       "kind": "port",
@@ -2211,6 +2173,44 @@
       "statusHint": "unknown",
       "firstSeen": "2026-10-26T03:34:18.394Z",
       "_readmeHash": "15563",
+      "copies": 0
+    },
+    {
+      "repo": "finalpantasy/hot-shots-golf-ps3-recomp",
+      "url": "https://github.com/finalpantasy/hot-shots-golf-ps3-recomp",
+      "description": "Hot Shots Golf: World Invitational (Everybody's Golf 6 / Minna no Golf 6) PC port for Windows. Native PS3 static recompilation, no emulator. 4K, ultrawide, up to 240 FPS, HD textures, Ultimate Edition with English text and capsule machine unlocks. Bring your own game files.",
+      "stars": 7,
+      "forks": 0,
+      "language": "Python",
+      "createdAt": "2026-11-18T01:01:31Z",
+      "pushedAt": "2026-12-03T21:16:36Z",
+      "forkOf": null,
+      "platform": "ps3",
+      "kind": "port",
+      "score": 15,
+      "reasons": [
+        "+2 \\bps[234]\\b|playstation ",
+        "+2 \\bnative(ly)?\\b|\\bnativo",
+        "+3 pc[- ]port|port (nativo ",
+        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
+        "+2 bbport|bloodborne_pc|gow",
+        "+2 bring your own|your own ",
+        "+1 recomp|static recompil|d",
+        "+1 (readme) \\beboot\\.(bin|elf)\\b|par"
+      ],
+      "cusa": [],
+      "game": null,
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "fps": [
+        "240 FPS",
+        "30 FPS"
+      ],
+      "statusHint": "playable",
+      "firstSeen": "2026-11-18T07:28:54.895Z",
+      "_readmeHash": "15983",
       "copies": 0
     },
     {
@@ -2258,7 +2258,7 @@
       "forks": 1,
       "language": "C++",
       "createdAt": "2026-10-21T00:40:48Z",
-      "pushedAt": "2026-12-18T15:09:49Z",
+      "pushedAt": "2026-12-21T13:56:13Z",
       "forkOf": null,
       "platform": "x360",
       "kind": "port",
@@ -2290,6 +2290,43 @@
       "copies": 0
     },
     {
+      "repo": "samuelMadureira23/lbp-port",
+      "url": "https://github.com/samuelMadureira23/lbp-port",
+      "description": "Unofficial native Windows x64 port of LittleBigPlanet (PS3, NPUA80472) via static recompilation and Direct3D 12. In development, playable; builds from your own copy of the game.",
+      "stars": 5,
+      "forks": 0,
+      "language": "Python",
+      "createdAt": "2026-12-02T16:45:01Z",
+      "pushedAt": "2026-12-21T12:48:58Z",
+      "forkOf": null,
+      "platform": "ps3",
+      "kind": "port",
+      "score": 15,
+      "reasons": [
+        "+2 \\bps[234]\\b|playstation ",
+        "+2 \\bnative(ly)?\\b|\\bnativo",
+        "+3 pc[- ]port|port (nativo ",
+        "+3 \\bCUSA\\d{5}\\b|\\b(slus|sc",
+        "+2 bbport|bloodborne_pc|gow",
+        "+1 (readme) bring your own|your own ",
+        "+1 recomp|static recompil|d",
+        "+1 (readme) \\beboot\\.(bin|elf)\\b|par"
+      ],
+      "cusa": [],
+      "game": "littlebigplanet-3",
+      "platforms": [
+        "windows"
+      ],
+      "fps": [
+        "30 FPS",
+        "60 FPS"
+      ],
+      "statusHint": "playable",
+      "firstSeen": "2026-12-03T07:17:17.166Z",
+      "_readmeHash": "7417",
+      "copies": 0
+    },
+    {
       "repo": "tsapZ/SuperChargersRecomp",
       "url": "https://github.com/tsapZ/SuperChargersRecomp",
       "description": "Unofficial native Windows port of Skylanders: SuperChargers (Xbox 360). Works with your real Portal of Power and figures, or without them. Recompiled with ReXGlue.",
@@ -2297,7 +2334,7 @@
       "forks": 2,
       "language": "C++",
       "createdAt": "2026-10-21T00:40:52Z",
-      "pushedAt": "2026-12-18T15:10:09Z",
+      "pushedAt": "2026-12-21T13:56:17Z",
       "forkOf": null,
       "platform": "x360",
       "kind": "port",
@@ -2326,43 +2363,6 @@
       "statusHint": "early",
       "firstSeen": "2026-10-26T03:33:55.328Z",
       "_readmeHash": "17886",
-      "copies": 0
-    },
-    {
-      "repo": "samuelMadureira23/lbp-port",
-      "url": "https://github.com/samuelMadureira23/lbp-port",
-      "description": "Unofficial native Windows x64 port of LittleBigPlanet (PS3, NPUA80472) via static recompilation and Direct3D 12. In development, playable; builds from your own copy of the game.",
-      "stars": 4,
-      "forks": 0,
-      "language": "Python",
-      "createdAt": "2026-12-02T16:45:01Z",
-      "pushedAt": "2026-12-19T20:13:05Z",
-      "forkOf": null,
-      "platform": "ps3",
-      "kind": "port",
-      "score": 15,
-      "reasons": [
-        "+2 \\bps[234]\\b|playstation ",
-        "+2 \\bnative(ly)?\\b|\\bnativo",
-        "+3 pc[- ]port|port (nativo ",
-        "+3 \\bCUSA\\d{5}\\b|\\b(slus|sc",
-        "+2 bbport|bloodborne_pc|gow",
-        "+1 (readme) bring your own|your own ",
-        "+1 recomp|static recompil|d",
-        "+1 (readme) \\beboot\\.(bin|elf)\\b|par"
-      ],
-      "cusa": [],
-      "game": "littlebigplanet-3",
-      "platforms": [
-        "windows"
-      ],
-      "fps": [
-        "30 FPS",
-        "60 FPS"
-      ],
-      "statusHint": "playable",
-      "firstSeen": "2026-12-03T07:17:17.166Z",
-      "_readmeHash": "7417",
       "copies": 0
     },
     {
@@ -3534,7 +3534,7 @@
       "repo": "CaduGimenes/SanctuaryPort",
       "url": "https://github.com/CaduGimenes/SanctuaryPort",
       "description": "Native PC port of Diablo III: Reaper of Souls – Ultimate Evil Edition (PS4). Local co-op for 4.",
-      "stars": 276,
+      "stars": 277,
       "forks": 19,
       "language": "C++",
       "createdAt": "2026-11-10T13:53:55Z",
@@ -3665,7 +3665,7 @@
       "repo": "undecuple/project-pyrrhus",
       "url": "https://github.com/undecuple/project-pyrrhus",
       "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
-      "stars": 223,
+      "stars": 227,
       "forks": 9,
       "language": "Python",
       "createdAt": "2026-10-28T13:18:00Z",
@@ -3706,7 +3706,7 @@
       "repo": "undecuple/project-helghast",
       "url": "https://github.com/undecuple/project-helghast",
       "description": "Killzone 3 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
-      "stars": 217,
+      "stars": 219,
       "forks": 7,
       "language": "C",
       "createdAt": "2026-10-28T00:26:17Z",
@@ -3742,8 +3742,8 @@
       "repo": "gustavomorinaga/project-vekta",
       "url": "https://github.com/gustavomorinaga/project-vekta",
       "description": "Unofficial native PC port of Killzone HD (PS3) by static recompilation. Builds on your PC from your own game.",
-      "stars": 181,
-      "forks": 5,
+      "stars": 183,
+      "forks": 6,
       "language": "C++",
       "createdAt": "2026-10-30T04:48:46Z",
       "pushedAt": "2026-12-20T16:22:45Z",
@@ -4165,7 +4165,7 @@
       "forks": 2,
       "language": "C++",
       "createdAt": "2026-11-29T14:29:10Z",
-      "pushedAt": "2026-12-20T05:59:30Z",
+      "pushedAt": "2026-12-21T14:42:31Z",
       "forkOf": null,
       "platform": "ps2",
       "kind": "port",
@@ -4194,7 +4194,7 @@
       ],
       "statusHint": "unknown",
       "firstSeen": "2026-11-29T20:33:42.488Z",
-      "_readmeHash": "8533",
+      "_readmeHash": "8697",
       "copies": 0
     },
     {
@@ -4347,6 +4347,40 @@
       "copies": 0
     },
     {
+      "repo": "anishchandra24/NHL2K8-Recompiled",
+      "url": "https://github.com/anishchandra24/NHL2K8-Recompiled",
+      "description": "An unofficial port of NHL 2K8 for the Xbox 360, to PC, done via static recompilation with the ReXGlue SDK. No game files are provided.",
+      "stars": 19,
+      "forks": 2,
+      "language": "C++",
+      "createdAt": "2026-10-23T04:05:11Z",
+      "pushedAt": "2026-12-21T04:26:26Z",
+      "forkOf": null,
+      "platform": "x360",
+      "kind": "port",
+      "score": 14,
+      "reasons": [
+        "+2 \\bps[234]\\b|playstation ",
+        "+2 \\bnative(ly)?\\b|\\bnativo",
+        "+2 (readme) pc[- ]port|port (nativo ",
+        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
+        "+2 bbport|bloodborne_pc|gow",
+        "+2 bring your own|your own ",
+        "+1 recomp|static recompil|d",
+        "+1 (readme) \\beboot\\.(bin|elf)\\b|par"
+      ],
+      "cusa": [],
+      "game": "nhl-24",
+      "platforms": [
+        "windows"
+      ],
+      "fps": [],
+      "statusHint": "early",
+      "firstSeen": "2026-10-26T03:34:20.291Z",
+      "_readmeHash": "18053",
+      "copies": 0
+    },
+    {
       "repo": "PresidentRaptor/Ace-Combat-04-PC-Port",
       "url": "https://github.com/PresidentRaptor/Ace-Combat-04-PC-Port",
       "description": "Native Windows PC port of Ace Combat 04: Shattered Skies (USA, SLUS-20152). Beta; bring your own ISO. Built through static recompilation.",
@@ -4378,40 +4412,6 @@
       "statusHint": "early",
       "firstSeen": "2026-12-16T06:00:25.275Z",
       "_readmeHash": "17847",
-      "copies": 0
-    },
-    {
-      "repo": "anishchandra24/NHL2K8-Recompiled",
-      "url": "https://github.com/anishchandra24/NHL2K8-Recompiled",
-      "description": "An unofficial port of NHL 2K8 for the Xbox 360, to PC, done via static recompilation with the ReXGlue SDK. No game files are provided.",
-      "stars": 18,
-      "forks": 1,
-      "language": "C++",
-      "createdAt": "2026-10-23T04:05:11Z",
-      "pushedAt": "2026-12-21T04:26:26Z",
-      "forkOf": null,
-      "platform": "x360",
-      "kind": "port",
-      "score": 14,
-      "reasons": [
-        "+2 \\bps[234]\\b|playstation ",
-        "+2 \\bnative(ly)?\\b|\\bnativo",
-        "+2 (readme) pc[- ]port|port (nativo ",
-        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
-        "+2 bbport|bloodborne_pc|gow",
-        "+2 bring your own|your own ",
-        "+1 recomp|static recompil|d",
-        "+1 (readme) \\beboot\\.(bin|elf)\\b|par"
-      ],
-      "cusa": [],
-      "game": "nhl-24",
-      "platforms": [
-        "windows"
-      ],
-      "fps": [],
-      "statusHint": "early",
-      "firstSeen": "2026-10-26T03:34:20.291Z",
-      "_readmeHash": "18053",
       "copies": 0
     },
     {
@@ -4452,43 +4452,6 @@
       "statusHint": "early",
       "firstSeen": "2026-10-26T03:34:19.823Z",
       "_readmeHash": "25310",
-      "copies": 0
-    },
-    {
-      "repo": "shameless-vibecoder/OveredV",
-      "url": "https://github.com/shameless-vibecoder/OveredV",
-      "description": "Static recompilation of Armored Core V (PS3 BLUS30516 v01.03) to native Linux & Windows",
-      "stars": 16,
-      "forks": 1,
-      "language": "C++",
-      "createdAt": "2026-12-04T08:57:02Z",
-      "pushedAt": "2026-12-21T04:16:10Z",
-      "forkOf": null,
-      "platform": "ps3",
-      "kind": "port",
-      "score": 14,
-      "reasons": [
-        "+2 \\bps[234]\\b|playstation ",
-        "+2 \\bnative(ly)?\\b|\\bnativo",
-        "+2 (readme) pc[- ]port|port (nativo ",
-        "+3 \\bCUSA\\d{5}\\b|\\b(slus|sc",
-        "+2 bbport|bloodborne_pc|gow",
-        "+1 (readme) bring your own|your own ",
-        "+1 (readme) \\bvulkan\\b",
-        "+1 recomp|static recompil|d"
-      ],
-      "cusa": [],
-      "game": "ac4",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "fps": [
-        "60 FPS"
-      ],
-      "statusHint": "playable",
-      "firstSeen": "2026-12-04T20:52:51.905Z",
-      "_readmeHash": "5837",
       "copies": 0
     },
     {
@@ -5360,47 +5323,6 @@
       "copies": 0
     },
     {
-      "repo": "erikomis/pes2013-recomp",
-      "url": "https://github.com/erikomis/pes2013-recomp",
-      "description": "Recompilação estática do Pro Evolution Soccer 2013 (PS3, BLUS31029 01.04) para macOS nativo com ps3recomp",
-      "stars": 3,
-      "forks": 1,
-      "language": "Rust",
-      "createdAt": "2026-11-05T21:38:34Z",
-      "pushedAt": "2026-12-19T15:06:42Z",
-      "forkOf": null,
-      "platform": "ps3",
-      "kind": "port",
-      "score": 14,
-      "reasons": [
-        "+2 \\bps[234]\\b|playstation ",
-        "+2 \\bnative(ly)?\\b|\\bnativo",
-        "+2 (readme) pc[- ]port|port (nativo ",
-        "+3 \\bCUSA\\d{5}\\b|\\b(slus|sc",
-        "+2 bbport|bloodborne_pc|gow",
-        "+1 (readme) \\bvulkan\\b",
-        "+1 recomp|static recompil|d",
-        "+1 (readme) \\beboot\\.(bin|elf)\\b|par"
-      ],
-      "cusa": [],
-      "game": null,
-      "platforms": [
-        "windows",
-        "linux",
-        "macos"
-      ],
-      "fps": [
-        "60 FPS",
-        "30 FPS",
-        "59 FPS",
-        "18 FPS"
-      ],
-      "statusHint": "early",
-      "firstSeen": "2026-11-06T19:27:58.763Z",
-      "_readmeHash": "18809",
-      "copies": 0
-    },
-    {
       "repo": "onisense/msa",
       "url": "https://github.com/onisense/msa",
       "description": "Open-source PC port of MotorStorm: Apocalypse (PS3) via static recompilation (ps3recomp). WIP ~15%. No game files included.",
@@ -5468,6 +5390,47 @@
       "statusHint": "early",
       "firstSeen": "2026-12-16T17:16:52.721Z",
       "_readmeHash": "3341",
+      "copies": 0
+    },
+    {
+      "repo": "erikomis/pes2013-recomp",
+      "url": "https://github.com/erikomis/pes2013-recomp",
+      "description": "Recompilação estática do Pro Evolution Soccer 2013 (PS3, BLUS31029 01.04) para macOS nativo com ps3recomp",
+      "stars": 3,
+      "forks": 1,
+      "language": "Rust",
+      "createdAt": "2026-11-05T21:38:34Z",
+      "pushedAt": "2026-12-19T15:06:42Z",
+      "forkOf": null,
+      "platform": "ps3",
+      "kind": "port",
+      "score": 14,
+      "reasons": [
+        "+2 \\bps[234]\\b|playstation ",
+        "+2 \\bnative(ly)?\\b|\\bnativo",
+        "+2 (readme) pc[- ]port|port (nativo ",
+        "+3 \\bCUSA\\d{5}\\b|\\b(slus|sc",
+        "+2 bbport|bloodborne_pc|gow",
+        "+1 (readme) \\bvulkan\\b",
+        "+1 recomp|static recompil|d",
+        "+1 (readme) \\beboot\\.(bin|elf)\\b|par"
+      ],
+      "cusa": [],
+      "game": null,
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "fps": [
+        "60 FPS",
+        "30 FPS",
+        "59 FPS",
+        "18 FPS"
+      ],
+      "statusHint": "early",
+      "firstSeen": "2026-11-06T19:27:58.763Z",
+      "_readmeHash": "18809",
       "copies": 0
     },
     {
@@ -5707,7 +5670,7 @@
       "forks": 0,
       "language": "C++",
       "createdAt": "2026-10-27T20:56:48Z",
-      "pushedAt": "2026-12-20T23:35:03Z",
+      "pushedAt": "2026-12-21T15:06:30Z",
       "forkOf": null,
       "platform": "ps2",
       "kind": "port",
@@ -6695,7 +6658,7 @@
       "repo": "batinium/gta-sa-ps2-recompiled",
       "url": "https://github.com/batinium/gta-sa-ps2-recompiled",
       "description": "GTA San Andreas (PS2) statically recompiled into a native program, with mod support. Bring your own disc.",
-      "stars": 380,
+      "stars": 381,
       "forks": 18,
       "language": "C++",
       "createdAt": "2026-11-22T09:44:51Z",
@@ -6734,7 +6697,7 @@
       "repo": "bc160201983/GoW-Ascension-Recomp",
       "url": "https://github.com/bc160201983/GoW-Ascension-Recomp",
       "description": "Static recompilation of God of War: Ascension (PS3) to native Windows. Bring your own game. Single player and community online multiplayer.",
-      "stars": 342,
+      "stars": 344,
       "forks": 14,
       "language": "C",
       "createdAt": "2026-11-14T18:53:22Z",
@@ -6848,7 +6811,7 @@
       "repo": "Re-TeRo17/ratchet-tod-recomp",
       "url": "https://github.com/Re-TeRo17/ratchet-tod-recomp",
       "description": "Ratchet & Clank: Tools of Destruction native PC port (PS3 static recompilation) – 4K, 60 fps, DualSense, Windows",
-      "stars": 198,
+      "stars": 199,
       "forks": 5,
       "language": "C++",
       "createdAt": "2026-11-01T23:50:30Z",
@@ -6973,7 +6936,7 @@
       "repo": "BevelTipDrip/medievil-dans-revival",
       "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
       "description": "This is a port for the 2019 MediEvil PS4 Remake for the PC & Steamdeck ( Linux / Windows ). The goal of this project is to optimize performance to the highest degree possible. The project can currently exceed 60 FPS on steam deck, and hold 60 in the heaviest areas. DLSS, custom Glyphs, Mouse input, HDR, native PC menus, and more.",
-      "stars": 128,
+      "stars": 130,
       "forks": 5,
       "language": "C++",
       "createdAt": "2026-10-18T05:30:03Z",
@@ -7023,7 +6986,7 @@
       "forks": 6,
       "language": "C++",
       "createdAt": "2026-10-27T19:09:42Z",
-      "pushedAt": "2026-12-21T00:44:02Z",
+      "pushedAt": "2026-12-21T11:27:48Z",
       "forkOf": null,
       "platform": "ps2",
       "kind": "port",
@@ -7207,11 +7170,11 @@
       "repo": "TGP482/Xbox360XEXRecomp",
       "url": "https://github.com/TGP482/Xbox360XEXRecomp",
       "description": "A tool for statically recompiling original Xbox 360 games into native executables.",
-      "stars": 48,
+      "stars": 50,
       "forks": 9,
       "language": "C++",
       "createdAt": "2026-10-07T10:00:11Z",
-      "pushedAt": "2026-12-20T21:59:26Z",
+      "pushedAt": "2026-12-21T13:32:25Z",
       "forkOf": null,
       "platform": "x360",
       "kind": "port",
@@ -7744,7 +7707,7 @@
       "repo": "afkarxyz/PistonPort",
       "url": "https://github.com/afkarxyz/PistonPort",
       "description": "An unofficial native Windows x64 port of Cars 3: Driven to Win (PS4).",
-      "stars": 22,
+      "stars": 23,
       "forks": 0,
       "language": "C++",
       "createdAt": "2026-11-21T07:50:19Z",
@@ -7811,6 +7774,43 @@
       "statusHint": "early",
       "firstSeen": "2026-11-11T06:16:59.152Z",
       "_readmeHash": "12857",
+      "copies": 0
+    },
+    {
+      "repo": "shameless-vibecoder/OveredV",
+      "url": "https://github.com/shameless-vibecoder/OveredV",
+      "description": "Clean-room static recompilation of Armored Core V (BETA) & Armored Core: Verdict Day (ALPHA) for native Linux & Windows",
+      "stars": 17,
+      "forks": 1,
+      "language": "C++",
+      "createdAt": "2026-12-04T08:57:02Z",
+      "pushedAt": "2026-12-21T12:12:06Z",
+      "forkOf": null,
+      "platform": "ps3",
+      "kind": "port",
+      "score": 13,
+      "reasons": [
+        "+2 \\bps[234]\\b|playstation ",
+        "+2 \\bnative(ly)?\\b|\\bnativo",
+        "+2 (readme) pc[- ]port|port (nativo ",
+        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
+        "+2 bbport|bloodborne_pc|gow",
+        "+1 (readme) bring your own|your own ",
+        "+1 (readme) \\bvulkan\\b",
+        "+1 recomp|static recompil|d"
+      ],
+      "cusa": [],
+      "game": "ac4",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "fps": [
+        "60 FPS"
+      ],
+      "statusHint": "playable",
+      "firstSeen": "2026-12-04T20:52:51.905Z",
+      "_readmeHash": "6175",
       "copies": 0
     },
     {
@@ -8389,7 +8389,7 @@
       "forks": 0,
       "language": "C++",
       "createdAt": "2026-11-15T02:11:12Z",
-      "pushedAt": "2026-12-20T22:30:29Z",
+      "pushedAt": "2026-12-21T07:37:49Z",
       "forkOf": null,
       "platform": "ps3",
       "kind": "port",
@@ -8451,6 +8451,47 @@
       "statusHint": "playable",
       "firstSeen": "2026-11-02T06:03:04.538Z",
       "_readmeHash": "19769",
+      "copies": 0
+    },
+    {
+      "repo": "bses2018/dw8port",
+      "url": "https://github.com/bses2018/dw8port",
+      "description": "Native PC port of the PS4 version of Dynasty Warriors 8: Xtreme Legends CE (bring your own game files)",
+      "stars": 4,
+      "forks": 0,
+      "language": "C++",
+      "createdAt": "2026-12-07T06:42:59Z",
+      "pushedAt": "2026-12-21T02:41:41Z",
+      "forkOf": null,
+      "platform": "ps4",
+      "kind": "port",
+      "score": 13,
+      "reasons": [
+        "+2 \\bps[234]\\b|playstation ",
+        "+2 \\bnative(ly)?\\b|\\bnativo",
+        "+3 pc[- ]port|port (nativo ",
+        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
+        "+2 bring your own|your own ",
+        "+1 (readme) \\bvulkan\\b",
+        "+1 (readme) \\beboot\\.(bin|elf)\\b|par"
+      ],
+      "cusa": [
+        "CUSA00365"
+      ],
+      "game": null,
+      "platforms": [
+        "windows"
+      ],
+      "fps": [
+        "60 FPS",
+        "90–240 FPS",
+        "240 FPS",
+        "57 FPS",
+        "40 FPS"
+      ],
+      "statusHint": "playable",
+      "firstSeen": "2026-12-07T08:06:44.714Z",
+      "_readmeHash": "22248",
       "copies": 0
     },
     {
@@ -8875,47 +8916,6 @@
       "statusHint": "playable",
       "firstSeen": "2026-11-16T06:28:19.716Z",
       "_readmeHash": "5273",
-      "copies": 0
-    },
-    {
-      "repo": "bses2018/dw8port",
-      "url": "https://github.com/bses2018/dw8port",
-      "description": "Native PC port of the PS4 version of Dynasty Warriors 8: Xtreme Legends CE (bring your own game files)",
-      "stars": 2,
-      "forks": 0,
-      "language": "C++",
-      "createdAt": "2026-12-07T06:42:59Z",
-      "pushedAt": "2026-12-21T02:41:41Z",
-      "forkOf": null,
-      "platform": "ps4",
-      "kind": "port",
-      "score": 13,
-      "reasons": [
-        "+2 \\bps[234]\\b|playstation ",
-        "+2 \\bnative(ly)?\\b|\\bnativo",
-        "+3 pc[- ]port|port (nativo ",
-        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
-        "+2 bring your own|your own ",
-        "+1 (readme) \\bvulkan\\b",
-        "+1 (readme) \\beboot\\.(bin|elf)\\b|par"
-      ],
-      "cusa": [
-        "CUSA00365"
-      ],
-      "game": null,
-      "platforms": [
-        "windows"
-      ],
-      "fps": [
-        "60 FPS",
-        "90–240 FPS",
-        "240 FPS",
-        "57 FPS",
-        "40 FPS"
-      ],
-      "statusHint": "playable",
-      "firstSeen": "2026-12-07T08:06:44.714Z",
-      "_readmeHash": "22248",
       "copies": 0
     },
     {
@@ -9924,37 +9924,6 @@
       "copies": 0
     },
     {
-      "repo": "paralhama/CNK_Recomp_ps2",
-      "url": "https://github.com/paralhama/CNK_Recomp_ps2",
-      "description": "Projeto open-source de port nativo para PC de Crash Nitro Kart (PS2) via recompilação estática. Não inclui arquivos do jogo; cada usuário deve usar seu próprio dump legal.",
-      "stars": 0,
-      "forks": 0,
-      "language": null,
-      "createdAt": "2026-12-18T04:02:28Z",
-      "pushedAt": "2026-12-20T23:25:09Z",
-      "forkOf": null,
-      "platform": "ps2",
-      "kind": "port",
-      "score": 13,
-      "reasons": [
-        "+2 \\bps[234]\\b|playstation ",
-        "+2 \\bnative(ly)?\\b|\\bnativo",
-        "+3 pc[- ]port|port (nativo ",
-        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
-        "+1 (readme) bbport|bloodborne_pc|gow",
-        "+2 bring your own|your own ",
-        "+1 recomp|static recompil|d"
-      ],
-      "cusa": [],
-      "game": null,
-      "platforms": [],
-      "fps": [],
-      "statusHint": "playable",
-      "firstSeen": "2026-12-18T05:21:03.131Z",
-      "_readmeHash": "4932",
-      "copies": 0
-    },
-    {
       "repo": "magnusyunus7/Shadow-Hearts-Covenant-PC-port",
       "url": "https://github.com/magnusyunus7/Shadow-Hearts-Covenant-PC-port",
       "description": "Native Windows port of Shadow Hearts: Covenant (PS2), built by statically recompiling the game's MIPS code to C++ with PS2Recomp. Uses Vulkan graphics and translated VU1/sound-driver code. (Work in progress, and no game data is included)",
@@ -9962,7 +9931,7 @@
       "forks": 0,
       "language": "C++",
       "createdAt": "2026-11-23T11:27:23Z",
-      "pushedAt": "2026-12-20T12:51:36Z",
+      "pushedAt": "2026-12-21T13:36:08Z",
       "forkOf": null,
       "platform": "ps2",
       "kind": "port",
@@ -9985,6 +9954,42 @@
       "statusHint": "playable",
       "firstSeen": "2026-12-14T07:55:54.268Z",
       "_readmeHash": "2489",
+      "copies": 0
+    },
+    {
+      "repo": "kuzituri/kaido3-recomp",
+      "url": "https://github.com/kuzituri/kaido3-recomp",
+      "description": "Native PC port of KAIDO -Touge no Densetsu- (Tokyo Xtreme Racer: Drift 2, SLPM_660.22): C++/SDL3 SDL_GPU reimplementation, checked against a PS2Recomp-based oracle. Bring your own game.",
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "createdAt": "2026-11-30T06:02:23Z",
+      "pushedAt": "2026-12-21T09:54:50Z",
+      "forkOf": null,
+      "platform": "ps2",
+      "kind": "port",
+      "score": 13,
+      "reasons": [
+        "+2 \\bps[234]\\b|playstation ",
+        "+2 \\bnative(ly)?\\b|\\bnativo",
+        "+3 pc[- ]port|port (nativo ",
+        "+2 bbport|bloodborne_pc|gow",
+        "+2 bring your own|your own ",
+        "+1 \\bvulkan\\b",
+        "+1 recomp|static recompil|d"
+      ],
+      "cusa": [],
+      "game": null,
+      "platforms": [
+        "windows"
+      ],
+      "fps": [
+        "60 FPS",
+        "18 FPS"
+      ],
+      "statusHint": "early",
+      "firstSeen": "2026-12-01T02:02:28.564Z",
+      "_readmeHash": "7665",
       "copies": 0
     },
     {
@@ -10056,6 +10061,37 @@
       "copies": 0
     },
     {
+      "repo": "paralhama/CNK_Recomp_ps2",
+      "url": "https://github.com/paralhama/CNK_Recomp_ps2",
+      "description": "Projeto open-source de port nativo para PC de Crash Nitro Kart (PS2) via recompilação estática. Não inclui arquivos do jogo; cada usuário deve usar seu próprio dump legal.",
+      "stars": 0,
+      "forks": 0,
+      "language": null,
+      "createdAt": "2026-12-18T04:02:28Z",
+      "pushedAt": "2026-12-20T23:25:09Z",
+      "forkOf": null,
+      "platform": "ps2",
+      "kind": "port",
+      "score": 13,
+      "reasons": [
+        "+2 \\bps[234]\\b|playstation ",
+        "+2 \\bnative(ly)?\\b|\\bnativo",
+        "+3 pc[- ]port|port (nativo ",
+        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
+        "+1 (readme) bbport|bloodborne_pc|gow",
+        "+2 bring your own|your own ",
+        "+1 recomp|static recompil|d"
+      ],
+      "cusa": [],
+      "game": null,
+      "platforms": [],
+      "fps": [],
+      "statusHint": "playable",
+      "firstSeen": "2026-12-18T05:21:03.131Z",
+      "_readmeHash": "4932",
+      "copies": 0
+    },
+    {
       "repo": "myyuan43/guardian-heroes-linux-arm64",
       "url": "https://github.com/myyuan43/guardian-heroes-linux-arm64",
       "description": "守护英雄 HD · Linux ARM64 porting kit for Retroid Pocket 5 and Pocknix. Vulkan shadow and sprite shading fixes. Bring your own XBLA game files.",
@@ -10089,41 +10125,6 @@
       "statusHint": "unknown",
       "firstSeen": "2026-12-20T12:13:21.607Z",
       "_readmeHash": "4146",
-      "copies": 0
-    },
-    {
-      "repo": "kuzituri/kaido3-recomp",
-      "url": "https://github.com/kuzituri/kaido3-recomp",
-      "description": "Native PC port of KAIDO -Touge no Densetsu- (Tokyo Xtreme Racer: Drift 2, SLPM_660.22): C++/SDL3 SDL_GPU reimplementation, checked against a PS2Recomp-based oracle. Bring your own game.",
-      "stars": 0,
-      "forks": 0,
-      "language": "C++",
-      "createdAt": "2026-11-30T06:02:23Z",
-      "pushedAt": "2026-12-18T21:14:58Z",
-      "forkOf": null,
-      "platform": "ps2",
-      "kind": "port",
-      "score": 13,
-      "reasons": [
-        "+2 \\bps[234]\\b|playstation ",
-        "+2 \\bnative(ly)?\\b|\\bnativo",
-        "+3 pc[- ]port|port (nativo ",
-        "+2 bbport|bloodborne_pc|gow",
-        "+2 bring your own|your own ",
-        "+1 \\bvulkan\\b",
-        "+1 recomp|static recompil|d"
-      ],
-      "cusa": [],
-      "game": null,
-      "platforms": [
-        "windows"
-      ],
-      "fps": [
-        "60 FPS"
-      ],
-      "statusHint": "early",
-      "firstSeen": "2026-12-01T02:02:28.564Z",
-      "_readmeHash": "6753",
       "copies": 0
     },
     {
@@ -11060,7 +11061,7 @@
       "repo": "Supermedo/gowc-pc",
       "url": "https://github.com/Supermedo/gowc-pc",
       "description": "Native PC port of God of War and God of War II from the PS3 God of War Collection, decompiled to C++. Bring your own copy. https://discord.gg/2uVGhvhZNQ",
-      "stars": 246,
+      "stars": 250,
       "forks": 10,
       "language": "C++",
       "createdAt": "2026-12-08T18:59:00Z",
@@ -11133,7 +11134,7 @@
       "repo": "saulob/god-of-war-sons-of-sparta-pc",
       "url": "https://github.com/saulob/god-of-war-sons-of-sparta-pc",
       "description": "God of War: Sons of Sparta native PC port with exclusive online co-op, worldwide leaderboards, trophies, True Ultrawide, 4K and 240 FPS for Windows, Linux and Steam Deck",
-      "stars": 126,
+      "stars": 127,
       "forks": 4,
       "language": "C++",
       "createdAt": "2026-11-17T05:12:45Z",
@@ -11393,7 +11394,7 @@
       "forks": 2,
       "language": "C",
       "createdAt": "2026-11-02T15:13:33Z",
-      "pushedAt": "2026-12-20T08:32:49Z",
+      "pushedAt": "2026-12-21T08:32:52Z",
       "forkOf": null,
       "platform": "ps2",
       "kind": "port",
@@ -11949,6 +11950,42 @@
       "copies": 0
     },
     {
+      "repo": "PotatoRecomp/GodHand-PS2Recomp",
+      "url": "https://github.com/PotatoRecomp/GodHand-PS2Recomp",
+      "description": "Experimental Windows x64 recompilation of God Hand (SLUS_215.03) using PS2-ELFRecomp.",
+      "stars": 21,
+      "forks": 0,
+      "language": "C++",
+      "createdAt": "2026-12-15T08:34:59Z",
+      "pushedAt": "2026-12-21T06:49:06Z",
+      "forkOf": null,
+      "platform": "ps2",
+      "kind": "port",
+      "score": 12,
+      "reasons": [
+        "+2 \\bps[234]\\b|playstation ",
+        "+1 (readme) \\bnative(ly)?\\b|\\bnativo",
+        "+2 (readme) pc[- ]port|port (nativo ",
+        "+3 \\bCUSA\\d{5}\\b|\\b(slus|sc",
+        "+2 bbport|bloodborne_pc|gow",
+        "+1 (readme) \\bvulkan\\b",
+        "+1 recomp|static recompil|d"
+      ],
+      "cusa": [],
+      "game": null,
+      "platforms": [
+        "windows"
+      ],
+      "fps": [
+        "60 FPS",
+        "30 FPS"
+      ],
+      "statusHint": "unknown",
+      "firstSeen": "2026-12-20T05:00:12.307Z",
+      "_readmeHash": "7982",
+      "copies": 0
+    },
+    {
       "repo": "TheBozos/Shinobido_WOTN_Recomp",
       "url": "https://github.com/TheBozos/Shinobido_WOTN_Recomp",
       "description": "Native PC port of Shinobido: Way of the Ninja (PS2, SCES-53931): static recompilation on BozoEngine",
@@ -11956,7 +11993,7 @@
       "forks": 0,
       "language": "C++",
       "createdAt": "2026-11-23T14:09:11Z",
-      "pushedAt": "2026-12-18T10:52:10Z",
+      "pushedAt": "2026-12-21T14:52:05Z",
       "forkOf": null,
       "platform": "ps2",
       "kind": "port",
@@ -12146,42 +12183,6 @@
       "statusHint": "early",
       "firstSeen": "2026-11-12T15:17:11.559Z",
       "_readmeHash": "10579",
-      "copies": 0
-    },
-    {
-      "repo": "PotatoRecomp/GodHand-PS2Recomp",
-      "url": "https://github.com/PotatoRecomp/GodHand-PS2Recomp",
-      "description": "Experimental Windows x64 recompilation of God Hand (SLUS_215.03) using PS2-ELFRecomp.",
-      "stars": 17,
-      "forks": 0,
-      "language": "C++",
-      "createdAt": "2026-12-15T08:34:59Z",
-      "pushedAt": "2026-12-21T00:49:55Z",
-      "forkOf": null,
-      "platform": "ps2",
-      "kind": "port",
-      "score": 12,
-      "reasons": [
-        "+2 \\bps[234]\\b|playstation ",
-        "+1 (readme) \\bnative(ly)?\\b|\\bnativo",
-        "+2 (readme) pc[- ]port|port (nativo ",
-        "+3 \\bCUSA\\d{5}\\b|\\b(slus|sc",
-        "+2 bbport|bloodborne_pc|gow",
-        "+1 (readme) \\bvulkan\\b",
-        "+1 recomp|static recompil|d"
-      ],
-      "cusa": [],
-      "game": null,
-      "platforms": [
-        "windows"
-      ],
-      "fps": [
-        "60 FPS",
-        "30 FPS"
-      ],
-      "statusHint": "unknown",
-      "firstSeen": "2026-12-20T05:00:12.307Z",
-      "_readmeHash": "7982",
       "copies": 0
     },
     {
@@ -12615,6 +12616,39 @@
       "copies": 0
     },
     {
+      "repo": "PotatoRecomp/HCTP-PS2Recomp",
+      "url": "https://github.com/PotatoRecomp/HCTP-PS2Recomp",
+      "description": "An unofficial native PC (Windows x64) and Android (ARM64) port of WWE SmackDown! Here Comes the Pain (PS2) via static recompilation.",
+      "stars": 9,
+      "forks": 0,
+      "language": "C++",
+      "createdAt": "2026-12-15T05:20:48Z",
+      "pushedAt": "2026-12-21T05:55:09Z",
+      "forkOf": null,
+      "platform": "ps2",
+      "kind": "port",
+      "score": 12,
+      "reasons": [
+        "+2 \\bps[234]\\b|playstation ",
+        "+2 \\bnative(ly)?\\b|\\bnativo",
+        "+2 (readme) pc[- ]port|port (nativo ",
+        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
+        "+2 bbport|bloodborne_pc|gow",
+        "+1 (readme) \\bvulkan\\b",
+        "+1 recomp|static recompil|d"
+      ],
+      "cusa": [],
+      "game": "wwe-12",
+      "platforms": [
+        "windows"
+      ],
+      "fps": [],
+      "statusHint": "early",
+      "firstSeen": "2026-12-18T12:44:43.738Z",
+      "_readmeHash": "7133",
+      "copies": 0
+    },
+    {
       "repo": "retrogameworld/PoPClassic-Recomp",
       "url": "https://github.com/retrogameworld/PoPClassic-Recomp",
       "description": "Prince of Persia Classic (Xbox 360 XBLA) as a native Windows game: static recompilation, real 120 fps with smooth animation, up to 4K, HD textures made on your PC. Bring your own game.",
@@ -12694,7 +12728,7 @@
       "forks": 3,
       "language": "C++",
       "createdAt": "2026-11-05T00:08:53Z",
-      "pushedAt": "2026-12-18T14:30:16Z",
+      "pushedAt": "2026-12-21T14:57:49Z",
       "forkOf": null,
       "platform": "ps3",
       "kind": "port",
@@ -13085,39 +13119,6 @@
       "copies": 0
     },
     {
-      "repo": "PotatoRecomp/HCTP-PS2Recomp",
-      "url": "https://github.com/PotatoRecomp/HCTP-PS2Recomp",
-      "description": "An unofficial native PC (Windows x64) and Android (ARM64) port of WWE SmackDown! Here Comes the Pain (PS2) via static recompilation.",
-      "stars": 5,
-      "forks": 0,
-      "language": "C++",
-      "createdAt": "2026-12-15T05:20:48Z",
-      "pushedAt": "2026-12-19T07:30:00Z",
-      "forkOf": null,
-      "platform": "ps2",
-      "kind": "port",
-      "score": 12,
-      "reasons": [
-        "+2 \\bps[234]\\b|playstation ",
-        "+2 \\bnative(ly)?\\b|\\bnativo",
-        "+2 (readme) pc[- ]port|port (nativo ",
-        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
-        "+2 bbport|bloodborne_pc|gow",
-        "+1 (readme) \\bvulkan\\b",
-        "+1 recomp|static recompil|d"
-      ],
-      "cusa": [],
-      "game": "wwe-12",
-      "platforms": [
-        "windows"
-      ],
-      "fps": [],
-      "statusHint": "early",
-      "firstSeen": "2026-12-18T12:44:43.738Z",
-      "_readmeHash": "7133",
-      "copies": 0
-    },
-    {
       "repo": "Vyzroh/parappa2-recomp",
       "url": "https://github.com/Vyzroh/parappa2-recomp",
       "description": "Static recompilation PC port of PaRappa the Rapper 2 (USA / SCUS-97167) using ps-recomp (Odin + Vulkan + SDL2). Bring your own dump.",
@@ -13399,6 +13400,45 @@
       "copies": 0
     },
     {
+      "repo": "screambl00dyg0re/eoh-pc-releases",
+      "url": "https://github.com/screambl00dyg0re/eoh-pc-releases",
+      "description": "Downloads and bug reports for the unofficial Eyes of Heaven PC port (no game files)",
+      "stars": 3,
+      "forks": 0,
+      "language": null,
+      "createdAt": "2026-11-17T18:14:32Z",
+      "pushedAt": "2026-12-21T11:10:20Z",
+      "forkOf": null,
+      "platform": "ps4",
+      "kind": "port",
+      "score": 12,
+      "reasons": [
+        "+1 (readme) \\bps[234]\\b|playstation ",
+        "+1 (readme) \\bnative(ly)?\\b|\\bnativo",
+        "+3 pc[- ]port|port (nativo ",
+        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
+        "+1 (readme) bbport|bloodborne_pc|gow",
+        "+2 bring your own|your own ",
+        "+1 (readme) \\bvulkan\\b",
+        "+1 (readme) \\beboot\\.(bin|elf)\\b|par"
+      ],
+      "cusa": [
+        "CUSA04909"
+      ],
+      "game": null,
+      "platforms": [
+        "windows"
+      ],
+      "fps": [
+        "60 FPS",
+        "30 FPS"
+      ],
+      "statusHint": "playable",
+      "firstSeen": "2026-11-20T07:15:43.929Z",
+      "_readmeHash": "7746",
+      "copies": 0
+    },
+    {
       "repo": "CrimsonSZ-Q/battride-recomp",
       "url": "https://github.com/CrimsonSZ-Q/battride-recomp",
       "description": "Experimental native Windows PC port of Kamen Rider: Battride War - Premium TV Sound Edition (PS3, BLJS10219 v1.02) via static recompilation with ps3recomp, Direct3D 12 & Vulkan 1.0. Requires your own game files to play or build.",
@@ -13651,7 +13691,7 @@
       "forks": 0,
       "language": "C++",
       "createdAt": "2026-12-15T13:15:48Z",
-      "pushedAt": "2026-12-15T14:30:18Z",
+      "pushedAt": "2026-12-21T13:27:28Z",
       "forkOf": null,
       "platform": "ps2",
       "kind": "port",
@@ -14220,7 +14260,7 @@
       "forks": 0,
       "language": "C++",
       "createdAt": "2026-12-20T23:24:20Z",
-      "pushedAt": "2026-12-21T03:19:05Z",
+      "pushedAt": "2026-12-21T11:52:21Z",
       "forkOf": null,
       "platform": "x360",
       "kind": "port",
@@ -14242,9 +14282,9 @@
         "linux"
       ],
       "fps": [],
-      "statusHint": "unknown",
+      "statusHint": "early",
       "firstSeen": "2026-12-21T05:38:20.790Z",
-      "_readmeHash": "8148",
+      "_readmeHash": "9420",
       "copies": 0
     },
     {
@@ -14547,6 +14587,41 @@
       "statusHint": "unknown",
       "firstSeen": "2026-12-20T17:23:44.124Z",
       "_readmeHash": "5276",
+      "copies": 0
+    },
+    {
+      "repo": "345688646789-ui/project-spider-nx2",
+      "url": "https://github.com/345688646789-ui/project-spider-nx2",
+      "description": "Project Spider — Native Nintendo Switch 2 (OunceVK / kaiHEN) port of Spider-Man: Shattered Dimensions (Xbox 360 recompilation via ReXGlue). Requires your own Xbox 360 dump. WIP.",
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "createdAt": "2026-12-21T14:11:14Z",
+      "pushedAt": "2026-12-21T14:15:02Z",
+      "forkOf": null,
+      "platform": "x360",
+      "kind": "port",
+      "score": 12,
+      "reasons": [
+        "+2 \\bps[234]\\b|playstation ",
+        "+2 \\bnative(ly)?\\b|\\bnativo",
+        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
+        "+2 bbport|bloodborne_pc|gow",
+        "+1 (readme) bring your own|your own ",
+        "+1 (readme) \\bvulkan\\b",
+        "+1 recomp|static recompil|d",
+        "+1 (readme) \\beboot\\.(bin|elf)\\b|par"
+      ],
+      "cusa": [],
+      "game": null,
+      "platforms": [],
+      "fps": [
+        "30 FPS",
+        "29–33 FPS"
+      ],
+      "statusHint": "early",
+      "firstSeen": "2026-12-21T15:14:41.707Z",
+      "_readmeHash": "10200",
       "copies": 0
     },
     {
@@ -15383,11 +15458,11 @@
       "repo": "andrewnakas/gtav-recomp",
       "url": "https://github.com/andrewnakas/gtav-recomp",
       "description": "GTA V (Xbox 360, TU27) static recompilation with ReXGlue",
-      "stars": 464,
-      "forks": 62,
+      "stars": 480,
+      "forks": 65,
       "language": "C++",
       "createdAt": "2026-11-02T06:05:20Z",
-      "pushedAt": "2026-12-16T16:46:52Z",
+      "pushedAt": "2026-12-21T09:55:30Z",
       "forkOf": null,
       "platform": "x360",
       "kind": "port",
@@ -15505,7 +15580,7 @@
       "repo": "kastieloficial/RE-Code-Veronica-PS3-HD-Recomp-PC",
       "url": "https://github.com/kastieloficial/RE-Code-Veronica-PS3-HD-Recomp-PC",
       "description": "Resident Evil Code: Veronica X HD - PS3 static recompilation port (hobby, no game data)",
-      "stars": 262,
+      "stars": 261,
       "forks": 8,
       "language": "C",
       "createdAt": "2026-10-13T03:43:46Z",
@@ -15543,11 +15618,11 @@
       "repo": "DivinusX/a-port-of-the-order-1886-thats-actually-alive",
       "url": "https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive",
       "description": "Unofficial native PC port of The Order: 1886 for Windows and Linux. Vulkan, native mouse, DLSS/FSR, adaptive memory and smoother warm-cache gameplay. Own game copy required.",
-      "stars": 166,
+      "stars": 167,
       "forks": 2,
       "language": "Python",
       "createdAt": "2026-11-07T02:34:02Z",
-      "pushedAt": "2026-12-20T21:42:10Z",
+      "pushedAt": "2026-12-21T14:31:43Z",
       "forkOf": null,
       "platform": "ps4",
       "kind": "port",
@@ -15707,7 +15782,7 @@
       "forks": 1,
       "language": "Python",
       "createdAt": "2026-11-05T03:17:31Z",
-      "pushedAt": "2026-12-21T05:11:39Z",
+      "pushedAt": "2026-12-21T09:28:23Z",
       "forkOf": null,
       "platform": "ps3",
       "kind": "port",
@@ -15965,8 +16040,8 @@
       "repo": "CaiusCodes/Outrun-Online-Arcade-XBLA-PC-Recomp",
       "url": "https://github.com/CaiusCodes/Outrun-Online-Arcade-XBLA-PC-Recomp",
       "description": "Native Windows PC recompilation of OutRun Online Arcade (Xbox 360/XBLA) using ReXGlue. Requires your own copy.",
-      "stars": 65,
-      "forks": 2,
+      "stars": 66,
+      "forks": 3,
       "language": "C++",
       "createdAt": "2026-11-06T13:43:31Z",
       "pushedAt": "2026-12-20T23:35:48Z",
@@ -16409,7 +16484,7 @@
       "forks": 3,
       "language": "C++",
       "createdAt": "2026-10-28T08:55:51Z",
-      "pushedAt": "2026-12-18T05:09:01Z",
+      "pushedAt": "2026-12-21T10:06:07Z",
       "forkOf": null,
       "platform": "ps2",
       "kind": "port",
@@ -16433,7 +16508,7 @@
       ],
       "statusHint": "playable",
       "firstSeen": "2026-12-07T08:07:46.653Z",
-      "_readmeHash": "8095",
+      "_readmeHash": "8299",
       "copies": 0
     },
     {
@@ -16584,7 +16659,7 @@
       "forks": 4,
       "language": "C++",
       "createdAt": "2026-10-15T07:51:15Z",
-      "pushedAt": "2026-12-21T03:58:56Z",
+      "pushedAt": "2026-12-21T11:49:33Z",
       "forkOf": null,
       "platform": "x360",
       "kind": "port",
@@ -17088,6 +17163,40 @@
       "copies": 0
     },
     {
+      "repo": "ludusregard/SBX-PC",
+      "url": "https://github.com/ludusregard/SBX-PC",
+      "description": "A PC port of Shutokō Battle X (Xbox 360, 2006) for Windows and Linux.",
+      "stars": 11,
+      "forks": 0,
+      "language": "C++",
+      "createdAt": "2026-10-18T02:50:07Z",
+      "pushedAt": "2026-12-20T11:29:19Z",
+      "forkOf": null,
+      "platform": "x360",
+      "kind": "port",
+      "score": 11,
+      "reasons": [
+        "+2 \\bps[234]\\b|playstation ",
+        "+3 pc[- ]port|port (nativo ",
+        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
+        "+1 (readme) bbport|bloodborne_pc|gow",
+        "+1 (readme) \\bvulkan\\b",
+        "+1 (readme) recomp|static recompil|d",
+        "+1 (readme) \\beboot\\.(bin|elf)\\b|par"
+      ],
+      "cusa": [],
+      "game": null,
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "fps": [],
+      "statusHint": "unknown",
+      "firstSeen": "2026-11-18T07:29:10.453Z",
+      "_readmeHash": "6319",
+      "copies": 0
+    },
+    {
       "repo": "kxrxh/lollipop-chainsaw-recomp",
       "url": "https://github.com/kxrxh/lollipop-chainsaw-recomp",
       "description": "The original Xbox 360 version of Lollipop Chainsaw, recompiled for Windows with 60 FPS by default and adjustable render resolution",
@@ -17121,40 +17230,6 @@
       "statusHint": "unknown",
       "firstSeen": "2026-11-12T00:46:49.185Z",
       "_readmeHash": "2013",
-      "copies": 0
-    },
-    {
-      "repo": "ludusregard/SBX-PC",
-      "url": "https://github.com/ludusregard/SBX-PC",
-      "description": "A PC port of Shutokō Battle X (Xbox 360, 2006) for Windows and Linux.",
-      "stars": 11,
-      "forks": 0,
-      "language": "C++",
-      "createdAt": "2026-10-18T02:50:07Z",
-      "pushedAt": "2026-12-20T11:29:19Z",
-      "forkOf": null,
-      "platform": "x360",
-      "kind": "port",
-      "score": 11,
-      "reasons": [
-        "+2 \\bps[234]\\b|playstation ",
-        "+3 pc[- ]port|port (nativo ",
-        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
-        "+1 (readme) bbport|bloodborne_pc|gow",
-        "+1 (readme) \\bvulkan\\b",
-        "+1 (readme) recomp|static recompil|d",
-        "+1 (readme) \\beboot\\.(bin|elf)\\b|par"
-      ],
-      "cusa": [],
-      "game": null,
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "fps": [],
-      "statusHint": "unknown",
-      "firstSeen": "2026-11-18T07:29:10.453Z",
-      "_readmeHash": "6319",
       "copies": 0
     },
     {
@@ -18058,41 +18133,39 @@
       "copies": 0
     },
     {
-      "repo": "screambl00dyg0re/eoh-pc-releases",
-      "url": "https://github.com/screambl00dyg0re/eoh-pc-releases",
-      "description": "Downloads and bug reports for the unofficial Eyes of Heaven PC port (no game files)",
+      "repo": "csrpfivem/PS3NHL15Recomp",
+      "url": "https://github.com/csrpfivem/PS3NHL15Recomp",
+      "description": "Native PC port of NHL 15 via PS3 static recompliation",
       "stars": 3,
       "forks": 0,
-      "language": null,
-      "createdAt": "2026-11-17T18:14:32Z",
-      "pushedAt": "2026-12-17T13:43:00Z",
+      "language": "C",
+      "createdAt": "2026-12-07T21:18:35Z",
+      "pushedAt": "2026-12-10T01:57:14Z",
       "forkOf": null,
-      "platform": "ps4",
+      "platform": "ps3",
       "kind": "port",
       "score": 11,
       "reasons": [
-        "+1 (readme) \\bps[234]\\b|playstation ",
-        "+1 (readme) \\bnative(ly)?\\b|\\bnativo",
+        "+2 \\bps[234]\\b|playstation ",
+        "+2 \\bnative(ly)?\\b|\\bnativo",
         "+3 pc[- ]port|port (nativo ",
         "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
         "+1 (readme) bbport|bloodborne_pc|gow",
-        "+2 bring your own|your own ",
-        "+1 (readme) \\bvulkan\\b"
+        "+1 recomp|static recompil|d"
       ],
-      "cusa": [
-        "CUSA04909"
-      ],
-      "game": null,
+      "cusa": [],
+      "game": "nhl-24",
       "platforms": [
-        "windows"
+        "windows",
+        "linux"
       ],
       "fps": [
         "60 FPS",
         "30 FPS"
       ],
-      "statusHint": "playable",
-      "firstSeen": "2026-11-20T07:15:43.929Z",
-      "_readmeHash": "6986",
+      "statusHint": "early",
+      "firstSeen": "2026-12-08T02:01:41.704Z",
+      "_readmeHash": "12475",
       "copies": 0
     },
     {
@@ -18133,42 +18206,6 @@
       "statusHint": "early",
       "firstSeen": "2026-12-14T07:55:31.552Z",
       "_readmeHash": "17843",
-      "copies": 0
-    },
-    {
-      "repo": "csrpfivem/PS3NHL15Recomp",
-      "url": "https://github.com/csrpfivem/PS3NHL15Recomp",
-      "description": "Native PC port of NHL 15 via PS3 static recompliation",
-      "stars": 3,
-      "forks": 0,
-      "language": "C",
-      "createdAt": "2026-12-07T21:18:35Z",
-      "pushedAt": "2026-12-10T01:57:14Z",
-      "forkOf": null,
-      "platform": "ps3",
-      "kind": "port",
-      "score": 11,
-      "reasons": [
-        "+2 \\bps[234]\\b|playstation ",
-        "+2 \\bnative(ly)?\\b|\\bnativo",
-        "+3 pc[- ]port|port (nativo ",
-        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
-        "+1 (readme) bbport|bloodborne_pc|gow",
-        "+1 recomp|static recompil|d"
-      ],
-      "cusa": [],
-      "game": "nhl-24",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "fps": [
-        "60 FPS",
-        "30 FPS"
-      ],
-      "statusHint": "early",
-      "firstSeen": "2026-12-08T02:01:41.704Z",
-      "_readmeHash": "12475",
       "copies": 0
     },
     {
@@ -18278,40 +18315,6 @@
       "copies": 0
     },
     {
-      "repo": "erikomis/resistance3-recomp",
-      "url": "https://github.com/erikomis/resistance3-recomp",
-      "description": "Resistance 3 (PS3, BCUS98176) statically recompiled to native macOS/arm64 with ps3recomp. No game data included.",
-      "stars": 2,
-      "forks": 0,
-      "language": "Rust",
-      "createdAt": "2026-11-11T22:52:22Z",
-      "pushedAt": "2026-12-19T15:06:45Z",
-      "forkOf": null,
-      "platform": "ps3",
-      "kind": "port",
-      "score": 11,
-      "reasons": [
-        "+2 \\bps[234]\\b|playstation ",
-        "+2 \\bnative(ly)?\\b|\\bnativo",
-        "+3 \\bCUSA\\d{5}\\b|\\b(slus|sc",
-        "+2 bbport|bloodborne_pc|gow",
-        "+1 recomp|static recompil|d",
-        "+1 (readme) \\beboot\\.(bin|elf)\\b|par"
-      ],
-      "cusa": [],
-      "game": null,
-      "platforms": [
-        "macos"
-      ],
-      "fps": [
-        "30 FPS"
-      ],
-      "statusHint": "playable",
-      "firstSeen": "2026-11-12T15:18:05.505Z",
-      "_readmeHash": "11657",
-      "copies": 0
-    },
-    {
       "repo": "TheREALChosen8ball/Spongebob-s-Truth-or-Square-Recomp",
       "url": "https://github.com/TheREALChosen8ball/Spongebob-s-Truth-or-Square-Recomp",
       "description": "A static recompilation of Nickelodeon SpongeBob's Truth or Square (USA) for the Xbox 360 on PC. Please let me know of any issues you may run into.",
@@ -18343,6 +18346,40 @@
       "statusHint": "unknown",
       "firstSeen": "2026-11-23T07:38:23.770Z",
       "_readmeHash": "4010",
+      "copies": 0
+    },
+    {
+      "repo": "erikomis/resistance3-recomp",
+      "url": "https://github.com/erikomis/resistance3-recomp",
+      "description": "Resistance 3 (PS3, BCUS98176) statically recompiled to native macOS/arm64 with ps3recomp. No game data included.",
+      "stars": 2,
+      "forks": 0,
+      "language": "Rust",
+      "createdAt": "2026-11-11T22:52:22Z",
+      "pushedAt": "2026-12-19T15:06:45Z",
+      "forkOf": null,
+      "platform": "ps3",
+      "kind": "port",
+      "score": 11,
+      "reasons": [
+        "+2 \\bps[234]\\b|playstation ",
+        "+2 \\bnative(ly)?\\b|\\bnativo",
+        "+3 \\bCUSA\\d{5}\\b|\\b(slus|sc",
+        "+2 bbport|bloodborne_pc|gow",
+        "+1 recomp|static recompil|d",
+        "+1 (readme) \\beboot\\.(bin|elf)\\b|par"
+      ],
+      "cusa": [],
+      "game": null,
+      "platforms": [
+        "macos"
+      ],
+      "fps": [
+        "30 FPS"
+      ],
+      "statusHint": "playable",
+      "firstSeen": "2026-11-12T15:18:05.505Z",
+      "_readmeHash": "11657",
       "copies": 0
     },
     {
@@ -18676,7 +18713,7 @@
       "forks": 0,
       "language": "C++",
       "createdAt": "2026-12-18T04:02:06Z",
-      "pushedAt": "2026-12-21T02:10:31Z",
+      "pushedAt": "2026-12-21T14:04:38Z",
       "forkOf": null,
       "platform": "x360",
       "kind": "port",
@@ -19116,36 +19153,36 @@
       "copies": 0
     },
     {
-      "repo": "Zexyen/Deimos",
-      "url": "https://github.com/Zexyen/Deimos",
-      "description": "Native PC static recompilation of Armored Core 2: Another Age (PS2, NTSC-U, SLUS-20249)",
+      "repo": "tuliomitico/ATVOF2-Recomp",
+      "url": "https://github.com/tuliomitico/ATVOF2-Recomp",
+      "description": "ATV Offroad Fury 2, recompiled to run natively on PC",
       "stars": 0,
       "forks": 0,
       "language": "C++",
-      "createdAt": "2026-12-18T17:26:30Z",
-      "pushedAt": "2026-12-21T03:41:10Z",
+      "createdAt": "2026-12-07T21:18:41Z",
+      "pushedAt": "2026-12-21T13:18:55Z",
       "forkOf": null,
       "platform": "ps2",
       "kind": "port",
       "score": 11,
       "reasons": [
-        "+2 \\bps[234]\\b|playstation ",
+        "+1 (readme) \\bps[234]\\b|playstation ",
         "+2 \\bnative(ly)?\\b|\\bnativo",
-        "+2 (readme) pc[- ]port|port (nativo ",
-        "+3 \\bCUSA\\d{5}\\b|\\b(slus|sc",
+        "+3 pc[- ]port|port (nativo ",
+        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
+        "+1 (readme) bbport|bloodborne_pc|gow",
         "+1 (readme) \\bvulkan\\b",
         "+1 recomp|static recompil|d"
       ],
       "cusa": [],
-      "game": "ac4",
-      "platforms": [
-        "windows",
-        "linux"
+      "game": null,
+      "platforms": [],
+      "fps": [
+        "60 FPS"
       ],
-      "fps": [],
-      "statusHint": "unknown",
-      "firstSeen": "2026-12-18T22:01:22.307Z",
-      "_readmeHash": "5743",
+      "statusHint": "early",
+      "firstSeen": "2026-12-09T03:53:00.472Z",
+      "_readmeHash": "8211",
       "copies": 0
     },
     {
@@ -19178,39 +19215,6 @@
       "statusHint": "research",
       "firstSeen": "2026-12-08T02:02:31.356Z",
       "_readmeHash": "8972",
-      "copies": 0
-    },
-    {
-      "repo": "edremix/SWOS-HD-Edition",
-      "url": "https://github.com/edremix/SWOS-HD-Edition",
-      "description": "Sensible World of Soccer HD Edition XBOX 360 PC-Port by edremix — ROM-free Windows release, HD presentation and practical 2026/27 data. Original Xbox 360 game required.",
-      "stars": 0,
-      "forks": 0,
-      "language": "C#",
-      "createdAt": "2026-12-03T12:16:47Z",
-      "pushedAt": "2026-12-21T00:44:31Z",
-      "forkOf": null,
-      "platform": "x360",
-      "kind": "port",
-      "score": 11,
-      "reasons": [
-        "+2 \\bps[234]\\b|playstation ",
-        "+1 (readme) \\bnative(ly)?\\b|\\bnativo",
-        "+3 pc[- ]port|port (nativo ",
-        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
-        "+1 (readme) bbport|bloodborne_pc|gow",
-        "+1 (readme) recomp|static recompil|d",
-        "+1 (readme) \\beboot\\.(bin|elf)\\b|par"
-      ],
-      "cusa": [],
-      "game": null,
-      "platforms": [
-        "windows"
-      ],
-      "fps": [],
-      "statusHint": "unknown",
-      "firstSeen": "2026-12-04T07:59:46.183Z",
-      "_readmeHash": "8140",
       "copies": 0
     },
     {
@@ -19319,6 +19323,39 @@
       "copies": 0
     },
     {
+      "repo": "edremix/SWOS-HD-Edition",
+      "url": "https://github.com/edremix/SWOS-HD-Edition",
+      "description": "Sensible World of Soccer HD Edition XBOX 360 PC-Port by edremix — ROM-free Windows release, HD presentation and practical 2026/27 data. Original Xbox 360 game required.",
+      "stars": 0,
+      "forks": 0,
+      "language": "C#",
+      "createdAt": "2026-12-03T12:16:47Z",
+      "pushedAt": "2026-12-21T00:44:31Z",
+      "forkOf": null,
+      "platform": "x360",
+      "kind": "port",
+      "score": 11,
+      "reasons": [
+        "+2 \\bps[234]\\b|playstation ",
+        "+1 (readme) \\bnative(ly)?\\b|\\bnativo",
+        "+3 pc[- ]port|port (nativo ",
+        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
+        "+1 (readme) bbport|bloodborne_pc|gow",
+        "+1 (readme) recomp|static recompil|d",
+        "+1 (readme) \\beboot\\.(bin|elf)\\b|par"
+      ],
+      "cusa": [],
+      "game": null,
+      "platforms": [
+        "windows"
+      ],
+      "fps": [],
+      "statusHint": "unknown",
+      "firstSeen": "2026-12-04T07:59:46.183Z",
+      "_readmeHash": "8140",
+      "copies": 0
+    },
+    {
       "repo": "EduDicaseGameplay/LuigisMansion2-X360",
       "url": "https://github.com/EduDicaseGameplay/LuigisMansion2-X360",
       "description": "Native Xbox 360 port of Luigi's Mansion 2 / Dark Moon (Nintendo 3DS), in development. The game is recompiled from your own cartridge into a native .xex, with no 3DS emulation: the console's own graphics, sound and controller, and both 3DS screens on the TV. Already playable on real hardware. No game data included. Unofficial fan project.",
@@ -19349,6 +19386,72 @@
       "statusHint": "playable",
       "firstSeen": "2026-12-16T06:01:18.436Z",
       "_readmeHash": "3602",
+      "copies": 0
+    },
+    {
+      "repo": "red-asphalt/red-asphalt-recomp",
+      "url": "https://github.com/red-asphalt/red-asphalt-recomp",
+      "description": "Native PC port of Red Asphalt (PS1, 1997, SLUS-00282) via static recompilation with PSXRecomp. It runs alongside a matching decompilation, and ported functions are checked against the original code. Includes a Modernized profile with widescreen and texture filtering. No game data included; bring your own disc.",
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "createdAt": "2026-12-03T13:03:12Z",
+      "pushedAt": "2026-12-21T13:14:22Z",
+      "forkOf": null,
+      "platform": "ps2",
+      "kind": "port",
+      "score": 11,
+      "reasons": [
+        "+2 \\bnative(ly)?\\b|\\bnativo",
+        "+3 pc[- ]port|port (nativo ",
+        "+3 \\bCUSA\\d{5}\\b|\\b(slus|sc",
+        "+2 bring your own|your own ",
+        "+1 recomp|static recompil|d"
+      ],
+      "cusa": [],
+      "game": null,
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "fps": [],
+      "statusHint": "playable",
+      "firstSeen": "2026-12-04T07:59:52.391Z",
+      "_readmeHash": "5414",
+      "copies": 0
+    },
+    {
+      "repo": "Zexyen/Deimos",
+      "url": "https://github.com/Zexyen/Deimos",
+      "description": "Native PC static recompilation of Armored Core 2: Another Age (PS2, NTSC-U, SLUS-20249)",
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "createdAt": "2026-12-18T17:26:30Z",
+      "pushedAt": "2026-12-21T03:41:10Z",
+      "forkOf": null,
+      "platform": "ps2",
+      "kind": "port",
+      "score": 11,
+      "reasons": [
+        "+2 \\bps[234]\\b|playstation ",
+        "+2 \\bnative(ly)?\\b|\\bnativo",
+        "+2 (readme) pc[- ]port|port (nativo ",
+        "+3 \\bCUSA\\d{5}\\b|\\b(slus|sc",
+        "+1 (readme) \\bvulkan\\b",
+        "+1 recomp|static recompil|d"
+      ],
+      "cusa": [],
+      "game": "ac4",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "fps": [],
+      "statusHint": "unknown",
+      "firstSeen": "2026-12-18T22:01:22.307Z",
+      "_readmeHash": "5743",
       "copies": 0
     },
     {
@@ -19393,39 +19496,6 @@
       "statusHint": "complete",
       "firstSeen": "2026-12-02T02:23:14.766Z",
       "_readmeHash": "40000",
-      "copies": 0
-    },
-    {
-      "repo": "red-asphalt/red-asphalt-recomp",
-      "url": "https://github.com/red-asphalt/red-asphalt-recomp",
-      "description": "Native PC port of Red Asphalt (PS1, 1997, SLUS-00282) via static recompilation with PSXRecomp. It runs alongside a matching decompilation, and ported functions are checked against the original code. Includes a Modernized profile with widescreen and texture filtering. No game data included; bring your own disc.",
-      "stars": 0,
-      "forks": 0,
-      "language": "C",
-      "createdAt": "2026-12-03T13:03:12Z",
-      "pushedAt": "2026-12-20T18:47:38Z",
-      "forkOf": null,
-      "platform": "ps2",
-      "kind": "port",
-      "score": 11,
-      "reasons": [
-        "+2 \\bnative(ly)?\\b|\\bnativo",
-        "+3 pc[- ]port|port (nativo ",
-        "+3 \\bCUSA\\d{5}\\b|\\b(slus|sc",
-        "+2 bring your own|your own ",
-        "+1 recomp|static recompil|d"
-      ],
-      "cusa": [],
-      "game": null,
-      "platforms": [
-        "windows",
-        "linux",
-        "macos"
-      ],
-      "fps": [],
-      "statusHint": "playable",
-      "firstSeen": "2026-12-04T07:59:52.391Z",
-      "_readmeHash": "5414",
       "copies": 0
     },
     {
@@ -19784,39 +19854,6 @@
       "statusHint": "early",
       "firstSeen": "2026-12-18T22:01:26.847Z",
       "_readmeHash": "10807",
-      "copies": 0
-    },
-    {
-      "repo": "tuliomitico/ATVOF2-Recomp",
-      "url": "https://github.com/tuliomitico/ATVOF2-Recomp",
-      "description": "ATV Offroad Fury 2, recompiled to run natively on PC",
-      "stars": 0,
-      "forks": 0,
-      "language": "C++",
-      "createdAt": "2026-12-07T21:18:41Z",
-      "pushedAt": "2026-12-18T17:14:04Z",
-      "forkOf": null,
-      "platform": "ps2",
-      "kind": "port",
-      "score": 11,
-      "reasons": [
-        "+1 (readme) \\bps[234]\\b|playstation ",
-        "+2 \\bnative(ly)?\\b|\\bnativo",
-        "+3 pc[- ]port|port (nativo ",
-        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
-        "+1 (readme) bbport|bloodborne_pc|gow",
-        "+1 (readme) \\bvulkan\\b",
-        "+1 recomp|static recompil|d"
-      ],
-      "cusa": [],
-      "game": null,
-      "platforms": [],
-      "fps": [
-        "60 FPS"
-      ],
-      "statusHint": "early",
-      "firstSeen": "2026-12-09T03:53:00.472Z",
-      "_readmeHash": "7691",
       "copies": 0
     },
     {
@@ -20849,8 +20886,8 @@
       "repo": "SlickAmogus/sh1pc",
       "url": "https://github.com/SlickAmogus/sh1pc",
       "description": "Multiplatform and Feature-rich Port based on PSX decompilation of Silent Hill 1 made with Claude and Psycross. Still in beta and is in active development.",
-      "stars": 980,
-      "forks": 77,
+      "stars": 981,
+      "forks": 78,
       "language": "C",
       "createdAt": "2026-03-06T02:58:47Z",
       "pushedAt": "2026-12-21T03:25:42Z",
@@ -20960,7 +20997,7 @@
       "repo": "MnkyArts/ProjectAvalanche",
       "url": "https://github.com/MnkyArts/ProjectAvalanche",
       "description": "A native PC port of SSX (2012), decoded from the Xbox 360 disc and rebuilt in Rust on Bevy.",
-      "stars": 138,
+      "stars": 139,
       "forks": 7,
       "language": "Rust",
       "createdAt": "2026-10-20T15:51:55Z",
@@ -21104,11 +21141,11 @@
       "repo": "zer0ducksgiven/Gran-Turismo-4-ReGPU",
       "url": "https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU",
       "description": "Native Windows port of Gran Turismo 4, built on the gt4-decomp decompilation. No game data included.",
-      "stars": 79,
-      "forks": 2,
+      "stars": 80,
+      "forks": 3,
       "language": "C",
       "createdAt": "2026-11-26T15:23:17Z",
-      "pushedAt": "2026-12-21T01:25:41Z",
+      "pushedAt": "2026-12-21T15:03:14Z",
       "forkOf": null,
       "platform": "ps2",
       "kind": "port",
@@ -21137,7 +21174,7 @@
       ],
       "statusHint": "playable",
       "firstSeen": "2026-12-12T22:11:53.747Z",
-      "_readmeHash": "38472",
+      "_readmeHash": "38745",
       "copies": 0
     },
     {
@@ -21170,6 +21207,37 @@
       "statusHint": "unknown",
       "firstSeen": "2026-11-25T08:35:53.614Z",
       "_readmeHash": "20487",
+      "copies": 0
+    },
+    {
+      "repo": "TheRealestNwah/sotc-decomp",
+      "url": "https://github.com/TheRealestNwah/sotc-decomp",
+      "description": "Matching decompilation of Shadow of the Colossus (PS2, NTSC-U) aiming for a native PC port",
+      "stars": 69,
+      "forks": 0,
+      "language": "C",
+      "createdAt": "2026-10-13T01:44:44Z",
+      "pushedAt": "2026-12-21T15:02:27Z",
+      "forkOf": null,
+      "platform": "ps2",
+      "kind": "port",
+      "score": 10,
+      "reasons": [
+        "+2 \\bps[234]\\b|playstation ",
+        "+2 \\bnative(ly)?\\b|\\bnativo",
+        "+3 pc[- ]port|port (nativo ",
+        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
+        "+1 recomp|static recompil|d"
+      ],
+      "cusa": [],
+      "game": null,
+      "platforms": [
+        "windows"
+      ],
+      "fps": [],
+      "statusHint": "playable",
+      "firstSeen": "2026-10-26T03:33:37.949Z",
+      "_readmeHash": "5182",
       "copies": 0
     },
     {
@@ -21206,37 +21274,6 @@
       "statusHint": "complete",
       "firstSeen": "2026-12-17T22:07:55.833Z",
       "_readmeHash": "8500",
-      "copies": 0
-    },
-    {
-      "repo": "TheRealestNwah/sotc-decomp",
-      "url": "https://github.com/TheRealestNwah/sotc-decomp",
-      "description": "Matching decompilation of Shadow of the Colossus (PS2, NTSC-U) aiming for a native PC port",
-      "stars": 68,
-      "forks": 0,
-      "language": "C",
-      "createdAt": "2026-10-13T01:44:44Z",
-      "pushedAt": "2026-12-21T05:29:32Z",
-      "forkOf": null,
-      "platform": "ps2",
-      "kind": "port",
-      "score": 10,
-      "reasons": [
-        "+2 \\bps[234]\\b|playstation ",
-        "+2 \\bnative(ly)?\\b|\\bnativo",
-        "+3 pc[- ]port|port (nativo ",
-        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
-        "+1 recomp|static recompil|d"
-      ],
-      "cusa": [],
-      "game": null,
-      "platforms": [
-        "windows"
-      ],
-      "fps": [],
-      "statusHint": "playable",
-      "firstSeen": "2026-10-26T03:33:37.949Z",
-      "_readmeHash": "5182",
       "copies": 0
     },
     {
@@ -21601,6 +21638,40 @@
       "copies": 0
     },
     {
+      "repo": "TekRantGaming/incredible-hulk-recompiled",
+      "url": "https://github.com/TekRantGaming/incredible-hulk-recompiled",
+      "description": "Not maintained. Community head start: a ReXGlue PC recompilation base for The Incredible Hulk (Xbox 360). Not a release, untested, the game cannot be finished with it. Fork it, credit TekRantGaming.",
+      "stars": 23,
+      "forks": 2,
+      "language": "C",
+      "createdAt": "2026-11-02T16:36:54Z",
+      "pushedAt": "2026-12-21T09:50:30Z",
+      "forkOf": null,
+      "platform": "x360",
+      "kind": "port",
+      "score": 10,
+      "reasons": [
+        "+2 \\bps[234]\\b|playstation ",
+        "+1 (readme) \\bnative(ly)?\\b|\\bnativo",
+        "+2 (readme) pc[- ]port|port (nativo ",
+        "+2 bbport|bloodborne_pc|gow",
+        "+1 (readme) bring your own|your own ",
+        "+1 (readme) \\bvulkan\\b",
+        "+1 recomp|static recompil|d"
+      ],
+      "cusa": [],
+      "game": null,
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "fps": [],
+      "statusHint": "early",
+      "firstSeen": "2026-12-21T15:14:54.978Z",
+      "_readmeHash": "10186",
+      "copies": 0
+    },
+    {
       "repo": "retrogameworld/TorchlightRecomp",
       "url": "https://github.com/retrogameworld/TorchlightRecomp",
       "description": "Torchlight Xbox 360 Recomp",
@@ -21723,7 +21794,7 @@
       "forks": 1,
       "language": "C++",
       "createdAt": "2026-11-29T06:52:00Z",
-      "pushedAt": "2026-12-20T04:35:14Z",
+      "pushedAt": "2026-12-21T14:17:09Z",
       "forkOf": null,
       "platform": "ps4",
       "kind": "port",
@@ -21759,10 +21830,10 @@
       "url": "https://github.com/thegh0sts/wwof-x360-port",
       "description": "A recomp of the X360 version of Wanted: Weapons of Fate using Rexglue.",
       "stars": 17,
-      "forks": 0,
+      "forks": 1,
       "language": "Python",
       "createdAt": "2026-12-03T06:09:56Z",
-      "pushedAt": "2026-12-20T00:28:09Z",
+      "pushedAt": "2026-12-21T12:01:20Z",
       "forkOf": null,
       "platform": "x360",
       "kind": "port",
@@ -21974,6 +22045,38 @@
       "copies": 0
     },
     {
+      "repo": "miroslavdanutalexandru-alt/shaderscan",
+      "url": "https://github.com/miroslavdanutalexandru-alt/shaderscan",
+      "description": "Offline shader-cache seeder for statically recompiled PS3 games: finds the RSX shaders in your own game files and pre-fills the cache, so the Resistance 1/2/3 PC ports stutter less on first play (RPCS3 Vulkan + R1 D3D12)",
+      "stars": 14,
+      "forks": 1,
+      "language": "C++",
+      "createdAt": "2026-11-11T07:40:44Z",
+      "pushedAt": "2026-12-10T17:34:55Z",
+      "forkOf": null,
+      "platform": "ps3",
+      "kind": "port",
+      "score": 10,
+      "reasons": [
+        "+2 \\bps[234]\\b|playstation ",
+        "+3 pc[- ]port|port (nativo ",
+        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
+        "+1 (readme) bbport|bloodborne_pc|gow",
+        "+1 \\bvulkan\\b",
+        "+1 recomp|static recompil|d"
+      ],
+      "cusa": [],
+      "game": null,
+      "platforms": [
+        "windows"
+      ],
+      "fps": [],
+      "statusHint": "early",
+      "firstSeen": "2026-12-11T09:19:47.026Z",
+      "_readmeHash": "5139",
+      "copies": 0
+    },
+    {
       "repo": "PipeKnight/toca-race-driver-3",
       "url": "https://github.com/PipeKnight/toca-race-driver-3",
       "description": "Experimental native recompilation of the PlayStation 2 release of TOCA Race Driver 3.",
@@ -22005,38 +22108,6 @@
       "statusHint": "unknown",
       "firstSeen": "2026-12-04T07:59:03.907Z",
       "_readmeHash": "17013",
-      "copies": 0
-    },
-    {
-      "repo": "miroslavdanutalexandru-alt/shaderscan",
-      "url": "https://github.com/miroslavdanutalexandru-alt/shaderscan",
-      "description": "Offline shader-cache seeder for statically recompiled PS3 games: finds the RSX shaders in your own game files and pre-fills the cache, so the Resistance 1/2/3 PC ports stutter less on first play (RPCS3 Vulkan + R1 D3D12)",
-      "stars": 14,
-      "forks": 1,
-      "language": "C++",
-      "createdAt": "2026-11-11T07:40:44Z",
-      "pushedAt": "2026-12-10T17:34:55Z",
-      "forkOf": null,
-      "platform": "ps3",
-      "kind": "port",
-      "score": 10,
-      "reasons": [
-        "+2 \\bps[234]\\b|playstation ",
-        "+3 pc[- ]port|port (nativo ",
-        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
-        "+1 (readme) bbport|bloodborne_pc|gow",
-        "+1 \\bvulkan\\b",
-        "+1 recomp|static recompil|d"
-      ],
-      "cusa": [],
-      "game": null,
-      "platforms": [
-        "windows"
-      ],
-      "fps": [],
-      "statusHint": "early",
-      "firstSeen": "2026-12-11T09:19:47.026Z",
-      "_readmeHash": "5139",
       "copies": 0
     },
     {
@@ -22674,7 +22745,7 @@
       "forks": 0,
       "language": "C++",
       "createdAt": "2026-12-07T22:15:51Z",
-      "pushedAt": "2026-12-21T02:44:04Z",
+      "pushedAt": "2026-12-21T14:04:22Z",
       "forkOf": null,
       "platform": "ps4",
       "kind": "port",
@@ -22699,7 +22770,7 @@
       ],
       "statusHint": "early",
       "firstSeen": "2026-12-08T02:01:49.689Z",
-      "_readmeHash": "12492",
+      "_readmeHash": "12508",
       "copies": 0
     },
     {
@@ -22818,7 +22889,7 @@
       "forks": 0,
       "language": "C++",
       "createdAt": "2026-11-03T04:08:50Z",
-      "pushedAt": "2026-12-21T02:10:19Z",
+      "pushedAt": "2026-12-21T08:48:03Z",
       "forkOf": null,
       "platform": "ps2",
       "kind": "port",
@@ -22841,7 +22912,40 @@
       "fps": [],
       "statusHint": "early",
       "firstSeen": "2026-11-03T14:16:01.745Z",
-      "_readmeHash": "4882",
+      "_readmeHash": "4957",
+      "copies": 0
+    },
+    {
+      "repo": "Zexyen/Layered",
+      "url": "https://github.com/Zexyen/Layered",
+      "description": "Unified native PC static recompilation of Armored Core 3 (SLUS-20435) and Silent Line: Armored Core (SLUS-20644)",
+      "stars": 2,
+      "forks": 0,
+      "language": "C++",
+      "createdAt": "2026-12-19T06:26:50Z",
+      "pushedAt": "2026-12-21T13:53:56Z",
+      "forkOf": null,
+      "platform": "ps2",
+      "kind": "port",
+      "score": 10,
+      "reasons": [
+        "+1 (readme) \\bps[234]\\b|playstation ",
+        "+2 \\bnative(ly)?\\b|\\bnativo",
+        "+2 (readme) pc[- ]port|port (nativo ",
+        "+3 \\bCUSA\\d{5}\\b|\\b(slus|sc",
+        "+1 (readme) \\bvulkan\\b",
+        "+1 recomp|static recompil|d"
+      ],
+      "cusa": [],
+      "game": "ac4",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "fps": [],
+      "statusHint": "early",
+      "firstSeen": "2026-12-19T12:04:02.002Z",
+      "_readmeHash": "8277",
       "copies": 0
     },
     {
@@ -23187,71 +23291,6 @@
       "copies": 0
     },
     {
-      "repo": "Zexyen/Layered",
-      "url": "https://github.com/Zexyen/Layered",
-      "description": "Unified native PC static recompilation of Armored Core 3 (SLUS-20435) and Silent Line: Armored Core (SLUS-20644)",
-      "stars": 1,
-      "forks": 0,
-      "language": "C++",
-      "createdAt": "2026-12-19T06:26:50Z",
-      "pushedAt": "2026-12-21T05:33:39Z",
-      "forkOf": null,
-      "platform": "ps2",
-      "kind": "port",
-      "score": 10,
-      "reasons": [
-        "+1 (readme) \\bps[234]\\b|playstation ",
-        "+2 \\bnative(ly)?\\b|\\bnativo",
-        "+2 (readme) pc[- ]port|port (nativo ",
-        "+3 \\bCUSA\\d{5}\\b|\\b(slus|sc",
-        "+1 (readme) \\bvulkan\\b",
-        "+1 recomp|static recompil|d"
-      ],
-      "cusa": [],
-      "game": "ac4",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "fps": [],
-      "statusHint": "early",
-      "firstSeen": "2026-12-19T12:04:02.002Z",
-      "_readmeHash": "8296",
-      "copies": 0
-    },
-    {
-      "repo": "gw2/armored-core-4-recomp",
-      "url": "https://github.com/gw2/armored-core-4-recomp",
-      "description": "Armored Core 4 for Windows (Xbox 360 game, statically recompiled with the ReXGlue SDK). Needs your own copy of the game; contains no game files.",
-      "stars": 1,
-      "forks": 1,
-      "language": "C++",
-      "createdAt": "2026-12-13T21:51:44Z",
-      "pushedAt": "2026-12-21T05:25:28Z",
-      "forkOf": null,
-      "platform": "x360",
-      "kind": "port",
-      "score": 10,
-      "reasons": [
-        "+2 \\bps[234]\\b|playstation ",
-        "+1 (readme) \\bnative(ly)?\\b|\\bnativo",
-        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
-        "+2 bbport|bloodborne_pc|gow",
-        "+2 bring your own|your own ",
-        "+1 recomp|static recompil|d"
-      ],
-      "cusa": [],
-      "game": "ac4",
-      "platforms": [
-        "windows"
-      ],
-      "fps": [],
-      "statusHint": "early",
-      "firstSeen": "2026-12-12T05:56:45.850Z",
-      "_readmeHash": "5544",
-      "copies": 0
-    },
-    {
       "repo": "gw2/armored-core-for-answer-recomp",
       "url": "https://github.com/gw2/armored-core-for-answer-recomp",
       "description": "Armored Core: For Answer for Windows (Xbox 360 game, statically recompiled with the ReXGlue SDK). Needs your own copy of the game; contains no game files.",
@@ -23259,7 +23298,7 @@
       "forks": 1,
       "language": "C++",
       "createdAt": "2026-12-13T21:51:52Z",
-      "pushedAt": "2026-12-21T05:24:16Z",
+      "pushedAt": "2026-12-21T13:17:50Z",
       "forkOf": null,
       "platform": "x360",
       "kind": "port",
@@ -23281,6 +23320,38 @@
       "statusHint": "unknown",
       "firstSeen": "2026-12-12T05:56:45.994Z",
       "_readmeHash": "5337",
+      "copies": 0
+    },
+    {
+      "repo": "gw2/armored-core-4-recomp",
+      "url": "https://github.com/gw2/armored-core-4-recomp",
+      "description": "Armored Core 4 for Windows (Xbox 360 game, statically recompiled with the ReXGlue SDK). Needs your own copy of the game; contains no game files.",
+      "stars": 1,
+      "forks": 1,
+      "language": "C++",
+      "createdAt": "2026-12-13T21:51:44Z",
+      "pushedAt": "2026-12-21T13:17:48Z",
+      "forkOf": null,
+      "platform": "x360",
+      "kind": "port",
+      "score": 10,
+      "reasons": [
+        "+2 \\bps[234]\\b|playstation ",
+        "+1 (readme) \\bnative(ly)?\\b|\\bnativo",
+        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
+        "+2 bbport|bloodborne_pc|gow",
+        "+2 bring your own|your own ",
+        "+1 recomp|static recompil|d"
+      ],
+      "cusa": [],
+      "game": "ac4",
+      "platforms": [
+        "windows"
+      ],
+      "fps": [],
+      "statusHint": "early",
+      "firstSeen": "2026-12-12T05:56:45.850Z",
+      "_readmeHash": "5544",
       "copies": 0
     },
     {
@@ -23850,7 +23921,7 @@
       "forks": 0,
       "language": "C++",
       "createdAt": "2026-12-04T10:04:35Z",
-      "pushedAt": "2026-12-20T17:55:55Z",
+      "pushedAt": "2026-12-21T12:32:12Z",
       "forkOf": null,
       "platform": "ps4",
       "kind": "port",
@@ -23882,7 +23953,7 @@
       ],
       "statusHint": "early",
       "firstSeen": "2026-12-04T20:51:46.867Z",
-      "_readmeHash": "14230",
+      "_readmeHash": "14225",
       "copies": 0
     },
     {
@@ -23923,14 +23994,47 @@
       "copies": 0
     },
     {
+      "repo": "almost-drowned-rat/Option-P",
+      "url": "https://github.com/almost-drowned-rat/Option-P",
+      "description": "A toolchain and runtime for turning PlayStation 2 games into native PC ports. The toolkit for PS2 recompilation.",
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "createdAt": "2026-11-20T12:51:51Z",
+      "pushedAt": "2026-12-20T22:42:53Z",
+      "forkOf": null,
+      "platform": "ps2",
+      "kind": "port",
+      "score": 10,
+      "reasons": [
+        "+2 \\bps[234]\\b|playstation ",
+        "+2 \\bnative(ly)?\\b|\\bnativo",
+        "+3 pc[- ]port|port (nativo ",
+        "+1 (readme) bbport|bloodborne_pc|gow",
+        "+1 \\bvulkan\\b",
+        "+1 recomp|static recompil|d"
+      ],
+      "cusa": [],
+      "game": null,
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "fps": [],
+      "statusHint": "unknown",
+      "firstSeen": "2026-12-21T15:14:26.557Z",
+      "_readmeHash": "9190",
+      "copies": 0
+    },
+    {
       "repo": "springah/rally_recomp",
       "url": "https://github.com/springah/rally_recomp",
       "description": "SEGA Rally Online Arcade (Xbox 360 XBLA) recompiled for PC on the ReXGlue SDK. No game files included.",
       "stars": 0,
       "forks": 0,
-      "language": "PowerShell",
+      "language": "C++",
       "createdAt": "2026-12-20T23:40:48Z",
-      "pushedAt": "2026-12-21T04:31:31Z",
+      "pushedAt": "2026-12-21T10:28:08Z",
       "forkOf": null,
       "platform": "x360",
       "kind": "port",
@@ -23951,7 +24055,7 @@
       "fps": [],
       "statusHint": "early",
       "firstSeen": "2026-12-21T05:38:18.411Z",
-      "_readmeHash": "2010",
+      "_readmeHash": "2287",
       "copies": 0
     },
     {
@@ -23989,39 +24093,6 @@
       "statusHint": "playable",
       "firstSeen": "2026-12-19T21:19:54.091Z",
       "_readmeHash": "10439",
-      "copies": 0
-    },
-    {
-      "repo": "Phangrade-Ports/Kameo_X360_NativePort",
-      "url": "https://github.com/Phangrade-Ports/Kameo_X360_NativePort",
-      "description": "Kameo: Elements of Power (Xbox 360) native Windows port in development. Regional disc comparison and DLC inventory.",
-      "stars": 0,
-      "forks": 0,
-      "language": null,
-      "createdAt": "2026-12-12T02:18:48Z",
-      "pushedAt": "2026-12-18T23:16:24Z",
-      "forkOf": null,
-      "platform": "x360",
-      "kind": "port",
-      "score": 10,
-      "reasons": [
-        "+2 \\bps[234]\\b|playstation ",
-        "+2 \\bnative(ly)?\\b|\\bnativo",
-        "+3 pc[- ]port|port (nativo ",
-        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
-        "+1 (readme) \\beboot\\.(bin|elf)\\b|par"
-      ],
-      "cusa": [],
-      "game": null,
-      "platforms": [
-        "windows"
-      ],
-      "fps": [
-        "60 FPS"
-      ],
-      "statusHint": "unknown",
-      "firstSeen": "2026-12-14T07:56:55.286Z",
-      "_readmeHash": "2295",
       "copies": 0
     },
     {
@@ -24106,6 +24177,39 @@
       "statusHint": "unknown",
       "firstSeen": "2026-11-01T06:04:48.550Z",
       "_readmeHash": "6721",
+      "copies": 0
+    },
+    {
+      "repo": "Phangrade-Ports/Kameo_X360_NativePort",
+      "url": "https://github.com/Phangrade-Ports/Kameo_X360_NativePort",
+      "description": "Kameo: Elements of Power (Xbox 360) native Windows port in development. Regional disc comparison and DLC inventory.",
+      "stars": 0,
+      "forks": 0,
+      "language": null,
+      "createdAt": "2026-12-12T02:18:48Z",
+      "pushedAt": "2026-12-18T23:16:24Z",
+      "forkOf": null,
+      "platform": "x360",
+      "kind": "port",
+      "score": 10,
+      "reasons": [
+        "+2 \\bps[234]\\b|playstation ",
+        "+2 \\bnative(ly)?\\b|\\bnativo",
+        "+3 pc[- ]port|port (nativo ",
+        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
+        "+1 (readme) \\beboot\\.(bin|elf)\\b|par"
+      ],
+      "cusa": [],
+      "game": null,
+      "platforms": [
+        "windows"
+      ],
+      "fps": [
+        "60 FPS"
+      ],
+      "statusHint": "unknown",
+      "firstSeen": "2026-12-14T07:56:55.286Z",
+      "_readmeHash": "2295",
       "copies": 0
     },
     {
@@ -25770,7 +25874,7 @@
       "forks": 1,
       "language": "C++",
       "createdAt": "2026-12-04T08:00:17Z",
-      "pushedAt": "2026-12-19T09:46:47Z",
+      "pushedAt": "2026-12-21T14:18:14Z",
       "forkOf": null,
       "platform": "ps2",
       "kind": "port",
@@ -26075,6 +26179,45 @@
       "copies": 0
     },
     {
+      "repo": "rrutter/heavenly-sword-recomp",
+      "url": "https://github.com/rrutter/heavenly-sword-recomp",
+      "description": "A faithful recreation of heavenly sword (no game code hosted)",
+      "stars": 36,
+      "forks": 1,
+      "language": "C++",
+      "createdAt": "2026-12-16T18:35:35Z",
+      "pushedAt": "2026-12-21T13:11:44Z",
+      "forkOf": null,
+      "platform": "ps3",
+      "kind": "port",
+      "score": 9,
+      "reasons": [
+        "+1 (readme) \\bps[234]\\b|playstation ",
+        "+1 (readme) \\bnative(ly)?\\b|\\bnativo",
+        "+2 (readme) pc[- ]port|port (nativo ",
+        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
+        "+1 (readme) bbport|bloodborne_pc|gow",
+        "+1 (readme) bring your own|your own ",
+        "+1 (readme) \\bvulkan\\b",
+        "+1 recomp|static recompil|d",
+        "+1 (readme) \\beboot\\.(bin|elf)\\b|par"
+      ],
+      "cusa": [],
+      "game": null,
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "fps": [
+        "120 FPS",
+        "150 FPS"
+      ],
+      "statusHint": "complete",
+      "firstSeen": "2026-12-20T21:38:19.135Z",
+      "_readmeHash": "13309",
+      "copies": 0
+    },
+    {
       "repo": "g-guthrie/mvc2-port-and-decomp",
       "url": "https://github.com/g-guthrie/mvc2-port-and-decomp",
       "description": "Marvel vs. Capcom 2: a native port built from a byte-exact PS2 decompilation, plus the arcade (NAOMI) decompilation. Bring your own disc.",
@@ -26137,6 +26280,49 @@
       "statusHint": "early",
       "firstSeen": "2026-11-03T14:14:53.813Z",
       "_readmeHash": "27192",
+      "copies": 0
+    },
+    {
+      "repo": "All-ENN/ReCasted",
+      "url": "https://github.com/All-ENN/ReCasted",
+      "description": "HLE compatibility layer and native PC loader designed to execute Ratchet & Clank (PS4) directly on host x86-64 hardware without full-system emulation (GitHub mirror to main GitLab repository)",
+      "stars": 27,
+      "forks": 0,
+      "language": "C++",
+      "createdAt": "2026-11-24T00:50:23Z",
+      "pushedAt": "2026-12-20T20:38:03Z",
+      "forkOf": null,
+      "platform": "ps4",
+      "kind": "port",
+      "score": 9,
+      "reasons": [
+        "+2 \\bps[234]\\b|playstation ",
+        "+2 \\bnative(ly)?\\b|\\bnativo",
+        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
+        "+1 (readme) bbport|bloodborne_pc|gow",
+        "+1 (readme) \\bvulkan\\b",
+        "+1 (readme) recomp|static recompil|d"
+      ],
+      "cusa": [
+        "CUSA01073",
+        "CUSA01047"
+      ],
+      "game": "ratchet-and-clank",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "fps": [
+        "60 FPS",
+        "30 FPS",
+        "90–130 FPS",
+        "80–100 FPS",
+        "26–30 FPS",
+        "70 FPS"
+      ],
+      "statusHint": "playable",
+      "firstSeen": "2026-12-20T21:38:02.497Z",
+      "_readmeHash": "8513",
       "copies": 0
     },
     {
@@ -26212,49 +26398,6 @@
       "copies": 0
     },
     {
-      "repo": "All-ENN/ReCasted",
-      "url": "https://github.com/All-ENN/ReCasted",
-      "description": "HLE compatibility layer and native PC loader designed to execute Ratchet & Clank (PS4) directly on host x86-64 hardware without full-system emulation (GitHub mirror to main GitLab repository)",
-      "stars": 26,
-      "forks": 0,
-      "language": "C++",
-      "createdAt": "2026-11-24T00:50:23Z",
-      "pushedAt": "2026-12-20T20:38:03Z",
-      "forkOf": null,
-      "platform": "ps4",
-      "kind": "port",
-      "score": 9,
-      "reasons": [
-        "+2 \\bps[234]\\b|playstation ",
-        "+2 \\bnative(ly)?\\b|\\bnativo",
-        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
-        "+1 (readme) bbport|bloodborne_pc|gow",
-        "+1 (readme) \\bvulkan\\b",
-        "+1 (readme) recomp|static recompil|d"
-      ],
-      "cusa": [
-        "CUSA01073",
-        "CUSA01047"
-      ],
-      "game": "ratchet-and-clank",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "fps": [
-        "60 FPS",
-        "30 FPS",
-        "90–130 FPS",
-        "80–100 FPS",
-        "26–30 FPS",
-        "70 FPS"
-      ],
-      "statusHint": "playable",
-      "firstSeen": "2026-12-20T21:38:02.497Z",
-      "_readmeHash": "8513",
-      "copies": 0
-    },
-    {
       "repo": "retrogameworld/ForgottenSands",
       "url": "https://github.com/retrogameworld/ForgottenSands",
       "description": "Prince of Persia: The Forgotten Sands - unofficial native PC and Android ports of the Xbox 360 version (static recompilation), a fix for the PC release, and the PC release on Android through Winlator. Bring your own game.",
@@ -26287,42 +26430,36 @@
       "copies": 0
     },
     {
-      "repo": "rrutter/heavenly-sword-recomp",
-      "url": "https://github.com/rrutter/heavenly-sword-recomp",
-      "description": "A faithful recreation of heavenly sword (no game code hosted)",
+      "repo": "catsandsoup/eod-recomp",
+      "url": "https://github.com/catsandsoup/eod-recomp",
+      "description": "Test Drive: Eve of Destruction remastered for Windows PC & Mac — online multiplayer, 128-car demolition derbies, Battle Royale, split-screen, mods and a World Editor. Free fan remaster, bring your own game",
       "stars": 22,
-      "forks": 0,
+      "forks": 1,
       "language": "C++",
-      "createdAt": "2026-12-16T18:35:35Z",
-      "pushedAt": "2026-12-21T02:28:54Z",
+      "createdAt": "2026-10-16T00:27:24Z",
+      "pushedAt": "2026-12-21T08:36:46Z",
       "forkOf": null,
-      "platform": "ps3",
+      "platform": "ps2",
       "kind": "port",
       "score": 9,
       "reasons": [
         "+1 (readme) \\bps[234]\\b|playstation ",
         "+1 (readme) \\bnative(ly)?\\b|\\bnativo",
-        "+2 (readme) pc[- ]port|port (nativo ",
-        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
-        "+1 (readme) bbport|bloodborne_pc|gow",
-        "+1 (readme) bring your own|your own ",
-        "+1 (readme) \\bvulkan\\b",
-        "+1 recomp|static recompil|d",
-        "+1 (readme) \\beboot\\.(bin|elf)\\b|par"
+        "+3 pc[- ]port|port (nativo ",
+        "+2 bring your own|your own ",
+        "+1 \\bvulkan\\b",
+        "+1 recomp|static recompil|d"
       ],
       "cusa": [],
       "game": null,
       "platforms": [
         "windows",
-        "linux"
+        "macos"
       ],
-      "fps": [
-        "120 FPS",
-        "150 FPS"
-      ],
-      "statusHint": "complete",
-      "firstSeen": "2026-12-20T21:38:19.135Z",
-      "_readmeHash": "12875",
+      "fps": [],
+      "statusHint": "early",
+      "firstSeen": "2026-11-08T06:02:27.912Z",
+      "_readmeHash": "15898",
       "copies": 0
     },
     {
@@ -26359,39 +26496,6 @@
       "statusHint": "early",
       "firstSeen": "2026-11-23T23:56:13.686Z",
       "_readmeHash": "4756",
-      "copies": 0
-    },
-    {
-      "repo": "catsandsoup/eod-recomp",
-      "url": "https://github.com/catsandsoup/eod-recomp",
-      "description": "Test Drive: Eve of Destruction remastered for Windows PC & Mac — online multiplayer, 128-car demolition derbies, Battle Royale, split-screen, mods and a World Editor. Free fan remaster, bring your own game",
-      "stars": 20,
-      "forks": 1,
-      "language": "C++",
-      "createdAt": "2026-10-16T00:27:24Z",
-      "pushedAt": "2026-12-20T21:11:06Z",
-      "forkOf": null,
-      "platform": "ps2",
-      "kind": "port",
-      "score": 9,
-      "reasons": [
-        "+1 (readme) \\bps[234]\\b|playstation ",
-        "+1 (readme) \\bnative(ly)?\\b|\\bnativo",
-        "+3 pc[- ]port|port (nativo ",
-        "+2 bring your own|your own ",
-        "+1 \\bvulkan\\b",
-        "+1 recomp|static recompil|d"
-      ],
-      "cusa": [],
-      "game": null,
-      "platforms": [
-        "windows",
-        "macos"
-      ],
-      "fps": [],
-      "statusHint": "early",
-      "firstSeen": "2026-11-08T06:02:27.912Z",
-      "_readmeHash": "15898",
       "copies": 0
     },
     {
@@ -28350,6 +28454,37 @@
       "copies": 0
     },
     {
+      "repo": "muhammadraihansbq-sty/Automobilista-native",
+      "url": "https://github.com/muhammadraihansbq-sty/Automobilista-native",
+      "description": "Auto Modellista is Capcom's 2002 PlayStation 2 racing game, famous for its manga-style cel-shaded graphics and deep car tuning culture. This project lets you play it on a modern Windows PC as a native executable, built from your own disc by static recompilation (no PS2 emulator required).",
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "createdAt": "2026-12-21T13:06:59Z",
+      "pushedAt": "2026-12-21T13:13:09Z",
+      "forkOf": null,
+      "platform": "ps2",
+      "kind": "port",
+      "score": 9,
+      "reasons": [
+        "+2 \\bps[234]\\b|playstation ",
+        "+2 \\bnative(ly)?\\b|\\bnativo",
+        "+2 (readme) pc[- ]port|port (nativo ",
+        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
+        "+1 recomp|static recompil|d"
+      ],
+      "cusa": [],
+      "game": null,
+      "platforms": [
+        "windows"
+      ],
+      "fps": [],
+      "statusHint": "unknown",
+      "firstSeen": "2026-12-21T15:14:21.047Z",
+      "_readmeHash": "2684",
+      "copies": 0
+    },
+    {
       "repo": "BrendleFly/Hyper-Street-Fighter-Alpha",
       "url": "https://github.com/BrendleFly/Hyper-Street-Fighter-Alpha",
       "description": "Hyper Street Fighter Alpha (the PS2 Street Fighter Alpha Anthology) as a natively compiled PC port: plays with a pad with music and sound effects, and exposes rollback state hooks for the Soggy Pigeon app.",
@@ -29816,11 +29951,11 @@
       "repo": "mr-finster/vf2-recomp",
       "url": "https://github.com/mr-finster/vf2-recomp",
       "description": "Virtua Fighter 2 (Sega Model 2, 1994) for Mac, Windows and Steam Deck: the arcade's i960 program recompiled to native code, up to 6x, widescreen, smooth 120 fps. Bring your own vf2.zip.",
-      "stars": 127,
+      "stars": 128,
       "forks": 10,
       "language": "C++",
       "createdAt": "2026-10-10T11:05:16Z",
-      "pushedAt": "2026-12-21T03:49:36Z",
+      "pushedAt": "2026-12-21T11:51:35Z",
       "forkOf": null,
       "platform": null,
       "kind": "port",
@@ -29995,7 +30130,7 @@
       "forks": 5,
       "language": "C",
       "createdAt": "2026-10-10T22:53:16Z",
-      "pushedAt": "2026-12-20T13:47:26Z",
+      "pushedAt": "2026-12-21T09:27:38Z",
       "forkOf": null,
       "platform": "x360",
       "kind": "port",
@@ -30021,7 +30156,7 @@
       ],
       "statusHint": "playable",
       "firstSeen": "2026-10-26T03:34:21.361Z",
-      "_readmeHash": "37994",
+      "_readmeHash": "38784",
       "copies": 0
     },
     {
@@ -30108,7 +30243,7 @@
       "forks": 20,
       "language": "C",
       "createdAt": "2026-09-25T00:01:19Z",
-      "pushedAt": "2026-12-21T04:11:24Z",
+      "pushedAt": "2026-12-21T05:43:34Z",
       "forkOf": null,
       "platform": "ps4",
       "kind": "port",
@@ -30287,7 +30422,7 @@
       "forks": 3,
       "language": null,
       "createdAt": "2026-05-13T11:13:48Z",
-      "pushedAt": "2026-12-15T18:58:46Z",
+      "pushedAt": "2026-12-21T12:10:09Z",
       "forkOf": null,
       "platform": "ps4",
       "kind": "port",
@@ -30318,14 +30453,14 @@
       ],
       "statusHint": "research",
       "firstSeen": "2026-11-10T19:48:13.866Z",
-      "_readmeHash": "29784",
+      "_readmeHash": "29975",
       "copies": 0
     },
     {
       "repo": "Fwha/Lost-Paradise",
       "url": "https://github.com/Fwha/Lost-Paradise",
       "description": "",
-      "stars": 55,
+      "stars": 56,
       "forks": 2,
       "language": "C++",
       "createdAt": "2026-10-12T20:17:49Z",
@@ -30697,6 +30832,40 @@
       "copies": 0
     },
     {
+      "repo": "l-S4M-l/Skate-3-Community-Edition",
+      "url": "https://github.com/l-S4M-l/Skate-3-Community-Edition",
+      "description": "community version of skate 3 with full modding support and quality of life features ",
+      "stars": 25,
+      "forks": 0,
+      "language": "C++",
+      "createdAt": "2026-11-17T20:30:42Z",
+      "pushedAt": "2026-12-21T14:21:13Z",
+      "forkOf": null,
+      "platform": "x360",
+      "kind": "port",
+      "score": 8,
+      "reasons": [
+        "+1 (readme) \\bps[234]\\b|playstation ",
+        "+1 (readme) \\bnative(ly)?\\b|\\bnativo",
+        "+2 (readme) pc[- ]port|port (nativo ",
+        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
+        "+1 (readme) bbport|bloodborne_pc|gow",
+        "+1 (readme) bring your own|your own ",
+        "+1 (readme) \\bvulkan\\b",
+        "+1 (readme) \\beboot\\.(bin|elf)\\b|par"
+      ],
+      "cusa": [],
+      "game": "skate-2",
+      "platforms": [
+        "windows"
+      ],
+      "fps": [],
+      "statusHint": "unknown",
+      "firstSeen": "2026-12-17T00:07:44.326Z",
+      "_readmeHash": "16073",
+      "copies": 0
+    },
+    {
       "repo": "mr-finster/vf4-recomp",
       "url": "https://github.com/mr-finster/vf4-recomp",
       "description": "Virtua Fighter 4 (SEGA NAOMI 2, 2001-2004) for Mac, Windows, Linux and Steam Deck: all five arcade versions, the SH-4 program recompiled to native code, up to 6x, widescreen, smooth 120 fps, Customize, VF.NET-style cards and ranks, rollback online. Bring your own sets.",
@@ -30878,7 +31047,7 @@
       "forks": 0,
       "language": "Slang",
       "createdAt": "2026-12-01T12:04:32Z",
-      "pushedAt": "2026-12-20T06:17:59Z",
+      "pushedAt": "2026-12-21T12:31:16Z",
       "forkOf": null,
       "platform": "ps4",
       "kind": "port",
@@ -30900,7 +31069,7 @@
       ],
       "statusHint": "playable",
       "firstSeen": "2026-12-02T02:23:42.629Z",
-      "_readmeHash": "9696",
+      "_readmeHash": "10083",
       "copies": 0
     },
     {
@@ -30936,40 +31105,6 @@
       "statusHint": "early",
       "firstSeen": "2026-11-25T08:35:59.110Z",
       "_readmeHash": "8898",
-      "copies": 0
-    },
-    {
-      "repo": "l-S4M-l/Skate-3-Community-Edition",
-      "url": "https://github.com/l-S4M-l/Skate-3-Community-Edition",
-      "description": "community version of skate 3 with full modding support and quality of life features ",
-      "stars": 15,
-      "forks": 0,
-      "language": "C++",
-      "createdAt": "2026-11-17T20:30:42Z",
-      "pushedAt": "2026-12-20T21:05:22Z",
-      "forkOf": null,
-      "platform": "x360",
-      "kind": "port",
-      "score": 8,
-      "reasons": [
-        "+1 (readme) \\bps[234]\\b|playstation ",
-        "+1 (readme) \\bnative(ly)?\\b|\\bnativo",
-        "+2 (readme) pc[- ]port|port (nativo ",
-        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
-        "+1 (readme) bbport|bloodborne_pc|gow",
-        "+1 (readme) bring your own|your own ",
-        "+1 (readme) \\bvulkan\\b",
-        "+1 (readme) \\beboot\\.(bin|elf)\\b|par"
-      ],
-      "cusa": [],
-      "game": "skate-2",
-      "platforms": [
-        "windows"
-      ],
-      "fps": [],
-      "statusHint": "unknown",
-      "firstSeen": "2026-12-17T00:07:44.326Z",
-      "_readmeHash": "16073",
       "copies": 0
     },
     {
@@ -31563,6 +31698,40 @@
       "copies": 0
     },
     {
+      "repo": "HAB3X/OpenOutbreak",
+      "url": "https://github.com/HAB3X/OpenOutbreak",
+      "description": "Resident Evil Outbreak File 1 & File 2 (Biohazard Outbreak) native PC port for Windows, macOS (Apple Silicon and Intel) and Linux. Recompiled from PS2, not emulated, English, online play.",
+      "stars": 7,
+      "forks": 0,
+      "language": "C++",
+      "createdAt": "2026-10-20T04:38:20Z",
+      "pushedAt": "2026-12-17T23:30:32Z",
+      "forkOf": null,
+      "platform": "ps2",
+      "kind": "port",
+      "score": 8,
+      "reasons": [
+        "+2 \\bps[234]\\b|playstation ",
+        "+2 \\bnative(ly)?\\b|\\bnativo",
+        "+3 pc[- ]port|port (nativo ",
+        "+1 recomp|static recompil|d"
+      ],
+      "cusa": [],
+      "game": "ico",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "fps": [
+        "60 FPS"
+      ],
+      "statusHint": "unknown",
+      "firstSeen": "2026-12-08T18:23:49.379Z",
+      "_readmeHash": "4811",
+      "copies": 0
+    },
+    {
       "repo": "zanettevini/ProtectorOfEarth-Recomp",
       "url": "https://github.com/zanettevini/ProtectorOfEarth-Recomp",
       "description": "Ben 10 Protector of Earth Static Recompilation (UNNOFFICIAL port. All credits to D3 Publisher, High Voltage Software and 1st Playable Productions).",
@@ -31598,40 +31767,6 @@
       "statusHint": "playable",
       "firstSeen": "2026-11-21T07:07:25.599Z",
       "_readmeHash": "16453",
-      "copies": 0
-    },
-    {
-      "repo": "HAB3X/OpenOutbreak",
-      "url": "https://github.com/HAB3X/OpenOutbreak",
-      "description": "Resident Evil Outbreak File 1 & File 2 (Biohazard Outbreak) native PC port for Windows, macOS (Apple Silicon and Intel) and Linux. Recompiled from PS2, not emulated, English, online play.",
-      "stars": 7,
-      "forks": 0,
-      "language": "C++",
-      "createdAt": "2026-10-20T04:38:20Z",
-      "pushedAt": "2026-12-17T23:30:32Z",
-      "forkOf": null,
-      "platform": "ps2",
-      "kind": "port",
-      "score": 8,
-      "reasons": [
-        "+2 \\bps[234]\\b|playstation ",
-        "+2 \\bnative(ly)?\\b|\\bnativo",
-        "+3 pc[- ]port|port (nativo ",
-        "+1 recomp|static recompil|d"
-      ],
-      "cusa": [],
-      "game": "ico",
-      "platforms": [
-        "windows",
-        "linux",
-        "macos"
-      ],
-      "fps": [
-        "60 FPS"
-      ],
-      "statusHint": "unknown",
-      "firstSeen": "2026-12-08T18:23:49.379Z",
-      "_readmeHash": "4811",
       "copies": 0
     },
     {
@@ -31912,7 +32047,7 @@
       "forks": 1,
       "language": "C++",
       "createdAt": "2026-10-27T17:34:58Z",
-      "pushedAt": "2026-12-21T03:42:45Z",
+      "pushedAt": "2026-12-21T12:41:56Z",
       "forkOf": null,
       "platform": "ps4",
       "kind": "port",
@@ -31939,7 +32074,7 @@
       ],
       "statusHint": "playable",
       "firstSeen": "2026-12-18T05:21:24.910Z",
-      "_readmeHash": "14159",
+      "_readmeHash": "14330",
       "copies": 0
     },
     {
@@ -32113,6 +32248,41 @@
       "copies": 0
     },
     {
+      "repo": "SgtBilko76/gt4-vr",
+      "url": "https://github.com/SgtBilko76/gt4-vr",
+      "description": "GT4 VR for Meta Quest / Pico - based on snuri00/ps2-web-recomp",
+      "stars": 3,
+      "forks": 0,
+      "language": "C++",
+      "createdAt": "2026-11-09T14:10:52Z",
+      "pushedAt": "2026-12-21T09:28:17Z",
+      "forkOf": null,
+      "platform": "ps2",
+      "kind": "port",
+      "score": 8,
+      "reasons": [
+        "+2 \\bps[234]\\b|playstation ",
+        "+1 (readme) \\bnative(ly)?\\b|\\bnativo",
+        "+2 (readme) pc[- ]port|port (nativo ",
+        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
+        "+1 (readme) bring your own|your own ",
+        "+1 (readme) \\bvulkan\\b",
+        "+1 recomp|static recompil|d"
+      ],
+      "cusa": [],
+      "game": "ico",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "fps": [],
+      "statusHint": "unknown",
+      "firstSeen": "2026-11-12T00:46:25.658Z",
+      "_readmeHash": "10987",
+      "copies": 0
+    },
+    {
       "repo": "vamidi/tales-of-legendia-ps2recomp",
       "url": "https://github.com/vamidi/tales-of-legendia-ps2recomp",
       "description": "A recompilation of the Tales of Legendia game on the PS2",
@@ -32142,41 +32312,6 @@
       "statusHint": "early",
       "firstSeen": "2026-11-30T08:19:07.593Z",
       "_readmeHash": "9434",
-      "copies": 0
-    },
-    {
-      "repo": "SgtBilko76/gt4-vr",
-      "url": "https://github.com/SgtBilko76/gt4-vr",
-      "description": "GT4 VR for Meta Quest / Pico - based on snuri00/ps2-web-recomp",
-      "stars": 3,
-      "forks": 0,
-      "language": "C++",
-      "createdAt": "2026-11-09T14:10:52Z",
-      "pushedAt": "2026-12-21T02:20:30Z",
-      "forkOf": null,
-      "platform": "ps2",
-      "kind": "port",
-      "score": 8,
-      "reasons": [
-        "+2 \\bps[234]\\b|playstation ",
-        "+1 (readme) \\bnative(ly)?\\b|\\bnativo",
-        "+2 (readme) pc[- ]port|port (nativo ",
-        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
-        "+1 (readme) bring your own|your own ",
-        "+1 (readme) \\bvulkan\\b",
-        "+1 recomp|static recompil|d"
-      ],
-      "cusa": [],
-      "game": "ico",
-      "platforms": [
-        "windows",
-        "linux",
-        "macos"
-      ],
-      "fps": [],
-      "statusHint": "unknown",
-      "firstSeen": "2026-11-12T00:46:25.658Z",
-      "_readmeHash": "10987",
       "copies": 0
     },
     {
@@ -32356,7 +32491,7 @@
       "forks": 0,
       "language": "C++",
       "createdAt": "2026-12-01T02:56:50Z",
-      "pushedAt": "2026-12-19T11:28:25Z",
+      "pushedAt": "2026-12-21T14:49:29Z",
       "forkOf": null,
       "platform": "x360",
       "kind": "port",
@@ -32652,6 +32787,38 @@
       "copies": 0
     },
     {
+      "repo": "sr00t3d/true-love-port",
+      "url": "https://github.com/sr00t3d/true-love-port",
+      "description": "Native port of the 1995 visual novel True Love for Linux, Windows, PS3 and PS4. Bring your own legitimate game files.",
+      "stars": 1,
+      "forks": 0,
+      "language": "Shell",
+      "createdAt": "2026-12-19T05:28:19Z",
+      "pushedAt": "2026-12-21T12:41:24Z",
+      "forkOf": null,
+      "platform": "ps4",
+      "kind": "port",
+      "score": 8,
+      "reasons": [
+        "+2 \\bps[234]\\b|playstation ",
+        "+2 \\bnative(ly)?\\b|\\bnativo",
+        "+2 (readme) pc[- ]port|port (nativo ",
+        "+2 bring your own|your own "
+      ],
+      "cusa": [],
+      "game": null,
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "fps": [],
+      "statusHint": "playable",
+      "firstSeen": "2026-12-21T15:13:15.599Z",
+      "_readmeHash": "19469",
+      "copies": 0
+    },
+    {
       "repo": "CrownParkComputing/polybius-recomp",
       "url": "https://github.com/CrownParkComputing/polybius-recomp",
       "description": "Polybius CUSA08328 Linux and Android native port using the shared PS4 runtime; original game data required.",
@@ -32683,34 +32850,6 @@
       "statusHint": "playable",
       "firstSeen": "2026-11-15T18:53:40.424Z",
       "_readmeHash": "1174",
-      "copies": 0
-    },
-    {
-      "repo": "alexconsole04/OneShot-World-Machine-Edition-PS3",
-      "url": "https://github.com/alexconsole04/OneShot-World-Machine-Edition-PS3",
-      "description": "An experimental PlayStation 3 port of OneShot World Machine Edition, running natively on PS3 hardware. Implementing everything from the original PC release including event scripts, dialogue, world machine desktop, music, audio, etc. This port aims to research on what Claude can do with the right tools and resources to properly port a game.",
-      "stars": 1,
-      "forks": 0,
-      "language": "C++",
-      "createdAt": "2026-10-24T05:58:33Z",
-      "pushedAt": "2026-12-16T23:22:46Z",
-      "forkOf": null,
-      "platform": "ps3",
-      "kind": "port",
-      "score": 8,
-      "reasons": [
-        "+2 \\bps[234]\\b|playstation ",
-        "+2 \\bnative(ly)?\\b|\\bnativo",
-        "+3 pc[- ]port|port (nativo ",
-        "+1 (readme) recomp|static recompil|d"
-      ],
-      "cusa": [],
-      "game": null,
-      "platforms": [],
-      "fps": [],
-      "statusHint": "complete",
-      "firstSeen": "2026-11-01T06:03:30.249Z",
-      "_readmeHash": "2919",
       "copies": 0
     },
     {
@@ -32749,6 +32888,37 @@
       "copies": 0
     },
     {
+      "repo": "almost-drowned-rat/God-of-War-Recompiled",
+      "url": "https://github.com/almost-drowned-rat/God-of-War-Recompiled",
+      "description": "Static recompilation of God of War (PS2, Europe/PAL) to native PC code with a Vulkan renderer - your own disc is translated on the first start.",
+      "stars": 1,
+      "forks": 0,
+      "language": "C++",
+      "createdAt": "2026-12-21T01:47:44Z",
+      "pushedAt": "2026-12-21T12:42:27Z",
+      "forkOf": null,
+      "platform": "ps2",
+      "kind": "port",
+      "score": 8,
+      "reasons": [
+        "+2 \\bps[234]\\b|playstation ",
+        "+2 \\bnative(ly)?\\b|\\bnativo",
+        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
+        "+1 \\bvulkan\\b",
+        "+1 recomp|static recompil|d"
+      ],
+      "cusa": [],
+      "game": null,
+      "platforms": [
+        "windows"
+      ],
+      "fps": [],
+      "statusHint": "playable",
+      "firstSeen": "2026-12-21T05:38:03.592Z",
+      "_readmeHash": "9559",
+      "copies": 0
+    },
+    {
       "repo": "ObeseCatLord/Galaxy-Angel-II-Decompilation",
       "url": "https://github.com/ObeseCatLord/Galaxy-Angel-II-Decompilation",
       "description": "Function-by-function native C++ decompilation of the Galaxy Angel II PS2 trilogy, for the Galaxy Angel II PC port",
@@ -32774,6 +32944,34 @@
       "statusHint": "playable",
       "firstSeen": "2026-12-05T07:45:05.118Z",
       "_readmeHash": "5550",
+      "copies": 0
+    },
+    {
+      "repo": "alexconsole04/OneShot-World-Machine-Edition-PS3",
+      "url": "https://github.com/alexconsole04/OneShot-World-Machine-Edition-PS3",
+      "description": "An experimental PlayStation 3 port of OneShot World Machine Edition, running natively on PS3 hardware. Implementing everything from the original PC release including event scripts, dialogue, world machine desktop, music, audio, etc. This port aims to research on what Claude can do with the right tools and resources to properly port a game.",
+      "stars": 1,
+      "forks": 0,
+      "language": "C++",
+      "createdAt": "2026-10-24T05:58:33Z",
+      "pushedAt": "2026-12-16T23:22:46Z",
+      "forkOf": null,
+      "platform": "ps3",
+      "kind": "port",
+      "score": 8,
+      "reasons": [
+        "+2 \\bps[234]\\b|playstation ",
+        "+2 \\bnative(ly)?\\b|\\bnativo",
+        "+3 pc[- ]port|port (nativo ",
+        "+1 (readme) recomp|static recompil|d"
+      ],
+      "cusa": [],
+      "game": null,
+      "platforms": [],
+      "fps": [],
+      "statusHint": "complete",
+      "firstSeen": "2026-11-01T06:03:30.249Z",
+      "_readmeHash": "2919",
       "copies": 0
     },
     {
@@ -33215,38 +33413,6 @@
       "copies": 0
     },
     {
-      "repo": "JeanSansTerre/Hunters-Practice-Tool",
-      "url": "https://github.com/JeanSansTerre/Hunters-Practice-Tool",
-      "description": "Practice tool for Bloodborne PC ports (LanternEngine / bbport family): no-hit run practice",
-      "stars": 0,
-      "forks": 0,
-      "language": "C#",
-      "createdAt": "2026-12-06T16:29:09Z",
-      "pushedAt": "2026-12-16T17:57:21Z",
-      "forkOf": null,
-      "platform": "ps4",
-      "kind": "port",
-      "score": 8,
-      "reasons": [
-        "+1 (readme) \\bnative(ly)?\\b|\\bnativo",
-        "+3 pc[- ]port|port (nativo ",
-        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
-        "+2 bbport|bloodborne_pc|gow"
-      ],
-      "cusa": [
-        "CUSA03173"
-      ],
-      "game": "bloodborne",
-      "platforms": [
-        "windows"
-      ],
-      "fps": [],
-      "statusHint": "unknown",
-      "firstSeen": "2026-12-13T13:28:18.194Z",
-      "_readmeHash": "3857",
-      "copies": 0
-    },
-    {
       "repo": "Sonicytp/Crash-Team-Racing-Create-and-Play",
       "url": "https://github.com/Sonicytp/Crash-Team-Racing-Create-and-Play",
       "description": "Crash Team Racing Create and Play is a fork of OCTR Nitro Fueled that allows you to upload your mods in game, so you don't need to upload it to any third person site, simply just click the upload button in the custom content menu, and share your creations while it's in the mods folder",
@@ -33291,34 +33457,36 @@
       "copies": 0
     },
     {
-      "repo": "almost-drowned-rat/God-of-War-Recompiled",
-      "url": "https://github.com/almost-drowned-rat/God-of-War-Recompiled",
-      "description": "Static recompilation of God of War (PS2, Europe/PAL) to native PC code with a Vulkan renderer - your own disc is translated on the first start.",
+      "repo": "To-Recomp/ps2recomp",
+      "url": "https://github.com/To-Recomp/ps2recomp",
+      "description": "ps2recomp — PlayStation 2 (R5900) static recompilation front end",
       "stars": 0,
       "forks": 0,
       "language": "C++",
-      "createdAt": "2026-12-21T01:47:44Z",
-      "pushedAt": "2026-12-21T03:25:24Z",
+      "createdAt": "2026-12-20T17:20:03Z",
+      "pushedAt": "2026-12-21T15:01:34Z",
       "forkOf": null,
       "platform": "ps2",
       "kind": "port",
       "score": 8,
       "reasons": [
         "+2 \\bps[234]\\b|playstation ",
-        "+2 \\bnative(ly)?\\b|\\bnativo",
+        "+1 (readme) \\bnative(ly)?\\b|\\bnativo",
+        "+2 (readme) pc[- ]port|port (nativo ",
         "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
-        "+1 \\bvulkan\\b",
+        "+2 bbport|bloodborne_pc|gow",
         "+1 recomp|static recompil|d"
       ],
       "cusa": [],
       "game": null,
       "platforms": [
-        "windows"
+        "windows",
+        "linux"
       ],
       "fps": [],
-      "statusHint": "playable",
-      "firstSeen": "2026-12-21T05:38:03.592Z",
-      "_readmeHash": "9675",
+      "statusHint": "early",
+      "firstSeen": "2026-12-21T05:37:57.957Z",
+      "_readmeHash": "11776",
       "copies": 0
     },
     {
@@ -33424,6 +33592,36 @@
       "copies": 0
     },
     {
+      "repo": "StarKillerChief/demons-souls-mod-manager",
+      "url": "https://github.com/StarKillerChief/demons-souls-mod-manager",
+      "description": "Mod manager for Soulbrandt (native PC port of Demon's Souls, PS3). Installs, orders and checks mods; Nexus Mods support. No game data included. AI-assisted.",
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "createdAt": "2026-12-21T06:19:09Z",
+      "pushedAt": "2026-12-21T09:48:32Z",
+      "forkOf": null,
+      "platform": "ps3",
+      "kind": "port",
+      "score": 8,
+      "reasons": [
+        "+2 \\bps[234]\\b|playstation ",
+        "+2 \\bnative(ly)?\\b|\\bnativo",
+        "+3 pc[- ]port|port (nativo ",
+        "+1 (readme) recomp|static recompil|d"
+      ],
+      "cusa": [],
+      "game": null,
+      "platforms": [
+        "windows"
+      ],
+      "fps": [],
+      "statusHint": "unknown",
+      "firstSeen": "2026-12-21T15:14:39.047Z",
+      "_readmeHash": "6719",
+      "copies": 0
+    },
+    {
       "repo": "cr191/cr191.github.io",
       "url": "https://github.com/cr191/cr191.github.io",
       "description": "Play inFamous natively on Windows with this unofficial static-recompilation PC port; build from your own PS3 copy—no game data included.",
@@ -33461,7 +33659,7 @@
       "forks": 0,
       "language": "C",
       "createdAt": "2026-12-17T20:14:38Z",
-      "pushedAt": "2026-12-21T00:39:37Z",
+      "pushedAt": "2026-12-21T14:57:20Z",
       "forkOf": null,
       "platform": "x360",
       "kind": "port",
@@ -33518,6 +33716,38 @@
       "statusHint": "unknown",
       "firstSeen": "2026-12-18T22:01:43.697Z",
       "_readmeHash": "4194",
+      "copies": 0
+    },
+    {
+      "repo": "JeanSansTerre/Hunters-Practice-Tool",
+      "url": "https://github.com/JeanSansTerre/Hunters-Practice-Tool",
+      "description": "Practice tool for Bloodborne PC ports (LanternEngine / bbport family): no-hit run practice",
+      "stars": 0,
+      "forks": 0,
+      "language": "C#",
+      "createdAt": "2026-12-06T16:29:09Z",
+      "pushedAt": "2026-12-16T17:57:21Z",
+      "forkOf": null,
+      "platform": "ps4",
+      "kind": "port",
+      "score": 8,
+      "reasons": [
+        "+1 (readme) \\bnative(ly)?\\b|\\bnativo",
+        "+3 pc[- ]port|port (nativo ",
+        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
+        "+2 bbport|bloodborne_pc|gow"
+      ],
+      "cusa": [
+        "CUSA03173"
+      ],
+      "game": "bloodborne",
+      "platforms": [
+        "windows"
+      ],
+      "fps": [],
+      "statusHint": "unknown",
+      "firstSeen": "2026-12-13T13:28:18.194Z",
+      "_readmeHash": "3857",
       "copies": 0
     },
     {
@@ -34985,7 +35215,7 @@
       "repo": "Awis13/liberty-pro-max",
       "url": "https://github.com/Awis13/liberty-pro-max",
       "description": "GTA IV (PC 1.0.8.0) statically recompiled to run natively on Apple silicon Macs and iPads (Apple TV experimental): Metal renderer, the episodes, ~100 fixes, saves through iCloud. Build it from your own copy with the Builder app; no game data included.",
-      "stars": 415,
+      "stars": 418,
       "forks": 46,
       "language": "C++",
       "createdAt": "2026-11-02T00:23:18Z",
@@ -35509,11 +35739,11 @@
       "repo": "UC-Resurrected/UCMR",
       "url": "https://github.com/UC-Resurrected/UCMR",
       "description": "UCMR - Multiplayer restoration for the Uncharted Collection",
-      "stars": 45,
+      "stars": 46,
       "forks": 2,
       "language": "C++",
       "createdAt": "2026-11-24T01:54:20Z",
-      "pushedAt": "2026-12-21T05:01:11Z",
+      "pushedAt": "2026-12-21T09:46:19Z",
       "forkOf": null,
       "platform": "ps4",
       "kind": "port",
@@ -35722,7 +35952,7 @@
       "forks": 2,
       "language": "C++",
       "createdAt": "2026-10-03T12:49:36Z",
-      "pushedAt": "2026-12-21T00:35:49Z",
+      "pushedAt": "2026-12-21T14:41:35Z",
       "forkOf": null,
       "platform": "ps2",
       "kind": "port",
@@ -35742,12 +35972,11 @@
         "windows"
       ],
       "fps": [
-        "60 FPS",
-        "30 FPS"
+        "60 FPS"
       ],
       "statusHint": "unknown",
       "firstSeen": "2026-10-26T03:33:18.845Z",
-      "_readmeHash": "11233",
+      "_readmeHash": "8438",
       "copies": 0
     },
     {
@@ -35903,7 +36132,7 @@
       "forks": 3,
       "language": "JavaScript",
       "createdAt": "2026-12-16T07:56:56Z",
-      "pushedAt": "2026-12-21T01:14:56Z",
+      "pushedAt": "2026-12-21T07:36:32Z",
       "forkOf": null,
       "platform": "ps2",
       "kind": "port",
@@ -35925,7 +36154,7 @@
       "fps": [],
       "statusHint": "early",
       "firstSeen": "2026-12-16T17:16:24.327Z",
-      "_readmeHash": "21194",
+      "_readmeHash": "22331",
       "copies": 0
     },
     {
@@ -35962,6 +36191,36 @@
       "copies": 0
     },
     {
+      "repo": "MeWhenINameMyself/RatchetAndClank-Quest-VR",
+      "url": "https://github.com/MeWhenINameMyself/RatchetAndClank-Quest-VR",
+      "description": "Unofficial port of npiriou's Rerac-vr: Ratchet & Clank (PS2) in VR, standalone on Meta Quest and on PC VR (SteamVR, Link, Virtual Desktop), on OpenRAC's native port. Bring your own disc.",
+      "stars": 16,
+      "forks": 0,
+      "language": "C++",
+      "createdAt": "2026-10-30T18:01:07Z",
+      "pushedAt": "2026-11-19T03:44:14Z",
+      "forkOf": null,
+      "platform": "ps2",
+      "kind": "port",
+      "score": 7,
+      "reasons": [
+        "+2 \\bps[234]\\b|playstation ",
+        "+2 \\bnative(ly)?\\b|\\bnativo",
+        "+2 bring your own|your own ",
+        "+1 recomp|static recompil|d"
+      ],
+      "cusa": [],
+      "game": "ratchet-clank-ps2",
+      "platforms": [
+        "windows"
+      ],
+      "fps": [],
+      "statusHint": "early",
+      "firstSeen": "2026-12-20T05:00:29.130Z",
+      "_readmeHash": "40000",
+      "copies": 0
+    },
+    {
       "repo": "theurbanninja1993-sketch/vcs-recomp",
       "url": "https://github.com/theurbanninja1993-sketch/vcs-recomp",
       "description": "Grand Theft Auto: Vice City Stories recompiled for PC. Source only - builds from your own disc; no game code or data is distributed.",
@@ -35991,36 +36250,6 @@
       "statusHint": "playable",
       "firstSeen": "2026-10-29T22:48:47.872Z",
       "_readmeHash": "4301",
-      "copies": 0
-    },
-    {
-      "repo": "MeWhenINameMyself/RatchetAndClank-Quest-VR",
-      "url": "https://github.com/MeWhenINameMyself/RatchetAndClank-Quest-VR",
-      "description": "Unofficial port of npiriou's Rerac-vr: Ratchet & Clank (PS2) in VR, standalone on Meta Quest and on PC VR (SteamVR, Link, Virtual Desktop), on OpenRAC's native port. Bring your own disc.",
-      "stars": 16,
-      "forks": 0,
-      "language": "C++",
-      "createdAt": "2026-10-30T18:01:07Z",
-      "pushedAt": "2026-11-19T03:44:14Z",
-      "forkOf": null,
-      "platform": "ps2",
-      "kind": "port",
-      "score": 7,
-      "reasons": [
-        "+2 \\bps[234]\\b|playstation ",
-        "+2 \\bnative(ly)?\\b|\\bnativo",
-        "+2 bring your own|your own ",
-        "+1 recomp|static recompil|d"
-      ],
-      "cusa": [],
-      "game": "ratchet-clank-ps2",
-      "platforms": [
-        "windows"
-      ],
-      "fps": [],
-      "statusHint": "early",
-      "firstSeen": "2026-12-20T05:00:29.130Z",
-      "_readmeHash": "40000",
       "copies": 0
     },
     {
@@ -36199,45 +36428,6 @@
       "copies": 0
     },
     {
-      "repo": "mario910/buzz-quizworld-recomp",
-      "url": "https://github.com/mario910/buzz-quizworld-recomp",
-      "description": "Recompilation project for Buzz Quiz World game",
-      "stars": 12,
-      "forks": 2,
-      "language": "C++",
-      "createdAt": "2026-10-29T11:46:54Z",
-      "pushedAt": "2026-12-21T03:04:39Z",
-      "forkOf": null,
-      "platform": "ps4",
-      "kind": "port",
-      "score": 7,
-      "reasons": [
-        "+1 (readme) \\bps[234]\\b|playstation ",
-        "+1 (readme) \\bnative(ly)?\\b|\\bnativo",
-        "+2 (readme) pc[- ]port|port (nativo ",
-        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
-        "+1 (readme) bbport|bloodborne_pc|gow",
-        "+1 (readme) \\bvulkan\\b",
-        "+1 recomp|static recompil|d"
-      ],
-      "cusa": [
-        "CUSA09557"
-      ],
-      "game": null,
-      "platforms": [
-        "windows",
-        "linux",
-        "macos"
-      ],
-      "fps": [
-        "60 FPS"
-      ],
-      "statusHint": "playable",
-      "firstSeen": "2026-10-29T22:49:01.143Z",
-      "_readmeHash": "22722",
-      "copies": 0
-    },
-    {
       "repo": "theurbanninja1993-sketch/lcs-recomp",
       "url": "https://github.com/theurbanninja1993-sketch/lcs-recomp",
       "description": "Grand Theft Auto: Liberty City Stories recompiled for PC. Source only - builds from your own disc; no game code or data is distributed.",
@@ -36340,7 +36530,7 @@
       "url": "https://github.com/caos-obliquo/tboi-recomp-cleanroom",
       "description": "Clean-room C++17 engine for The Binding of Isaac: Rebirth/Repentance. Reads your own Steam install at runtime; ships no game assets. Linux-x86_64 first,then mobile (arm64-android)",
       "stars": 11,
-      "forks": 1,
+      "forks": 2,
       "language": "C++",
       "createdAt": "2026-10-12T14:01:40Z",
       "pushedAt": "2026-12-20T22:59:42Z",
@@ -36523,7 +36713,7 @@
       "forks": 0,
       "language": "Go",
       "createdAt": "2026-11-05T18:53:01Z",
-      "pushedAt": "2026-12-21T05:17:11Z",
+      "pushedAt": "2026-12-21T15:05:16Z",
       "forkOf": null,
       "platform": "ps3",
       "kind": "port",
@@ -37287,16 +37477,16 @@
       "copies": 0
     },
     {
-      "repo": "ChunMargin/ac5-androidport_based-onAce-Combat-5-Static-recompilation",
-      "url": "https://github.com/ChunMargin/ac5-androidport_based-onAce-Combat-5-Static-recompilation",
-      "description": "",
+      "repo": "RaddSpencer/DevasJoy",
+      "url": "https://github.com/RaddSpencer/DevasJoy",
+      "description": "A recompilation of a game about the angriest guy to ever exist. No, not Kratos.",
       "stars": 4,
       "forks": 0,
-      "language": "C",
-      "createdAt": "2026-12-14T02:25:19Z",
-      "pushedAt": "2026-12-20T06:02:08Z",
+      "language": "C++",
+      "createdAt": "2026-11-10T01:52:38Z",
+      "pushedAt": "2026-12-21T04:54:41Z",
       "forkOf": null,
-      "platform": "ps2",
+      "platform": "x360",
       "kind": "port",
       "score": 7,
       "reasons": [
@@ -37305,22 +37495,20 @@
         "+2 (readme) pc[- ]port|port (nativo ",
         "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
         "+1 (readme) bbport|bloodborne_pc|gow",
-        "+1 (readme) \\bvulkan\\b",
-        "+1 recomp|static recompil|d"
+        "+1 recomp|static recompil|d",
+        "+1 (readme) \\beboot\\.(bin|elf)\\b|par"
       ],
       "cusa": [],
       "game": null,
       "platforms": [
-        "windows",
-        "linux",
-        "macos"
+        "windows"
       ],
       "fps": [
-        "20 FPS"
+        "60 FPS"
       ],
-      "statusHint": "early",
-      "firstSeen": "2026-12-20T12:12:57.142Z",
-      "_readmeHash": "11864",
+      "statusHint": "playable",
+      "firstSeen": "2026-11-24T09:57:32.441Z",
+      "_readmeHash": "17620",
       "copies": 0
     },
     {
@@ -37636,41 +37824,6 @@
       "copies": 0
     },
     {
-      "repo": "RaddSpencer/DevasJoy",
-      "url": "https://github.com/RaddSpencer/DevasJoy",
-      "description": "A recompilation of a game about the angriest guy to ever exist. No, not Kratos.",
-      "stars": 3,
-      "forks": 0,
-      "language": "C++",
-      "createdAt": "2026-11-10T01:52:38Z",
-      "pushedAt": "2026-12-21T04:54:41Z",
-      "forkOf": null,
-      "platform": "x360",
-      "kind": "port",
-      "score": 7,
-      "reasons": [
-        "+1 (readme) \\bps[234]\\b|playstation ",
-        "+1 (readme) \\bnative(ly)?\\b|\\bnativo",
-        "+2 (readme) pc[- ]port|port (nativo ",
-        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
-        "+1 (readme) bbport|bloodborne_pc|gow",
-        "+1 recomp|static recompil|d",
-        "+1 (readme) \\beboot\\.(bin|elf)\\b|par"
-      ],
-      "cusa": [],
-      "game": null,
-      "platforms": [
-        "windows"
-      ],
-      "fps": [
-        "60 FPS"
-      ],
-      "statusHint": "playable",
-      "firstSeen": "2026-11-24T09:57:32.441Z",
-      "_readmeHash": "17620",
-      "copies": 0
-    },
-    {
       "repo": "JaviRomero115/TimeSplitters-4-Recomp",
       "url": "https://github.com/JaviRomero115/TimeSplitters-4-Recomp",
       "description": "A static recompilation of the TimeSplitters 4 prototype (PS3Recomp)",
@@ -37779,7 +37932,7 @@
       "forks": 0,
       "language": "C++",
       "createdAt": "2026-12-17T19:33:41Z",
-      "pushedAt": "2026-12-20T14:29:39Z",
+      "pushedAt": "2026-12-21T10:44:26Z",
       "forkOf": null,
       "platform": "ps2",
       "kind": "port",
@@ -37799,11 +37952,13 @@
         "linux"
       ],
       "fps": [
+        "18–22 FPS",
+        "93 FPS",
         "58 FPS"
       ],
       "statusHint": "unknown",
       "firstSeen": "2026-12-17T22:07:26.092Z",
-      "_readmeHash": "15866",
+      "_readmeHash": "17690",
       "copies": 0
     },
     {
@@ -37981,6 +38136,39 @@
       "copies": 0
     },
     {
+      "repo": "USA-RedDragon/relift",
+      "url": "https://github.com/USA-RedDragon/relift",
+      "description": "Cross-platform static recompiler that turns console game code into portable C for native builds",
+      "stars": 1,
+      "forks": 0,
+      "language": "Rust",
+      "createdAt": "2026-11-14T00:18:17Z",
+      "pushedAt": "2026-12-21T07:35:20Z",
+      "forkOf": null,
+      "platform": "ps4",
+      "kind": "port",
+      "score": 7,
+      "reasons": [
+        "+1 (readme) \\bps[234]\\b|playstation ",
+        "+2 \\bnative(ly)?\\b|\\bnativo",
+        "+2 (readme) pc[- ]port|port (nativo ",
+        "+1 (readme) \\bvulkan\\b",
+        "+1 recomp|static recompil|d"
+      ],
+      "cusa": [],
+      "game": null,
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "fps": [],
+      "statusHint": "early",
+      "firstSeen": "2026-12-17T22:07:37.039Z",
+      "_readmeHash": "16527",
+      "copies": 0
+    },
+    {
       "repo": "vVKamiVv/BaiserRSXRenderer",
       "url": "https://github.com/vVKamiVv/BaiserRSXRenderer",
       "description": "GPU renderer for PS3 static recompilations built on ps3recomp (SDL3 GPU: Direct3D 12, Vulkan, Metal). Planning stage.",
@@ -38134,39 +38322,6 @@
       "statusHint": "early",
       "firstSeen": "2026-11-30T08:19:17.167Z",
       "_readmeHash": "0",
-      "copies": 0
-    },
-    {
-      "repo": "USA-RedDragon/relift",
-      "url": "https://github.com/USA-RedDragon/relift",
-      "description": "Cross-platform static recompiler that turns console game code into portable C for native builds",
-      "stars": 1,
-      "forks": 0,
-      "language": "Rust",
-      "createdAt": "2026-11-14T00:18:17Z",
-      "pushedAt": "2026-12-17T18:56:31Z",
-      "forkOf": null,
-      "platform": "ps4",
-      "kind": "port",
-      "score": 7,
-      "reasons": [
-        "+1 (readme) \\bps[234]\\b|playstation ",
-        "+2 \\bnative(ly)?\\b|\\bnativo",
-        "+2 (readme) pc[- ]port|port (nativo ",
-        "+1 (readme) \\bvulkan\\b",
-        "+1 recomp|static recompil|d"
-      ],
-      "cusa": [],
-      "game": null,
-      "platforms": [
-        "windows",
-        "linux",
-        "macos"
-      ],
-      "fps": [],
-      "statusHint": "early",
-      "firstSeen": "2026-12-17T22:07:37.039Z",
-      "_readmeHash": "16527",
       "copies": 0
     },
     {
@@ -38530,39 +38685,6 @@
       "copies": 0
     },
     {
-      "repo": "ASR-Tanyi/Biwa",
-      "url": "https://github.com/ASR-Tanyi/Biwa",
-      "description": "A testing project to make common ns runtime x64 and vulkan",
-      "stars": 0,
-      "forks": 0,
-      "language": "C++",
-      "createdAt": "2026-11-24T13:53:46Z",
-      "pushedAt": "2026-12-21T04:38:53Z",
-      "forkOf": null,
-      "platform": "x360",
-      "kind": "port",
-      "score": 7,
-      "reasons": [
-        "+1 (readme) \\bnative(ly)?\\b|\\bnativo",
-        "+2 (readme) pc[- ]port|port (nativo ",
-        "+1 (readme) bbport|bloodborne_pc|gow",
-        "+1 (readme) bring your own|your own ",
-        "+1 \\bvulkan\\b",
-        "+1 (readme) recomp|static recompil|d"
-      ],
-      "cusa": [],
-      "game": null,
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "fps": [],
-      "statusHint": "unknown",
-      "firstSeen": "2026-11-30T08:19:49.366Z",
-      "_readmeHash": "4843",
-      "copies": 0
-    },
-    {
       "repo": "digitalpigskin/XboxXBERecomp",
       "url": "https://github.com/digitalpigskin/XboxXBERecomp",
       "description": "XboxXBERecomp SDK working copy (Vulkan/Linux) for college-football-2004",
@@ -38570,7 +38692,7 @@
       "forks": 0,
       "language": "C++",
       "createdAt": "2026-12-20T20:29:24Z",
-      "pushedAt": "2026-12-21T00:54:35Z",
+      "pushedAt": "2026-12-21T15:08:00Z",
       "forkOf": null,
       "platform": "x360",
       "kind": "port",
@@ -38595,6 +38717,39 @@
       "statusHint": "early",
       "firstSeen": "2026-12-20T21:38:33.161Z",
       "_readmeHash": "11395",
+      "copies": 0
+    },
+    {
+      "repo": "ASR-Tanyi/Biwa",
+      "url": "https://github.com/ASR-Tanyi/Biwa",
+      "description": "A testing project to make common ns runtime x64 and vulkan",
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "createdAt": "2026-11-24T13:53:46Z",
+      "pushedAt": "2026-12-21T10:04:26Z",
+      "forkOf": null,
+      "platform": "x360",
+      "kind": "port",
+      "score": 7,
+      "reasons": [
+        "+1 (readme) \\bnative(ly)?\\b|\\bnativo",
+        "+2 (readme) pc[- ]port|port (nativo ",
+        "+1 (readme) bbport|bloodborne_pc|gow",
+        "+1 (readme) bring your own|your own ",
+        "+1 \\bvulkan\\b",
+        "+1 (readme) recomp|static recompil|d"
+      ],
+      "cusa": [],
+      "game": null,
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "fps": [],
+      "statusHint": "unknown",
+      "firstSeen": "2026-11-30T08:19:49.366Z",
+      "_readmeHash": "4843",
       "copies": 0
     },
     {
@@ -40119,40 +40274,6 @@
       "copies": 0
     },
     {
-      "repo": "Zertrox123/x64-mac-recomp",
-      "url": "https://github.com/Zertrox123/x64-mac-recomp",
-      "description": "Turn Windows, Linux, and classic 32-bit Mac apps into native Apple Silicon macOS apps without Rosetta or Wine.",
-      "stars": 191,
-      "forks": 11,
-      "language": "C",
-      "createdAt": "2026-11-21T14:37:39Z",
-      "pushedAt": "2026-12-20T21:01:06Z",
-      "forkOf": null,
-      "platform": null,
-      "kind": "weak",
-      "score": 6,
-      "reasons": [
-        "+2 \\bnative(ly)?\\b|\\bnativo",
-        "+2 (readme) pc[- ]port|port (nativo ",
-        "+1 \\bvulkan\\b",
-        "+1 recomp|static recompil|d"
-      ],
-      "cusa": [],
-      "game": "ico",
-      "platforms": [
-        "windows",
-        "linux",
-        "macos"
-      ],
-      "fps": [
-        "120 FPS"
-      ],
-      "statusHint": "unknown",
-      "firstSeen": "2026-11-22T19:39:27.783Z",
-      "_readmeHash": "4083",
-      "copies": 0
-    },
-    {
       "repo": "elforeign/nfs-most-wanted-mac",
       "url": "https://github.com/elforeign/nfs-most-wanted-mac",
       "description": "Need for Speed: Most Wanted (2005), native on Apple Silicon Macs by static recompilation. Bring your own PC game.",
@@ -40260,7 +40381,7 @@
       "forks": 10,
       "language": "C++",
       "createdAt": "2026-11-22T21:24:50Z",
-      "pushedAt": "2026-12-21T04:33:31Z",
+      "pushedAt": "2026-12-21T13:38:01Z",
       "forkOf": null,
       "platform": "ps4",
       "kind": "weak",
@@ -40295,11 +40416,11 @@
       "repo": "maxevans60/cm0102-bosman-edition",
       "url": "https://github.com/maxevans60/cm0102-bosman-edition",
       "description": "Championship Manager 01/02 rebuilt to run natively on Mac, Windows, Linux and Steam Deck. Unofficial fan port.",
-      "stars": 121,
+      "stars": 124,
       "forks": 21,
       "language": "C",
       "createdAt": "2026-10-13T19:04:45Z",
-      "pushedAt": "2026-12-20T20:32:28Z",
+      "pushedAt": "2026-12-21T13:43:20Z",
       "forkOf": null,
       "platform": null,
       "kind": "weak",
@@ -40388,11 +40509,11 @@
       "repo": "davidptrssvea/Time-Crisis-4-Recomp",
       "url": "https://github.com/davidptrssvea/Time-Crisis-4-Recomp",
       "description": "Time Crisis 4 on Windows from your own System 256 arcade files. Two linked cabinets on one PC, LAN co-op, 16:9 Arcade Safe 2, 4K rendering, HD HUD, CRT shaders and dual light gun support.",
-      "stars": 62,
+      "stars": 64,
       "forks": 0,
       "language": "C++",
       "createdAt": "2026-12-14T16:38:19Z",
-      "pushedAt": "2026-12-20T22:48:02Z",
+      "pushedAt": "2026-12-21T13:45:06Z",
       "forkOf": null,
       "platform": "ps2",
       "kind": "weak",
@@ -40412,7 +40533,7 @@
       "fps": [],
       "statusHint": "playable",
       "firstSeen": "2026-12-15T10:08:26.882Z",
-      "_readmeHash": "23532",
+      "_readmeHash": "23981",
       "copies": 0
     },
     {
@@ -40423,7 +40544,7 @@
       "forks": 1,
       "language": "Rust",
       "createdAt": "2026-07-26T20:56:02Z",
-      "pushedAt": "2026-12-21T03:28:50Z",
+      "pushedAt": "2026-12-21T14:24:54Z",
       "forkOf": null,
       "platform": "ps4",
       "kind": "weak",
@@ -40483,6 +40604,41 @@
       "statusHint": "unknown",
       "firstSeen": "2026-11-24T22:30:31.641Z",
       "_readmeHash": "12554",
+      "copies": 0
+    },
+    {
+      "repo": "Dr3amyBerry/callofrecomp",
+      "url": "https://github.com/Dr3amyBerry/callofrecomp",
+      "description": "Experimental static recompilation of classic Call of Duty 1.5 for Android. Bring your own original PC game files.",
+      "stars": 31,
+      "forks": 2,
+      "language": "Python",
+      "createdAt": "2026-10-06T23:43:55Z",
+      "pushedAt": "2026-12-21T14:48:36Z",
+      "forkOf": null,
+      "platform": null,
+      "kind": "weak",
+      "score": 6,
+      "reasons": [
+        "+1 (readme) \\bnative(ly)?\\b|\\bnativo",
+        "+2 (readme) pc[- ]port|port (nativo ",
+        "+2 bring your own|your own ",
+        "+1 recomp|static recompil|d"
+      ],
+      "cusa": [],
+      "game": null,
+      "platforms": [
+        "windows"
+      ],
+      "fps": [
+        "60 FPS",
+        "120 FPS",
+        "51 FPS",
+        "22 FPS"
+      ],
+      "statusHint": "complete",
+      "firstSeen": "2026-12-21T15:15:02.633Z",
+      "_readmeHash": "23956",
       "copies": 0
     },
     {
@@ -40815,6 +40971,44 @@
       "statusHint": "complete",
       "firstSeen": "2026-10-31T05:41:57.770Z",
       "_readmeHash": "10508",
+      "copies": 0
+    },
+    {
+      "repo": "mario910/buzz-quizworld-recomp",
+      "url": "https://github.com/mario910/buzz-quizworld-recomp",
+      "description": "Recompilation project for Buzz Quiz World game",
+      "stars": 12,
+      "forks": 2,
+      "language": "C++",
+      "createdAt": "2026-10-29T11:46:54Z",
+      "pushedAt": "2026-12-21T14:12:45Z",
+      "forkOf": null,
+      "platform": "ps4",
+      "kind": "weak",
+      "score": 6,
+      "reasons": [
+        "+1 (readme) \\bps[234]\\b|playstation ",
+        "+1 (readme) \\bnative(ly)?\\b|\\bnativo",
+        "+2 (readme) pc[- ]port|port (nativo ",
+        "+2 (readme) \\bCUSA\\d{5}\\b|\\b(slus|sc",
+        "+1 (readme) \\bvulkan\\b",
+        "+1 recomp|static recompil|d"
+      ],
+      "cusa": [
+        "CUSA09557"
+      ],
+      "game": null,
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "fps": [
+        "60 FPS"
+      ],
+      "statusHint": "playable",
+      "firstSeen": "2026-10-29T22:49:01.143Z",
+      "_readmeHash": "26028",
       "copies": 0
     },
     {
@@ -41239,7 +41433,7 @@
       "forks": 0,
       "language": "C++",
       "createdAt": "2026-11-04T00:46:18Z",
-      "pushedAt": "2026-12-20T20:06:14Z",
+      "pushedAt": "2026-12-21T14:09:14Z",
       "forkOf": null,
       "platform": "ps2",
       "kind": "weak",
@@ -41434,7 +41628,7 @@
       "forks": 0,
       "language": "Python",
       "createdAt": "2026-12-20T13:53:54Z",
-      "pushedAt": "2026-12-20T19:26:54Z",
+      "pushedAt": "2026-12-21T15:11:25Z",
       "forkOf": null,
       "platform": "ps3",
       "kind": "weak",
@@ -41698,7 +41892,7 @@
       "forks": 0,
       "language": "Python",
       "createdAt": "2024-09-21T00:29:02Z",
-      "pushedAt": "2026-12-20T05:29:59Z",
+      "pushedAt": "2026-12-21T06:02:06Z",
       "forkOf": null,
       "platform": "x360",
       "kind": "weak",
@@ -41756,6 +41950,33 @@
       "copies": 0
     },
     {
+      "repo": "golem-and-kiln/PS2-evergrace",
+      "url": "https://github.com/golem-and-kiln/PS2-evergrace",
+      "description": "Evergrace (PS2) — Kiln Decomp & Golem PC Port",
+      "stars": 1,
+      "forks": 0,
+      "language": "C",
+      "createdAt": "2026-11-30T04:52:05Z",
+      "pushedAt": "2026-12-20T04:17:19Z",
+      "forkOf": null,
+      "platform": "ps2",
+      "kind": "weak",
+      "score": 6,
+      "reasons": [
+        "+2 \\bps[234]\\b|playstation ",
+        "+3 pc[- ]port|port (nativo ",
+        "+1 recomp|static recompil|d"
+      ],
+      "cusa": [],
+      "game": null,
+      "platforms": [],
+      "fps": [],
+      "statusHint": "playable",
+      "firstSeen": "2026-12-18T05:21:14.436Z",
+      "_readmeHash": "3430",
+      "copies": 0
+    },
+    {
       "repo": "leonardo-ferioli/NUE-Engine",
       "url": "https://github.com/leonardo-ferioli/NUE-Engine",
       "description": "The runtime for static recompilations: window, input, audio, storage, power, graphics and Win32/Direct3D 9 compatibility for Windows, Linux, SteamOS, Android and iOS.",
@@ -41786,33 +42007,6 @@
       "statusHint": "unknown",
       "firstSeen": "2026-10-26T03:33:30.251Z",
       "_readmeHash": "11345",
-      "copies": 0
-    },
-    {
-      "repo": "golem-and-kiln/PS2-evergrace",
-      "url": "https://github.com/golem-and-kiln/PS2-evergrace",
-      "description": "Evergrace (PS2) — Kiln Decomp & Golem PC Port",
-      "stars": 1,
-      "forks": 0,
-      "language": "C",
-      "createdAt": "2026-11-30T04:52:05Z",
-      "pushedAt": "2026-12-20T04:17:19Z",
-      "forkOf": null,
-      "platform": "ps2",
-      "kind": "weak",
-      "score": 6,
-      "reasons": [
-        "+2 \\bps[234]\\b|playstation ",
-        "+3 pc[- ]port|port (nativo ",
-        "+1 recomp|static recompil|d"
-      ],
-      "cusa": [],
-      "game": null,
-      "platforms": [],
-      "fps": [],
-      "statusHint": "playable",
-      "firstSeen": "2026-12-18T05:21:14.436Z",
-      "_readmeHash": "3430",
       "copies": 0
     },
     {
@@ -42218,7 +42412,7 @@
       "forks": 0,
       "language": "JavaScript",
       "createdAt": "2026-12-11T17:57:28Z",
-      "pushedAt": "2026-12-21T03:27:25Z",
+      "pushedAt": "2026-12-21T15:00:20Z",
       "forkOf": null,
       "platform": "ps2",
       "kind": "weak",
@@ -42238,69 +42432,43 @@
       "fps": [],
       "statusHint": "unknown",
       "firstSeen": "2026-12-17T13:03:30.340Z",
-      "_readmeHash": "23553",
+      "_readmeHash": "24617",
       "copies": 0
     },
     {
-      "repo": "Endprodukt/thrill-drive-3-recomp",
-      "url": "https://github.com/Endprodukt/thrill-drive-3-recomp",
-      "description": "Static recompilation of Konami's Thrill Drive 3 (Python 2 arcade, PS2-based) to native Windows code - no game data included",
+      "repo": "Polarrrris/Polarrrris",
+      "url": "https://github.com/Polarrrris/Polarrrris",
+      "description": "Profile README",
       "stars": 0,
       "forks": 0,
-      "language": "C++",
-      "createdAt": "2026-12-20T20:12:43Z",
-      "pushedAt": "2026-12-20T20:15:12Z",
+      "language": null,
+      "createdAt": "2026-12-21T14:04:02Z",
+      "pushedAt": "2026-12-21T14:22:09Z",
       "forkOf": null,
       "platform": "ps2",
       "kind": "weak",
       "score": 6,
       "reasons": [
-        "+2 \\bps[234]\\b|playstation ",
-        "+2 \\bnative(ly)?\\b|\\bnativo",
-        "+1 (readme) bbport|bloodborne_pc|gow",
-        "+1 recomp|static recompil|d"
-      ],
-      "cusa": [],
-      "game": null,
-      "platforms": [
-        "windows"
-      ],
-      "fps": [],
-      "statusHint": "early",
-      "firstSeen": "2026-12-20T21:38:08.591Z",
-      "_readmeHash": "3897",
-      "copies": 0
-    },
-    {
-      "repo": "neohyuga/climatrol",
-      "url": "https://github.com/neohyuga/climatrol",
-      "description": "Phantasy Star II (Mega Drive) for modern platforms: a native static recompilation. Bring your own ROM.",
-      "stars": 0,
-      "forks": 0,
-      "language": "C",
-      "createdAt": "2026-12-21T01:17:37Z",
-      "pushedAt": "2026-12-21T01:17:43Z",
-      "forkOf": null,
-      "platform": "ps4",
-      "kind": "weak",
-      "score": 6,
-      "reasons": [
         "+1 (readme) \\bps[234]\\b|playstation ",
-        "+2 \\bnative(ly)?\\b|\\bnativo",
-        "+2 bring your own|your own ",
-        "+1 recomp|static recompil|d"
+        "+1 (readme) \\bnative(ly)?\\b|\\bnativo",
+        "+2 (readme) pc[- ]port|port (nativo ",
+        "+1 (readme) bbport|bloodborne_pc|gow",
+        "+1 (readme) bring your own|your own ",
+        "+1 (readme) \\bvulkan\\b",
+        "+1 (readme) recomp|static recompil|d"
       ],
       "cusa": [],
       "game": null,
       "platforms": [
-        "windows",
-        "linux",
-        "macos"
+        "linux"
       ],
-      "fps": [],
-      "statusHint": "early",
-      "firstSeen": "2026-12-21T05:38:05.041Z",
-      "_readmeHash": "40000",
+      "fps": [
+        "23 FPS",
+        "60 FPS"
+      ],
+      "statusHint": "unknown",
+      "firstSeen": "2026-12-21T15:14:10.385Z",
+      "_readmeHash": "3196",
       "copies": 0
     },
     {
@@ -42412,6 +42580,36 @@
       "copies": 0
     },
     {
+      "repo": "mnb159/Launchers-Leftovers-Cleaner",
+      "url": "https://github.com/mnb159/Launchers-Leftovers-Cleaner",
+      "description": "Find and clear leftover shader caches from Xbox Series runners, launchers and recomps on Windows. Backs up saves too.",
+      "stars": 0,
+      "forks": 0,
+      "language": "PowerShell",
+      "createdAt": "2026-12-21T10:14:22Z",
+      "pushedAt": "2026-12-21T10:49:20Z",
+      "forkOf": null,
+      "platform": "x360",
+      "kind": "weak",
+      "score": 6,
+      "reasons": [
+        "+3 pc[- ]port|port (nativo ",
+        "+1 (readme) bbport|bloodborne_pc|gow",
+        "+1 (readme) bring your own|your own ",
+        "+1 recomp|static recompil|d"
+      ],
+      "cusa": [],
+      "game": null,
+      "platforms": [
+        "windows"
+      ],
+      "fps": [],
+      "statusHint": "unknown",
+      "firstSeen": "2026-12-21T15:14:47.190Z",
+      "_readmeHash": "3126",
+      "copies": 0
+    },
+    {
       "repo": "elcompastreaming18-svg/skate2-rust-port",
       "url": "https://github.com/elcompastreaming18-svg/skate2-rust-port",
       "description": "Play Skate 2 natively on PC with this Rust port rebuilding its physics, city, challenges and online play from the Xbox 360 game.",
@@ -42438,6 +42636,99 @@
       "statusHint": "unknown",
       "firstSeen": "2026-12-08T02:03:29.839Z",
       "_readmeHash": "7549",
+      "copies": 0
+    },
+    {
+      "repo": "HaseebUllahButt/ra2-linux",
+      "url": "https://github.com/HaseebUllahButt/ra2-linux",
+      "description": "Native Linux build of Red Alert 2 1.006 from your own game files",
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "createdAt": "2026-11-23T20:26:08Z",
+      "pushedAt": "2026-12-21T14:18:14Z",
+      "forkOf": null,
+      "platform": null,
+      "kind": "weak",
+      "score": 6,
+      "reasons": [
+        "+2 \\bnative(ly)?\\b|\\bnativo",
+        "+2 (readme) pc[- ]port|port (nativo ",
+        "+1 (readme) bring your own|your own ",
+        "+1 recomp|static recompil|d"
+      ],
+      "cusa": [],
+      "game": null,
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "fps": [],
+      "statusHint": "playable",
+      "firstSeen": "2026-11-23T23:56:42.803Z",
+      "_readmeHash": "7495",
+      "copies": 0
+    },
+    {
+      "repo": "Endprodukt/thrill-drive-3-recomp",
+      "url": "https://github.com/Endprodukt/thrill-drive-3-recomp",
+      "description": "Static recompilation of Konami's Thrill Drive 3 (Python 2 arcade, PS2-based) to native Windows code - no game data included",
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "createdAt": "2026-12-20T20:12:43Z",
+      "pushedAt": "2026-12-20T20:15:12Z",
+      "forkOf": null,
+      "platform": "ps2",
+      "kind": "weak",
+      "score": 6,
+      "reasons": [
+        "+2 \\bps[234]\\b|playstation ",
+        "+2 \\bnative(ly)?\\b|\\bnativo",
+        "+1 (readme) bbport|bloodborne_pc|gow",
+        "+1 recomp|static recompil|d"
+      ],
+      "cusa": [],
+      "game": null,
+      "platforms": [
+        "windows"
+      ],
+      "fps": [],
+      "statusHint": "early",
+      "firstSeen": "2026-12-20T21:38:08.591Z",
+      "_readmeHash": "3897",
+      "copies": 0
+    },
+    {
+      "repo": "neohyuga/climatrol",
+      "url": "https://github.com/neohyuga/climatrol",
+      "description": "Phantasy Star II (Mega Drive) for modern platforms: a native static recompilation. Bring your own ROM.",
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "createdAt": "2026-12-21T01:17:37Z",
+      "pushedAt": "2026-12-21T01:17:43Z",
+      "forkOf": null,
+      "platform": "ps4",
+      "kind": "weak",
+      "score": 6,
+      "reasons": [
+        "+1 (readme) \\bps[234]\\b|playstation ",
+        "+2 \\bnative(ly)?\\b|\\bnativo",
+        "+2 bring your own|your own ",
+        "+1 recomp|static recompil|d"
+      ],
+      "cusa": [],
+      "game": null,
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "fps": [],
+      "statusHint": "early",
+      "firstSeen": "2026-12-21T05:38:05.041Z",
+      "_readmeHash": "40000",
       "copies": 0
     },
     {
@@ -43490,37 +43781,6 @@
       "copies": 0
     },
     {
-      "repo": "HaseebUllahButt/ra2-linux",
-      "url": "https://github.com/HaseebUllahButt/ra2-linux",
-      "description": "Native Linux build of Red Alert 2 1.006 from your own game files",
-      "stars": 0,
-      "forks": 0,
-      "language": "C++",
-      "createdAt": "2026-11-23T20:26:08Z",
-      "pushedAt": "2026-11-23T20:53:28Z",
-      "forkOf": null,
-      "platform": null,
-      "kind": "weak",
-      "score": 6,
-      "reasons": [
-        "+2 \\bnative(ly)?\\b|\\bnativo",
-        "+2 (readme) pc[- ]port|port (nativo ",
-        "+1 (readme) bring your own|your own ",
-        "+1 recomp|static recompil|d"
-      ],
-      "cusa": [],
-      "game": null,
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "fps": [],
-      "statusHint": "playable",
-      "firstSeen": "2026-11-23T23:56:42.803Z",
-      "_readmeHash": "7351",
-      "copies": 0
-    },
-    {
       "repo": "pederadoT/MacUnderworld",
       "url": "https://github.com/pederadoT/MacUnderworld",
       "description": "Sacred Underworld ported to MacOS silicon",
@@ -43943,7 +44203,7 @@
       "repo": "PSerban93/Achievements",
       "url": "https://github.com/PSerban93/Achievements",
       "description": "A desktop application built with Electron that monitors running games and displays achievements animated notifications",
-      "stars": 304,
+      "stars": 303,
       "forks": 17,
       "language": "JavaScript",
       "createdAt": "2025-05-26T11:16:40Z",
@@ -44008,11 +44268,11 @@
       "repo": "veritr1x/reincomp",
       "url": "https://github.com/veritr1x/reincomp",
       "description": "NieR Reincarnation as a native Windows/Linux program, by static recompilation",
-      "stars": 97,
+      "stars": 98,
       "forks": 3,
       "language": "C++",
       "createdAt": "2026-11-17T19:35:15Z",
-      "pushedAt": "2026-12-20T17:02:43Z",
+      "pushedAt": "2026-12-21T12:19:39Z",
       "forkOf": null,
       "platform": null,
       "kind": "weak",
@@ -44255,6 +44515,41 @@
       "copies": 0
     },
     {
+      "repo": "Spooky098529/ITC-Recomp",
+      "url": "https://github.com/Spooky098529/ITC-Recomp",
+      "description": "",
+      "stars": 30,
+      "forks": 2,
+      "language": "C++",
+      "createdAt": "2026-10-10T19:05:41Z",
+      "pushedAt": "2026-12-21T15:07:08Z",
+      "forkOf": null,
+      "platform": "x360",
+      "kind": "weak",
+      "score": 5,
+      "reasons": [
+        "+1 (readme) \\bps[234]\\b|playstation ",
+        "+1 (readme) \\bnative(ly)?\\b|\\bnativo",
+        "+2 (readme) pc[- ]port|port (nativo ",
+        "+1 (readme) bbport|bloodborne_pc|gow",
+        "+1 (readme) \\bvulkan\\b",
+        "+1 recomp|static recompil|d"
+      ],
+      "cusa": [],
+      "game": null,
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "fps": [
+        "30 FPS"
+      ],
+      "statusHint": "early",
+      "firstSeen": "2026-10-26T03:34:07.630Z",
+      "_readmeHash": "9283",
+      "copies": 0
+    },
+    {
       "repo": "760hdz-creator/Project-Blacklist-360",
       "url": "https://github.com/760hdz-creator/Project-Blacklist-360",
       "description": "Tom Clancy's Splinter Cell: Blacklist (Xbox 360) static recompilation to native PC",
@@ -44287,41 +44582,6 @@
       "statusHint": "playable",
       "firstSeen": "2026-12-03T07:17:21.248Z",
       "_readmeHash": "30308",
-      "copies": 0
-    },
-    {
-      "repo": "Spooky098529/ITC-Recomp",
-      "url": "https://github.com/Spooky098529/ITC-Recomp",
-      "description": "",
-      "stars": 30,
-      "forks": 2,
-      "language": "C++",
-      "createdAt": "2026-10-10T19:05:41Z",
-      "pushedAt": "2026-12-21T01:33:25Z",
-      "forkOf": null,
-      "platform": "x360",
-      "kind": "weak",
-      "score": 5,
-      "reasons": [
-        "+1 (readme) \\bps[234]\\b|playstation ",
-        "+1 (readme) \\bnative(ly)?\\b|\\bnativo",
-        "+2 (readme) pc[- ]port|port (nativo ",
-        "+1 (readme) bbport|bloodborne_pc|gow",
-        "+1 (readme) \\bvulkan\\b",
-        "+1 recomp|static recompil|d"
-      ],
-      "cusa": [],
-      "game": null,
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "fps": [
-        "30 FPS"
-      ],
-      "statusHint": "early",
-      "firstSeen": "2026-10-26T03:34:07.630Z",
-      "_readmeHash": "9283",
       "copies": 0
     },
     {
@@ -44820,6 +45080,39 @@
       "copies": 0
     },
     {
+      "repo": "codepdbh/blur-android-evolved",
+      "url": "https://github.com/codepdbh/blur-android-evolved",
+      "description": "Native ARM64 Android port of Blur (PC, 2010) by static recompilation of your own copy — no emulation. D3D9 through DXVK/Vulkan.",
+      "stars": 6,
+      "forks": 0,
+      "language": "C++",
+      "createdAt": "2026-12-01T18:30:41Z",
+      "pushedAt": "2026-12-21T14:13:09Z",
+      "forkOf": null,
+      "platform": null,
+      "kind": "weak",
+      "score": 5,
+      "reasons": [
+        "+2 \\bnative(ly)?\\b|\\bnativo",
+        "+1 (readme) bring your own|your own ",
+        "+1 \\bvulkan\\b",
+        "+1 recomp|static recompil|d"
+      ],
+      "cusa": [],
+      "game": null,
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "fps": [
+        "16–36 FPS"
+      ],
+      "statusHint": "research",
+      "firstSeen": "2026-12-21T15:15:03.083Z",
+      "_readmeHash": "4286",
+      "copies": 0
+    },
+    {
       "repo": "ElGuslml/ElGusRecomps",
       "url": "https://github.com/ElGuslml/ElGusRecomps",
       "description": "",
@@ -45303,7 +45596,7 @@
       "forks": 0,
       "language": "HTML",
       "createdAt": "2026-10-18T05:10:41Z",
-      "pushedAt": "2026-12-20T21:42:23Z",
+      "pushedAt": "2026-12-21T06:52:59Z",
       "forkOf": null,
       "platform": "ps4",
       "kind": "weak",
@@ -45335,7 +45628,7 @@
       "forks": 0,
       "language": "C++",
       "createdAt": "2026-11-29T22:44:01Z",
-      "pushedAt": "2026-12-20T09:49:01Z",
+      "pushedAt": "2026-12-21T13:02:41Z",
       "forkOf": null,
       "platform": null,
       "kind": "weak",
@@ -45613,6 +45906,34 @@
       "copies": 0
     },
     {
+      "repo": "D3M1EN/DLC-ITALIAN-PACK",
+      "url": "https://github.com/D3M1EN/DLC-ITALIAN-PACK",
+      "description": "Italian Pack DLC (Xbox 360 → PC port) for Need for Speed The Run",
+      "stars": 1,
+      "forks": 0,
+      "language": null,
+      "createdAt": "2026-11-14T01:22:14Z",
+      "pushedAt": "2026-12-13T20:37:14Z",
+      "forkOf": null,
+      "platform": "x360",
+      "kind": "weak",
+      "score": 5,
+      "reasons": [
+        "+2 \\bps[234]\\b|playstation ",
+        "+3 pc[- ]port|port (nativo "
+      ],
+      "cusa": [],
+      "game": "nfs-most-wanted-x360",
+      "platforms": [
+        "windows"
+      ],
+      "fps": [],
+      "statusHint": "unknown",
+      "firstSeen": "2026-12-14T07:56:51.702Z",
+      "_readmeHash": "4338",
+      "copies": 0
+    },
+    {
       "repo": "FranciscoNexus/ATV-s-Freestyle",
       "url": "https://github.com/FranciscoNexus/ATV-s-Freestyle",
       "description": "Port nativo ARM64 (Android) de um jogo de ATV de PC (2008), feito por recompilação estática. Não contém arquivos do jogo: usa a cópia do usuário.",
@@ -45641,34 +45962,6 @@
       "statusHint": "unknown",
       "firstSeen": "2026-12-18T05:21:33.319Z",
       "_readmeHash": "9752",
-      "copies": 0
-    },
-    {
-      "repo": "D3M1EN/DLC-ITALIAN-PACK",
-      "url": "https://github.com/D3M1EN/DLC-ITALIAN-PACK",
-      "description": "Italian Pack DLC (Xbox 360 → PC port) for Need for Speed The Run",
-      "stars": 1,
-      "forks": 0,
-      "language": null,
-      "createdAt": "2026-11-14T01:22:14Z",
-      "pushedAt": "2026-12-13T20:37:14Z",
-      "forkOf": null,
-      "platform": "x360",
-      "kind": "weak",
-      "score": 5,
-      "reasons": [
-        "+2 \\bps[234]\\b|playstation ",
-        "+3 pc[- ]port|port (nativo "
-      ],
-      "cusa": [],
-      "game": "nfs-most-wanted-x360",
-      "platforms": [
-        "windows"
-      ],
-      "fps": [],
-      "statusHint": "unknown",
-      "firstSeen": "2026-12-14T07:56:51.702Z",
-      "_readmeHash": "4338",
       "copies": 0
     },
     {
@@ -46535,37 +46828,6 @@
       "copies": 0
     },
     {
-      "repo": "To-Recomp/ps2recomp",
-      "url": "https://github.com/To-Recomp/ps2recomp",
-      "description": "ps2recomp — PlayStation 2 (R5900) static recompilation front end",
-      "stars": 0,
-      "forks": 0,
-      "language": "C++",
-      "createdAt": "2026-12-20T17:20:03Z",
-      "pushedAt": "2026-12-21T00:35:08Z",
-      "forkOf": null,
-      "platform": "ps2",
-      "kind": "weak",
-      "score": 5,
-      "reasons": [
-        "+2 \\bps[234]\\b|playstation ",
-        "+2 (readme) pc[- ]port|port (nativo ",
-        "+2 bbport|bloodborne_pc|gow",
-        "+1 recomp|static recompil|d"
-      ],
-      "cusa": [],
-      "game": null,
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "fps": [],
-      "statusHint": "unknown",
-      "firstSeen": "2026-12-21T05:37:57.957Z",
-      "_readmeHash": "7510",
-      "copies": 0
-    },
-    {
       "repo": "Nyaldee/ps2-video",
       "url": "https://github.com/Nyaldee/ps2-video",
       "description": "PlayStation 2 movie decoding in pure Rust, with no dependencies: PSS container, MPEG-1 and MPEG-2 video, PCM and ADPCM audio. It was written for PC ports of PS2 games and can be reused from one game to the next.",
@@ -46660,7 +46922,7 @@
       "forks": 2,
       "language": "TypeScript",
       "createdAt": "2026-11-22T21:58:37Z",
-      "pushedAt": "2026-12-20T22:09:33Z",
+      "pushedAt": "2026-12-21T14:42:48Z",
       "forkOf": null,
       "platform": "x360",
       "kind": "weak",
@@ -48629,6 +48891,37 @@
       "copies": 0
     },
     {
+      "repo": "Zertrox123/x64-mac-recomp",
+      "url": "https://github.com/Zertrox123/x64-mac-recomp",
+      "description": "Turn Windows, Linux, and classic 32-bit Mac apps into native Apple Silicon macOS apps without Rosetta or Wine.",
+      "stars": 193,
+      "forks": 11,
+      "language": "C",
+      "createdAt": "2026-11-21T14:37:39Z",
+      "pushedAt": "2026-12-21T11:46:51Z",
+      "forkOf": null,
+      "platform": null,
+      "kind": "weak",
+      "score": 4,
+      "reasons": [
+        "+2 \\bnative(ly)?\\b|\\bnativo",
+        "+1 \\bvulkan\\b",
+        "+1 recomp|static recompil|d"
+      ],
+      "cusa": [],
+      "game": "ico",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "fps": [],
+      "statusHint": "unknown",
+      "firstSeen": "2026-11-22T19:39:27.783Z",
+      "_readmeHash": "3133",
+      "copies": 0
+    },
+    {
       "repo": "Alano6678/hwaoi-recomp",
       "url": "https://github.com/Alano6678/hwaoi-recomp",
       "description": "Experimental Hyrule Warriors: Age of Imprisonment recompilation for Windows, with a local NUP compiler. Non-60 FPS modes accelerate gameplay; higher resolutions are unstable.",
@@ -48927,7 +49220,7 @@
       "forks": 3,
       "language": "C#",
       "createdAt": "2026-11-05T18:02:35Z",
-      "pushedAt": "2026-12-20T21:36:21Z",
+      "pushedAt": "2026-12-21T13:38:21Z",
       "forkOf": null,
       "platform": "ps4",
       "kind": "weak",
@@ -49278,7 +49571,7 @@
       "forks": 1,
       "language": "C++",
       "createdAt": "2026-09-28T16:17:54Z",
-      "pushedAt": "2026-12-21T04:01:31Z",
+      "pushedAt": "2026-12-21T14:09:54Z",
       "forkOf": null,
       "platform": "ps2",
       "kind": "weak",
@@ -49299,7 +49592,7 @@
       "fps": [],
       "statusHint": "early",
       "firstSeen": "2026-11-23T07:37:56.700Z",
-      "_readmeHash": "12830",
+      "_readmeHash": "12827",
       "copies": 0
     },
     {
@@ -49368,6 +49661,37 @@
       "statusHint": "playable",
       "firstSeen": "2026-12-09T03:53:00.825Z",
       "_readmeHash": "18103",
+      "copies": 0
+    },
+    {
+      "repo": "12dm1/nfs5-web",
+      "url": "https://github.com/12dm1/nfs5-web",
+      "description": "Need for Speed: Porsche Unleashed in the browser + NFS4 tracks, new shaders, online, HotPursuit mode and more!",
+      "stars": 6,
+      "forks": 0,
+      "language": "C",
+      "createdAt": "2026-11-04T16:20:28Z",
+      "pushedAt": "2026-12-21T12:23:39Z",
+      "forkOf": null,
+      "platform": "x360",
+      "kind": "weak",
+      "score": 4,
+      "reasons": [
+        "+1 (readme) \\bnative(ly)?\\b|\\bnativo",
+        "+2 (readme) pc[- ]port|port (nativo ",
+        "+1 (readme) bbport|bloodborne_pc|gow",
+        "+1 (readme) bring your own|your own ",
+        "+1 (readme) recomp|static recompil|d"
+      ],
+      "cusa": [],
+      "game": "nfs-most-wanted-x360",
+      "platforms": [
+        "windows"
+      ],
+      "fps": [],
+      "statusHint": "unknown",
+      "firstSeen": "2026-11-23T23:56:30.497Z",
+      "_readmeHash": "11150",
       "copies": 0
     },
     {
@@ -49718,37 +50042,6 @@
       "statusHint": "unknown",
       "firstSeen": "2026-10-26T03:33:58.203Z",
       "_readmeHash": "3693",
-      "copies": 0
-    },
-    {
-      "repo": "12dm1/nfs5-web",
-      "url": "https://github.com/12dm1/nfs5-web",
-      "description": "Need for Speed: Porsche Unleashed in the browser + NFS4 tracks, new shaders, online, HotPursuit mode and more!",
-      "stars": 2,
-      "forks": 0,
-      "language": "C",
-      "createdAt": "2026-11-04T16:20:28Z",
-      "pushedAt": "2026-12-10T07:44:00Z",
-      "forkOf": null,
-      "platform": "x360",
-      "kind": "weak",
-      "score": 4,
-      "reasons": [
-        "+1 (readme) \\bnative(ly)?\\b|\\bnativo",
-        "+2 (readme) pc[- ]port|port (nativo ",
-        "+1 (readme) bbport|bloodborne_pc|gow",
-        "+1 (readme) bring your own|your own ",
-        "+1 (readme) recomp|static recompil|d"
-      ],
-      "cusa": [],
-      "game": "nfs-most-wanted-x360",
-      "platforms": [
-        "windows"
-      ],
-      "fps": [],
-      "statusHint": "unknown",
-      "firstSeen": "2026-11-23T23:56:30.497Z",
-      "_readmeHash": "9782",
       "copies": 0
     },
     {
@@ -50178,7 +50471,7 @@
       "forks": 0,
       "language": "Python",
       "createdAt": "2026-12-05T02:30:15Z",
-      "pushedAt": "2026-12-20T10:23:54Z",
+      "pushedAt": "2026-12-21T12:18:18Z",
       "forkOf": null,
       "platform": "ps3",
       "kind": "weak",
@@ -50196,6 +50489,62 @@
       "statusHint": "unknown",
       "firstSeen": "2026-12-06T07:32:34.674Z",
       "_readmeHash": "4277",
+      "copies": 0
+    },
+    {
+      "repo": "vinisuxz/-MC189-360",
+      "url": "https://github.com/vinisuxz/-MC189-360",
+      "description": "Minecraft Java 1.8.9 Native Port for Xbox 360",
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "createdAt": "2026-12-17T20:02:36Z",
+      "pushedAt": "2026-12-19T05:42:20Z",
+      "forkOf": null,
+      "platform": "x360",
+      "kind": "weak",
+      "score": 4,
+      "reasons": [
+        "+2 \\bps[234]\\b|playstation ",
+        "+2 \\bnative(ly)?\\b|\\bnativo"
+      ],
+      "cusa": [],
+      "game": null,
+      "platforms": [],
+      "fps": [],
+      "statusHint": "unknown",
+      "firstSeen": "2026-12-17T22:08:15.604Z",
+      "_readmeHash": "59",
+      "copies": 0
+    },
+    {
+      "repo": "passs0/RE-Engine-Recomp",
+      "url": "https://github.com/passs0/RE-Engine-Recomp",
+      "description": "Unified Apple Silicon macOS static recompilation studio, shared DX12-on-Metal + AVFoundation runtime, and per-game profiles for Capcom RE Engine games (RE2, RE3, RE4, RE7, RE8)",
+      "stars": 0,
+      "forks": 0,
+      "language": "Swift",
+      "createdAt": "2026-12-21T02:14:06Z",
+      "pushedAt": "2026-12-21T13:27:57Z",
+      "forkOf": null,
+      "platform": null,
+      "kind": "weak",
+      "score": 4,
+      "reasons": [
+        "+1 (readme) \\bnative(ly)?\\b|\\bnativo",
+        "+2 (readme) pc[- ]port|port (nativo ",
+        "+1 recomp|static recompil|d"
+      ],
+      "cusa": [],
+      "game": "ico",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "fps": [],
+      "statusHint": "early",
+      "firstSeen": "2026-12-21T15:15:04.635Z",
+      "_readmeHash": "4238",
       "copies": 0
     },
     {
@@ -50226,32 +50575,6 @@
       "statusHint": "unknown",
       "firstSeen": "2026-12-21T05:38:24.808Z",
       "_readmeHash": "2389",
-      "copies": 0
-    },
-    {
-      "repo": "vinisuxz/-MC189-360",
-      "url": "https://github.com/vinisuxz/-MC189-360",
-      "description": "Minecraft Java 1.8.9 Native Port for Xbox 360",
-      "stars": 0,
-      "forks": 0,
-      "language": "C",
-      "createdAt": "2026-12-17T20:02:36Z",
-      "pushedAt": "2026-12-19T05:42:20Z",
-      "forkOf": null,
-      "platform": "x360",
-      "kind": "weak",
-      "score": 4,
-      "reasons": [
-        "+2 \\bps[234]\\b|playstation ",
-        "+2 \\bnative(ly)?\\b|\\bnativo"
-      ],
-      "cusa": [],
-      "game": null,
-      "platforms": [],
-      "fps": [],
-      "statusHint": "unknown",
-      "firstSeen": "2026-12-17T22:08:15.604Z",
-      "_readmeHash": "59",
       "copies": 0
     },
     {
