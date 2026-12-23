@@ -4,7 +4,28 @@
   <link href="https://isidropenh.github.io/PORTal/"/>
   <link rel="self" href="https://isidropenh.github.io/PORTal/data/feed.xml"/>
   <id>https://isidropenh.github.io/PORTal/</id>
-  <updated>2026-12-22T19:54:34Z</updated>
+  <updated>2026-12-23T02:53:49Z</updated>
+  <entry>
+    <title>Celosia v0.2.0: primera release</title>
+    <link href="https://github.com/HenryKun55/celosia/releases/tag/v0.2.0"/>
+    <id>https://isidropenh.github.io/PORTal/#HenryKun55/celosia:release:v0.2.0</id>
+    <updated>2026-12-23T02:53:49Z</updated>
+    <summary>Shadow of the Colossus (PS2) · New install: install `celosia.vpk` with VitaShell; the game data goes in `ux0:data/celosia` as before.</summary>
+  </entry>
+  <entry>
+    <title>bbhost v0.2.41</title>
+    <link href="https://github.com/droogie/bbhost/releases/tag/v0.2.41"/>
+    <id>https://isidropenh.github.io/PORTal/#droogie/bbhost:release:v0.2.41</id>
+    <updated>2026-12-23T02:04:25Z</updated>
+    <summary>Bloodborne · Faster on graphics cards. bbhost now hands the game&apos;s shader values to the card the way a PC game does, and the most expensive shaders do… · Rooms full of particles run much faster on a Steam Deck. Drifting ash and dust are drawn with the stage that suits its graphics chip: Vic… · Linux and Steam Deck builds are optimized with a profile of the game, as the Windows build has been: a Steam Deck runs most places 1-5% f…</summary>
+  </entry>
+  <entry>
+    <title>ico-pc v0.12.7</title>
+    <link href="https://github.com/nathanialf/ico-pc/releases/tag/v0.12.7"/>
+    <id>https://isidropenh.github.io/PORTal/#nathanialf/ico-pc:release:v0.12.7</id>
+    <updated>2026-12-23T00:36:13Z</updated>
+    <summary>ICO · Small handhelds with a Mali graphics chip whose driver made the game take its slowest drawing path (reported on an RK3326 handheld with M… · Button pictures for the Stadia, Amazon Luna and Amazon Fire game controllers, and a PlayStation 4 / 5 set that shows the touchpad on Sele… · On a PlayStation 4 or 5 controller, pressing the touchpad is now Select too, as well as Share or Create. If you changed Select&apos;s controll…</summary>
+  </entry>
   <entry>
     <title>piney_apples v0.1.15</title>
     <link href="https://github.com/Toyz/piney_apples/releases/tag/v0.1.15"/>
@@ -333,26 +354,5 @@
     <id>https://isidropenh.github.io/PORTal/#Wooloomooloo2/bloodborne_mac_port:release:mac-v0.7.0-beta4</id>
     <updated>2026-12-09T22:30:44Z</updated>
     <summary>Bloodborne · Only players in your session reach the game. The co-op port used to pass datagrams from anyone who knew it to the game. It now passes on … · Connection handshakes only from room members. A handshake packet is accepted only from a player in your room, from that player&apos;s own addr…</summary>
-  </entry>
-  <entry>
-    <title>ShadowOfTheColossus-PC v0.80</title>
-    <link href="https://github.com/AjncSystem/ShadowOfTheColossus-PC/releases/tag/v0.80"/>
-    <id>https://isidropenh.github.io/PORTal/#AjncSystem/ShadowOfTheColossus-PC:release:v0.80</id>
-    <updated>2026-12-09T13:33:57Z</updated>
-    <summary>Shadow of the Colossus (remake) · Cost: a few more hitches when entering new areas on those PCs, as before v0.77. `SOTC_TEX_GATHER=1` turns it back on. · The port&apos;s own image pass after the upscaler: adaptive sharpening and a gentle contrast touch that keeps the game&apos;s colours. Three streng… · Press Home in game to switch at once (Off → Light → Soft → Aggressive). Also in the F1 Display tab and the launcher.</summary>
-  </entry>
-  <entry>
-    <title>DemonsSoulsRecomp ffx-2.4.0-1</title>
-    <link href="https://github.com/JonathanDC64/Soulbrandt/releases/tag/ffx-2.4.0-1"/>
-    <id>https://isidropenh.github.io/PORTal/#JonathanDC64/DemonsSoulsRecomp:release:ffx-2.4.0-1</id>
-    <updated>2026-12-08T21:51:39Z</updated>
-    <summary>Demon&apos;s Souls · FSR 3.1 libraries for Linux and the Mac (FidelityFX SDK 2.4.0)</summary>
-  </entry>
-  <entry>
-    <title>dod3-recomp v0.8.0-alpha</title>
-    <link href="https://github.com/soyjxck/dod3-recomp/releases/tag/v0.8.0-alpha"/>
-    <id>https://isidropenh.github.io/PORTal/#soyjxck/dod3-recomp:release:v0.8.0-alpha</id>
-    <updated>2026-12-07T16:00:57Z</updated>
-    <summary>Drakengard 3 · The download carries the whole game&apos;s shaders already translated (`cache/spirv`), and at the first start the game prepares all of them wh… · Camera up and down at high frame rates. With a controller at high frame rates (uncapped especially), the camera turned up and down far fa… · More shaders shipped. The shader cache in the download now holds every shader our test runs met, not only the first sweep&apos;s: 1,784 shader… · The in-game menus can be translated ([issue #55](https://github.com/soyjxck/dod3-recomp/issues/55)). The port&apos;s pages in the game now tak…</summary>
   </entry>
 </feed>
