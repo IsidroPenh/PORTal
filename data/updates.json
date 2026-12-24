@@ -1,6 +1,75 @@
 {
-  "generatedAt": "2026-12-24T06:01:40.171Z",
+  "generatedAt": "2026-12-24T13:50:18.659Z",
   "items": [
+    {
+      "id": "daino-selvatico/rac1-native-game:release:v0.9.1",
+      "repo": "daino-selvatico/rac1-native-game",
+      "game": "ratchet-clank-ps2",
+      "gameTitle": "Ratchet & Clank (PS2)",
+      "port": "rac1-native-game",
+      "date": "2026-12-24T12:34:30Z",
+      "type": "release",
+      "tag": "v0.9.1",
+      "level": "normal",
+      "title": "rac1-native-game v0.9.1",
+      "highlights": [
+        "Four players in Co-op: a player who rejoined away from the others no longer makes the game resync once (a short hitch"
+      ],
+      "tags": [
+        "rendimiento",
+        "arreglos"
+      ],
+      "features": [],
+      "url": "https://github.com/RAC-Native/rac1-native-game/releases/tag/v0.9.1"
+    },
+    {
+      "id": "Ryu7w7/OCTR-NitroFueled-PC:release:v0.9.10",
+      "repo": "Ryu7w7/OCTR-NitroFueled-PC",
+      "game": "ctr-nitro-fueled",
+      "gameTitle": "Crash Team Racing Nitro-Fueled",
+      "port": "OCTR (online)",
+      "date": "2026-12-24T06:31:08Z",
+      "type": "release",
+      "tag": "v0.9.10",
+      "level": "big",
+      "title": "OCTR (online) v0.9.10",
+      "highlights": [
+        "Nina's Nightmare: its ghosts always appear, so the challenge can be completed.",
+        "More FPS when the processor is the limit, in every engine: +24% here in an 8-kart race with native Vulkan at 480p. Where the graphics car…",
+        "Más FPS cuando el límite es el procesador, en todos los motores: +24% aquí en una carrera de 8 karts con Vulkan nativo a 480p. Donde el l…",
+        "The race goes on when the host leaves. Another player becomes the host, in the lobby, in the vote and in the middle of a race. By Tacho.",
+        "New track: Wumpa Ravine, by Tacho, in every online room and offline."
+      ],
+      "tags": [
+        "milestone",
+        "fps",
+        "funciones",
+        "arreglos"
+      ],
+      "features": [],
+      "url": "https://github.com/Ryu7w7/OCTR-NitroFueled-PC/releases/tag/v0.9.10"
+    },
+    {
+      "id": "HenryKun55/celosia:release:v0.3.0",
+      "repo": "HenryKun55/celosia",
+      "game": "sotc-ps2",
+      "gameTitle": "Shadow of the Colossus (PS2)",
+      "port": "Celosia",
+      "date": "2026-12-24T06:05:38Z",
+      "type": "release",
+      "tag": "v0.3.0",
+      "level": "big",
+      "title": "Celosia v0.3.0",
+      "highlights": [
+        "New install: install `celosia.vpk` with VitaShell; the game data goes in `ux0:data/celosia` as before."
+      ],
+      "tags": [
+        "funciones",
+        "arreglos"
+      ],
+      "features": [],
+      "url": "https://github.com/HenryKun55/celosia/releases/tag/v0.3.0"
+    },
     {
       "id": "yanm1103/War_of_the_Monsters_recomp:release:v0.5.0",
       "repo": "yanm1103/War_of_the_Monsters_recomp",
@@ -6507,75 +6576,6 @@
       ],
       "features": [],
       "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.73"
-    },
-    {
-      "id": "iMrBurn/wwe12-pc:release:v1.5.0",
-      "repo": "iMrBurn/wwe12-pc",
-      "game": "wwe-12",
-      "gameTitle": "WWE '12",
-      "port": "WWE '12 PC",
-      "date": "2026-11-21T14:45:44Z",
-      "type": "release",
-      "tag": "v1.5.0",
-      "level": "normal",
-      "title": "WWE '12 PC v1.5.0",
-      "highlights": [
-        "This version is about PCs with few or slow CPU cores: a start-up freeze is fixed, parts of the game run faster, and there is a new FPS co…",
-        "New measurement lines in the log (`[perf]`): CPU time of each thread, and how many frames the game presents, shows or drops.",
-        "New FPS counter (also shows the phone's temperature), the NOW LOADING freeze fix and the faster native calculations are in the Android ve…"
-      ],
-      "tags": [
-        "rendimiento",
-        "funciones",
-        "arreglos"
-      ],
-      "features": [],
-      "url": "https://github.com/iMrBurn/wwe12-pc/releases/tag/v1.5.0"
-    },
-    {
-      "id": "GenissonEmilio/ShadowOfTheColossusPC:release:v1.1.0",
-      "repo": "GenissonEmilio/ShadowOfTheColossusPC",
-      "game": "sotc-ps2",
-      "gameTitle": "Shadow of the Colossus (PS2)",
-      "port": "ShadowOfTheColossusPC",
-      "date": "2026-11-21T13:31:22Z",
-      "type": "release",
-      "tag": "v1.1.0",
-      "level": "big",
-      "title": "ShadowOfTheColossusPC v1.1.0",
-      "highlights": [
-        "The Linux and Windows packages include the RecompLauncher profile. Catalog delivery depends on approval of the new tag. The real FPS gain…"
-      ],
-      "tags": [
-        "fps",
-        "funciones",
-        "arreglos"
-      ],
-      "features": [
-        "Frame generation"
-      ],
-      "url": "https://github.com/GenissonEmilio/ShadowOfTheColossusPC/releases/tag/v1.1.0"
-    },
-    {
-      "id": "nikolaygorb/WetRecomp:release:1.7",
-      "repo": "nikolaygorb/WetRecomp",
-      "game": "wet",
-      "gameTitle": "WET",
-      "port": "WetRecomp",
-      "date": "2026-11-21T08:23:01Z",
-      "type": "release",
-      "tag": "1.7",
-      "level": "normal",
-      "title": "WetRecomp 1.7",
-      "highlights": [
-        "CPU/GPU optimizations"
-      ],
-      "tags": [
-        "rendimiento",
-        "arreglos"
-      ],
-      "features": [],
-      "url": "https://github.com/nikolaygorb/WetRecomp/releases/tag/1.7"
     }
   ]
 }
